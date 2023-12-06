@@ -6,7 +6,8 @@ Planning
   - [SCM Management](SCM Management)
   - [CM Activities](CM Activities)
   - [CM in the Software Development Life Cycle](CM in the Software Development Life Cycle)
-  - [Tools Methodology](Tools Methodology)
+  - [Tools and Methodology](Tools and Methodology)
+  --[Ferramentas Utilizadas] (Ferramentas Utilizadas)
 ---
 
 - [Sidebar](\_sidebar)
