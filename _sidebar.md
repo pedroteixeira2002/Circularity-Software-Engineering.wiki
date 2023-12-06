@@ -1,7 +1,7 @@
 ### [Home](home)
 ---
 
-Planing
+Planning
 - [SCM Plan](SCM Plan)
   - [SCM Management](SCM Management)
   - [CM Activities](CM Activities)
