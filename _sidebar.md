@@ -1,6 +1,6 @@
-### [Home](home1)
+### [Home](home)
 
-1. [Hello World](hello)
+1. [Hello World]
 - [Foo](foo)
 - [Bar](bar)
 
