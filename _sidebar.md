@@ -1,15 +1,18 @@
 ### [Home](home)
+
 ---
 
 Planning
-- [SCM Plan](SCM Plan)
-  - [SCM Management](SCM Management)
-  - [CM Activities](CM Activities)
-  - [CM in the Software Development Life Cycle](CM in the Software Development Life Cycle)
-  - [Tools and Methodology](Tools and Methodology)
-        -[Ferramentas Utilizadas] (Ferramentas Utilizadas)
+
+- [SCM Plan](SCM%20Plan)
+  - [SCM Management](SCM%20Management)
+  - [CM Activities](CM%20Activities)
+  - [CM in the Software Development Life Cycle](CM%20in%20the%20Software%20Development%20Life%20Cycle)
+  - [Tools and Methodology](Tools%20and%20Methodology) 
+    * [Ferramentas Utilizadas]()
+
 ---
 
 - [Sidebar](\_sidebar)
 
-------
+---
