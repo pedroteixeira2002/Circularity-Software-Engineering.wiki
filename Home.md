@@ -1,4 +1,19 @@
-**Engenharia Software II**
+# **EcoSustenta23: Software de Avaliação de Circularidade para Produtos e Serviços**
 
-A presente wiki tem como objetivo a construção do plano _SCM_ e respetiva documentação para o trabalho prático. Nesta wiki está toda a documentação do projeto que aborda o tópico de sustentabilidade, mais concretamente o conceito de circularidade de um determinado produto, serviço ou recurso que pode ser regenerado/renovado em vez de desperdiçado.
+Bem-vindo à Wiki do projeto EcoSustenta23! Esta é uma aplicação desenvolvida para calcular índices de circularidade de produtos e serviços, promovendo a sustentabilidade e a adoção de estratégias de produção mais circulares na indústria.
 
+---
+
+**Visão Geral do Projeto**
+
+* Planning
+* Development
+* Testing
+
+Nota: Utilizar sidebar para percorrer os vários tópicos
+
+---
+
+**Contribuições**
+
+Caso sejas desenvolvedor e estejas interessado em colaborar no projeto, visita a nossa secção de Contribuidores.
