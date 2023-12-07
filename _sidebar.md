@@ -12,6 +12,6 @@ Planning
 
 ---
 
-- [Sidebar](\_sidebar)
+- [Contributors]()
 
 ---
