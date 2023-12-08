@@ -6,7 +6,7 @@ Planning
 
 - [SCM Plan](SCM%20Plan)
   * [SCM Management](SCM%20Management)
-  * C[M Activities](CM%20Activities)
+  * [CM Activities](CM%20Activities)
     * [Configuration Identification](Configuration%20Identification)
     * [Configuration Control](Configuration%20Control)
     * [Configuration Status and Accounting](Configuration%20Status%20and%20Accounting)
