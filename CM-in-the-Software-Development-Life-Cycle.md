@@ -4,6 +4,6 @@ O processo genérico do Ciclo de Vida de Desenvolvimento de Software (SLDC) é c
 
 O modelo SLDC(Software development life Cycle)escolhido no contexto do nosso projeto foi o **Modelo em cascata revisto.**
 
-## Modelo em cascata Revisto
+## Modelo em cascata revisto
 
-Num modelo cascata clássico, só é possível avançar para as tarefas seguintes quando a atual estiver concluída. Isso impede a recuperação de etapas passadas, o que pode resultar em resultados abaixo do desejado. No entanto, o modelo cascata revisado oferece flexibilidade, permitindo que alterações futuras não afetem a linha do tempo do projeto. Isso reduz a probabilidade de erros e eleva a qualidade do produto final, já que adaptações podem ser feitas sem comprometer o andamento do processo.
+Num modelo cascata clássico, só é possível avançar para as tarefas seguintes quando a atual estiver concluída. Isso impede a recuperação de etapas passadas, o que pode resultar em resultados abaixo do desejado. No entanto, o modelo cascata revisto oferece flexibilidade, permitindo que alterações futuras não afetem a timeline do projeto. Isso reduz a probabilidade de erros e aumenta a qualidade do produto final, já que adaptações podem ser feitas sem comprometer o processo.
