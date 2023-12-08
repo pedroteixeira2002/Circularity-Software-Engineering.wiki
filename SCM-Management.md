@@ -1,12 +1,12 @@
+# 
+
 # Non-SCM members
 
 **Dev Team**
 
 Qualquer equipa que quiser realizar alterações no código ou documentação, devem submeter um ticket para o **CCB.** Deve seguir depois as indicações fornecidas pelo **CCB** para submeter o formulário do pedido de alteração pela **CM Team.**
 
-**Customers**
-
----
+## **Customers**
 
 # **SCM Roles e Responsabilidades**
 
