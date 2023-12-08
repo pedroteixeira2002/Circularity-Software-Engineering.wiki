@@ -15,18 +15,12 @@ Planning
 
 Development
 
-* sddsd
-* dsds
-
 ---
 
 Testing
 
-* sadadsa
-* dadasdsa
-
 ---
 
-- Contributors
+Contributors
 
 ---
