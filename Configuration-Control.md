@@ -9,10 +9,14 @@ Configuration Control implica que exista um processo formalizado para gerir alte
  5. Pull
  6. New Branch for the issue
  7. Code
- 8. Test locally 
- 9. Commit/Push 
+ 8. Test locally
+ 9. Commit/Push
 10. Request merge
 11. Merge request approval
 12. Merge
-13. Push the merged master branch 
-14. Resolve the issue 
+13. Push the merged master branch
+14. Resolve the issue
+
+#### Como são classificadas as issues?
+
+#### Como é avaliada a severidade de uma issue?
