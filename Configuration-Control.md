@@ -19,4 +19,8 @@ Configuration Control implica que exista um processo formalizado para gerir alte
 
 #### Como são classificadas as issues?
 
+As issues, no momento da sua criação, é recomendado a associação de uma ou mais **labels** para que seja possível mitigar uma possível desorganização à medida que o projeto avança.
+
+##### Labels utilizadas
+
 #### Como é avaliada a severidade de uma issue?
