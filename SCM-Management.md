@@ -8,6 +8,8 @@ Qualquer equipa que quiser realizar alterações no código ou documentação, d
 
 ## **Customers**
 
+Quaisquer clientes que quiserem realizar alterações no código ou documentação, devem submeter um ticket para o **CCB.** Deve seguir depois as indicações fornecidas pelo **CCB** para submeter o formulário do pedido de alteração pela **CM Team.**
+
 # **SCM Roles e Responsabilidades**
 
 **CM Team**
