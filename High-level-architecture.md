@@ -57,21 +57,22 @@ class FlowCategories{
 
 class AgregatedProcess{
     -int id
-    -Process Lista[]
-
+     -processArray: Process[]
+      
+    +AggregatedProcess(processArray)
+    +getProcessArray():
     +addProcess(process);
     +removeProcess(process);
     +findProcess(process);
     +editProcess(process);
-    +double setlfi(double lfi);
-    +doube getlfi(double lfi);
+
 }
 /' A classe AgregatedProcess e para o caso de processos agregados em que por 
 exemplo tem processo de producao e transporte assim eles ficam juntos como
 um unico process agregado'/
 
 class ProcessList{
-    -Process Lista[]
+    -process: Process[]
 
     +addProcess(process);
     +removeProcess(process);
@@ -123,7 +124,7 @@ class ExportToCsv{
 /'A classe relatorio mostra os resultados na consolo e a Export cria um ficheiro com 
 os dados'/
 
-AgregatedProcess "1" o--"2..*" Process
+AgregatedProcess "1" <|.."2..*" Process
 ProcessList "1" o-- "1" CSVParser
 ProcessList "1" o--"0..*" AgregatedProcess
 ProcessList "1" o--"0.1" Process
