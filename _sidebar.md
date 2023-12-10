@@ -25,6 +25,6 @@ Testing
 
 ---
 
-[Contributors]
+[Contributors](Contributors%20)
 
 ---
