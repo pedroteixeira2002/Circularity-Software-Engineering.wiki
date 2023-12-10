@@ -16,4 +16,4 @@ Nota: Utilizar sidebar para percorrer os vários tópicos
 
 **Contribuições**
 
-Caso sejas desenvolvedor e estejas interessado em colaborar no projeto, visita a nossa secção de [Contribuidores](C) para obter mais informações sobre como participar.
+Caso sejas desenvolvedor e estejas interessado em colaborar no projeto, visita a nossa secção de [Contribuidores](Contributors%20) para obter mais informações sobre como participar.
