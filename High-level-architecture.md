@@ -6,11 +6,8 @@
 class Process{
     -int id
     -FlowCategory Lista[]
-    -UnityType unity
     -double lfi
 
-    +UnityType setUnity(UnityType type);
-    +UnityType getUnity();
     +double setlfi(double lfi);
     +doube getlfi(double lfi);
     + createProcess(id: int, lista: FlowCategory[], unity: UnityType, lfi: double): void
@@ -28,7 +25,11 @@ class FlowCategories{
 -String outputUnit
 -double inputPrice
 -double outputPrice
+-UnityType unity
 
+
+  +UnityType setUnity(UnityType type);
+  +UnityType getUnity();
   + getInputFlowName()
   + setInputFlowName(String inputFlowName)
   + getOutputFlowName()
