@@ -17,3 +17,9 @@ O Scrum é composto por três fases: Pregame, Desenvolvimento e Pós-jogo.
 **Product Owner:** Responsável pela gestão e controle do projeto. O Product Owner tem a função de tornar visível a lista de itens do backlog, definir prioridades e garantir que a equipe esteja focada nos requisitos mais importantes para o sucesso do projeto. É o representante dos interesses do cliente ou stakeholders.
 
 **Scrum Team:** A equipe de projeto que possui autoridade para tomar decisões necessárias com o objetivo de atingir as metas de cada sprint. É uma equipe auto-organizada e multifuncional, composta por profissionais que colaboram para entregar as funcionalidades prometidas no backlog. A equipe Scrum trabalha de maneira colaborativa para atingir os objetivos estabelecidos para cada iteração.
+
+## Artefactos do Scrum
+
+**Product Backlog:** O Product Backlog é uma lista que define tudo o que é necessário no produto final. Esta lista inclui requisitos, funcionalidades e melhorias desejadas para o produto. O Product Backlog é dinâmico e evolui ao longo do tempo, sendo priorizado pelo Product Owner com base nas necessidades do cliente e nas mudanças no mercado. Este é um instrumento essencial para o planeamento e gestão do desenvolvimento do produto.
+
+**Estimativa de Esforço (Effort Estimation):** A Estimativa de Esforço é um processo iterativo no qual a equipa Scrum avalia o esforço necessário para concluir as atividades do Product Backlog. É um processo que se ajusta à medida que mais informações são disponibilizadas e à medida que a equipa ganha uma compreensão mais clara dos requisitos. A estimativa de esforço ajuda a equipa a planear melhor as iterações e a estabelecer metas realistas para o trabalho a ser realizado durante cada Sprint. Tanto o Product Owner como a equipa Scrum têm responsabilidades neste processo colaborativo.
