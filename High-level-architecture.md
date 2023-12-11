@@ -1,5 +1,3 @@
-# Diagrama de Classes
-
 ```plantuml
 @startuml diagrama classes
 
@@ -10,11 +8,10 @@ class Process{
 
     +double setlfi(double lfi);
     +doube getlfi(double lfi);
-    + createProcess(id: int, lista: FlowCategory[], unity: UnityType, lfi: double): void
 
 
 }
-class FlowCategories{
+class Flow{
 -String inputFlowName
 -String outputFlowName
 -String outputCategory
@@ -58,7 +55,7 @@ class FlowCategories{
 class AgregatedProcess{
     -int id
      -processArray: Process[]
-      
+
     +AggregatedProcess(processArray)
     +getProcessArray():
     +addProcess(process);
@@ -124,18 +121,14 @@ class ExportToCsv{
 /'A classe relatorio mostra os resultados na consolo e a Export cria um ficheiro com 
 os dados'/
 
-AgregatedProcess "1" <|.."2..*" Process
-ProcessList "1" o-- "1" CSVParser
+AgregatedProcess "1" <|.... "2..*" Process
+ProcessList "1" o-right- "1" CSVParser
 ProcessList "1" o--"0..*" AgregatedProcess
 ProcessList "1" o--"0.1" Process
 relatorio --> ProcessList
-CalculateCircularity --> Process
-Process "1" o-- "1..*" FlowCategories
+CalculateCircularity -left-> Process
+Process "1" o-- "1..*" Flow
 ExportToCsv --> ProcessList
 
 @enduml
 ```
-
-# Diagrama de Componentes
-
-teste
