@@ -4,10 +4,10 @@
 class Process{
     -int id
     -FlowCategory Lista[]
-    -double lfi
+    -double mci
 
-    +double setlfi(double lfi);
-    +doube getlfi(double lfi);
+    +double setmci(double mci);
+    +doube getmci(double mci);
 
 
 }
