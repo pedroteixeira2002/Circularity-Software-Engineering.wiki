@@ -12,16 +12,16 @@ Com o produto final deverá ser possível:
 
 Especificamente, pretende-se que o sistema tenha a capacidade de configurar um processo de um determinado “ Product System”, o que implica a configuração dos respetivos fluxos e propriedades. Para cada processo, para além da indicação dos fluxos, deverá ser indicado, para cada um deles, a respetiva quantidade
 
-1. Product System 
+1. Product System
+
    1.1 Registo de Processos
 
-2. 
-3. 
-   * Implementar a funcionalidade para o utilizador conseguir registar processos(unitários e agregados).
+   1.2
+2. Implementar a funcionalidade para o utilizador conseguir registar processos(unitários e agregados).
    * Permitir a descrição de fluxos de entrada e saída
-4. Gestão de Fluxos
+3. Gestão de Fluxos
    * Desenvolver secção para gestão e caraterização de fluxos(elementares, de produto e resíduos)
-5. Cálculos de Circularidade
+4. Cálculos de Circularidade
    * Implementar os algoritmos para calcular os índices de circularidade face aos fluxos registados;
-6. Report de Relatórios e Visualização dos dados
+5. Report de Relatórios e Visualização dos dados
    * Desenvolver recursos para gerar relatórios detalhados sobre os índices de circularidade dos produtos
