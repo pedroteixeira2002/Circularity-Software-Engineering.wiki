@@ -1,3 +1,44 @@
 CM Activities são essenciais durante o ciclo de vida de um projeto, desde a fase de planeamento até ao seu encerramento. As CM Activities ajudam a manter a integridade dos produtos a serem desenvolvidos e evitam que sejam feitas alterações ao projeto sem qualquer forma de controlo.
 
 Seguidamente iremos abordar algumas CM Activities cruciais.
+
+## Configuration Identification
+
+Para a realização e manutenção deste projeto será utilizado **_Semantic Versioning_** para a numeração de versões. São utilizados três números principais no formato de MAJOR.MINOR.PATCH.
+
+**Major :** Indica mudanças que necessitam de atenção especial como grandes alterações ou revisões a funcionalidades.A cada sprint semanal este número deve ser incrementado.
+
+**Minor:** Refere-se a adições de funcionalidades que são compatíveis com versões anteriores, que permitem atualizações sem problemas de falhas.
+
+**Patch:** Representa correções de bugs ou melhorias internas que não afetam o bom funcionamento do projeto.
+
+## Configuration Control
+
+Configuration Control implica que exista um processo formalizado para gerir alterações de forma controlada. Desta forma asseguramos que apenas alterações aprovadas são implementadas.
+
+### Configuration Control Process
+
+ 1. Submit a Change Request in GitLab Issue Tracker
+ 2. CCB reviews and decides
+ 3. CCB assigns the issue
+ 4. Check-out and switch to master branch
+ 5. Pull
+ 6. New Branch for the issue
+ 7. Code
+ 8. Test locally
+ 9. Commit/Push
+10. Request merge
+11. Merge request approval
+12. Merge
+13. Push the merged master branch
+14. Resolve the issue
+
+#### Como são classificadas as issues?
+
+As issues, no momento da sua criação, é recomendado a associação de uma ou mais **labels** para que seja possível mitigar uma possível desorganização à medida que o projeto avança.
+
+##### Labels utilizadas
+
+#### Como é avaliada a severidade de uma issue?
+
+## Configuration Status and Accounting
