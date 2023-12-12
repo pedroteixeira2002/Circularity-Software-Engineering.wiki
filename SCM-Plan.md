@@ -2,7 +2,9 @@
 
 ---
 
-A presente secção contém toda a informação sobre Non-members, SCM Team, roles, responsabilidades e interações
+A presente secção contém toda a informação sobre Non-members, SCM Team, roles, responsabilidades e interações.
+
+[SCM Management](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/SCM%20Management)
 
 ---
 
@@ -27,3 +29,5 @@ Nesta secção é identificado quais e como as atividades do SDLC são apoiadas 
 ---
 
 Esta secção serve para mencionar as ferramentas e metodologia de trabalho aplicadas para o desenvolvimento do projeto.
+
+[SCM Management](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/SCM%20Management)
