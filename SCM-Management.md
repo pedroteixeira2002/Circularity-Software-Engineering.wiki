@@ -47,3 +47,17 @@ O Leader do CCB é o Miguel Ribeiro ao qual tem as seguintes responsabilidades:
 **CCB Members**
 
 CCB Members é qualquer pessoa na CCB Role(temporáriamente ou permanentemente). Um membro deve ser elegido pelo Miguel Ribeiro(**CCB Leader**) para manter os documentos do projeto e código.
+
+# Scrum Roles
+
+#### Scrum Master
+
+O Scrum Master elegido vai ser o Ricardo Cunha
+
+#### Product owner
+
+Pedro Teixeira
+
+#### Scrum Team
+
+Paulo Silva,Miguel Ribeiro
