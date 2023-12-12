@@ -14,9 +14,9 @@ O Scrum é composto por três fases: Pregame, Desenvolvimento e Pós-jogo.
 
 **Scrum Master:** Responsável por garantir que o projeto é executado de acordo com as práticas estabelecidas. O Scrum Master atua como um facilitador, removendo obstáculos que possam surgir durante o desenvolvimento, promovendo uma comunicação eficaz e garantindo a adesão aos princípios do Scrum.
 
-**Product Owner:** Responsável pela gestão e controle do projeto. O Product Owner tem a função de tornar visível a lista de itens do backlog, definir prioridades e garantir que a equipe esteja focada nos requisitos mais importantes para o sucesso do projeto. É o representante dos interesses do cliente ou stakeholders.
+**Product Owner:** Responsável pela gestão e controle do projeto. O Product Owner tem a função de tornar visível a lista de itens do backlog, definir prioridades e garantir que a equipa esteja focada nos requisitos mais importantes para o sucesso do projeto. É o representante dos interesses do cliente ou stakeholders.
 
-**Scrum Team:** A equipe de projeto que possui autoridade para tomar decisões necessárias com o objetivo de atingir as metas de cada sprint. É uma equipe auto-organizada e multifuncional, composta por profissionais que colaboram para entregar as funcionalidades prometidas no backlog. A equipe Scrum trabalha de maneira colaborativa para atingir os objetivos estabelecidos para cada iteração.
+**Scrum Team:** A equipa de projeto que possui autoridade para tomar decisões necessárias com o objetivo de atingir as metas de cada sprint. É uma equipa auto-organizada e multifuncional, composta por profissionais que colaboram para entregar as funcionalidades prometidas no backlog. A equipa Scrum trabalha de maneira colaborativa para atingir os objetivos estabelecidos para cada iteração.
 
 ## Artefactos do Scrum
 
