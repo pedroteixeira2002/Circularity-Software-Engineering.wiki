@@ -1,8 +1,16 @@
 # Descrição do Problema
 
-Atualmente a indústria tem vindo cada vez mais a ser pressionada para adotar estratégias de produção mais sustentáveis e aumentar o índice de circularidade dos seus produtos/serviços.Para o efeito, as empresas necessitam de caracterizar os seus processos produtivos e recolher dados acerca do fluxo de matérias nos processos de produção, a fim de determinar o seu impacto na criação de productos mais sustentáveis e circulares.
+Atualmente a indústria tem vindo cada vez mais a ser pressionada para adotar estratégias de produção mais sustentáveis e aumentar o índice de circularidade dos seus produtos/serviços.Para o efeito, as empresas necessitam de caracterizar os seus processos produtivos e recolher dados acerca do fluxo de matérias nos processos de produção, a fim de determinar o seu impacto na criação de produtos mais sustentáveis e circulares.
 
-Tendo isto em mente pretende-se desenvolver uma aplicação que faça o cálculo de índices de circularidade de um produto/serviço.
+# Produto Final
+
+Com o produto final deverá ser possível:
+
+* Modelar o Sistema de Produto (Product System), manualmente ou importando informação através de um ficheiro csv;
+* Calcular os índices de circularidade;
+* Apresentar relatórios de acordo com determinados filtros.
+
+Especificamente, pretende-se que o sistema tenha a capacidade de configurar um processo de um determinado “ Product System”, o que implica a configuração dos respetivos fluxos e propriedades. Para cada processo, para além da indicação dos fluxos, deverá ser indicado, para cada um deles, a respetiva quantidade
 
 # Lista de Requisitos
 
