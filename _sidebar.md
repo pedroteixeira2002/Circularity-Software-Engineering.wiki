@@ -10,17 +10,19 @@
 1.4 [Tools and Methodology](Tools%20and%20Methodology)<br>
 2. [Product Backlog](Product%20Backlog)<br>
 3. [High-level architecture](High%20level%20architecture)<br>
+
 </details>
----
+<details>
+<summary> Development </summary>
+[Development](Development%20)
 
-Development
+</details>
+<details>
+<summary> Testing </summary>
+[Testing](Testing%20)
 
----
-
-Testing
-
----
-
+</details>
+<details>
+<summary> Contributors </summary>
 [Contributors](Contributors%20)
-
----
+</details>
