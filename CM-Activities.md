@@ -51,15 +51,15 @@ As issues, no momento da sua criação, é recomendado a associação de uma ou 
 
 #### ProductBacklog
 
-Baseline para gerenciar user stories definidas previamente no product backlog.
+Baseline para gerir user stories definidas previamente no product backlog.
 
 #### Development
 
-Baseline para gerenciar user stories definidas previamente em product backlog.
+Baseline para gerir user stories definidas previamente em product backlog.
 
 Change Request
 
-Baseline para gerenciar change requests da equipa de desenvolvimento.
+Baseline para gerir change requests da equipa de desenvolvimento.
 
 ### Branches
 
