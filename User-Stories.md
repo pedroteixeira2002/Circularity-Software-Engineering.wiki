@@ -1,4 +1,6 @@
-#### Product System
+## Product System
+
+### Requesitos
 
 * Nome do requisito: Criação de um formulário para o user
   * Categoria: Product System
@@ -31,7 +33,154 @@
   * Prioridade: Essencial
   * Estado: Fixo
   * Restrições: -------
-  * Verificação: Após a criação, os processos conservados serão apresentados em uma lista para fácil consulta.
+  * Verificação: Após a criação, os processos conservados serão apresentados em uma lista para fácil consulta.Design
+
+### Design
+
+```plantuml
+
+@startuml
+
+class Process{
+
+    -int id
+
+    -String name
+
+    -Flow in\[\]
+
+    -Flow out\[\]
+
+    -double mci
+
+    +String setName(String name)
+
+    +void getName()
+
+    +double setMci(double mci)
+
+    +double getMci(double mci)
+
+    +Flow setIn(Flow in)
+
+    +void getIn()
+
+    +Flow setOut(Flow out)
+
+    +void getOut()
+
+}
+
+class Flow{
+
+    -String flowName
+
+    -FlowCategory category
+
+    -double qtd
+
+    -Unity unity
+
+    -double cost
+
+    +String setFlowName(String name)
+
+    +void getFlowName()
+
+    +FlowCategory setCategory(FlowCategory category)
+
+    +void getFlowCategory()
+
+    +double setQtd(double qtd)
+
+    +void setQtd()
+
+    +Unity setUnity(Unity unity)
+
+    +void getUnity()
+
+    +double setCost(double cost)
+
+    +void getCost()
+
+    +String toString()
+
+}
+
+enum Unity{
+
+}
+
+enum FlowCategory{
+
+}
+
+class AglomeratedProcess{
+
+    -String name
+
+    -Process list\[\]
+
+    -double mci
+
+    +String setName(String name)
+
+    +void getName()
+
+    +Process addProcess(Process process)
+
+    +Process removeProcess(Process process)
+
+    +Process editProcess(Process process)
+
+    -int findProcess(Process process)
+
+    +Process seeProcess(Process process)
+
+    +String toString()
+
+}
+
+class ProcessList{
+
+    -Process list\[\]
+
+    +Process addProcess(Process process)
+
+    +Process removeProcess(Process process)
+
+    +Process editProcess(Process process)
+
+    -int findProcess(Process process)
+
+    +Process seeProcess(Process process)
+
+    +String toString()
+
+}
+
+interface CirculatityInfo{
+
+    +void sendList();
+
+}
+
+Process "1" o-- "1..\*" Flow
+
+AglomeratedProcess "1" o-- "2..\*" Process
+
+ProcessList "1" o-- "\*" Process
+
+ProcessList "1" o-- "\*" AglomeratedProcess
+
+Process --\>Unity
+
+Process --\>FlowCategory
+
+ProcessList --|\> CirculatityInfo
+
+@enduml
+```
 
 #### Data Persistence
 
@@ -61,15 +210,15 @@
   * Verificação: Realizados os cálculos, os mesmos serão disponibilizados para a secção do Product System.
 * Nome do requisito: Envio
   * ID: RF-3.2
-  * Descrição:  O sistema irá enviar os dados relativos aos resultados do cálculo da circularidade para a componente responsável pelo tratamento de dados.
+  * Descrição: O sistema irá enviar os dados relativos aos resultados do cálculo da circularidade para a componente responsável pelo tratamento de dados.
   * Prioridade: Essencial
   * Restrições: Deverá existir cálculos
   * Estado: Fixo
-  * Verificação:  Verificando-se a existência de resultados,  estes serão disponibilizados 
+  * Verificação: Verificando-se a existência de resultados, estes serão disponibilizados
 * Nome do Requisito: Performance
   * ID: RNF-3.1
-  * Descrição:  Tempo de resposta no cálculo do índice de circularidade e envio dos resultados é realizado em menos de 1 segundo.
+  * Descrição: Tempo de resposta no cálculo do índice de circularidade e envio dos resultados é realizado em menos de 1 segundo.
   * Prioridade: Essencial
-  * Restrições: 
+  * Restrições:
   * Estado: Fixo
-  * Verificação: 
+  * Verificação:
