@@ -19,10 +19,7 @@
 <summary> Development </summary>
 <details>
 <summary> UserStories </summary>
-<details>
-<summary> Requisitos </summary>
 [Product System](User%20Stories)
-</details>
 </details>
 
 </details>
