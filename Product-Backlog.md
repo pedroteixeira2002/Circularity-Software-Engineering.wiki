@@ -14,9 +14,12 @@ Especificamente, pretende-se que o sistema tenha a capacidade de configurar um p
 
 * Product System
   * Registo de Processos:
-
-    Implementar a funcionalidade para o utilizador conseguir registar processos(unitários e agregados). Permitir a descrição de fluxos de entrada e saída.
+    * Implementar a funcionalidade para o utilizador conseguir registar processos (unitários e agregados). Permitir a descrição de fluxos de entrada e saída.
   * Gestão de Fluxos:
-
-    Desenvolver secção para gestão e caraterização de fluxos(elementares, de produto e resíduos)
-  * Definir Tipologia de fluxos e processos
+    * Desenvolver secção para gestão e caraterização de fluxos (elementares, de produto e resíduos)
+    * Definir Tipologia de fluxos
+* Data Persistence
+  * Importação dos dados a partir de um ficheiro .csv com recurso a um Parser
+  * Exportação de dados com recurso a filtros e informação obtida a partir do ProductSystem.
+* Circularity Index Calculation
+  * Criar os métodos necessários para executar o cálculo do índice de circularidade, recorrendo a informação obtida a partir da componente ProductSystem.
