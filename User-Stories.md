@@ -1,9 +1,9 @@
 #### Product System
 
-* Nome do requisito: Criação de um formulário para ao user
+* Nome do requisito: Criação de um formulário para o user
   * Categoria: Product System
   * ID: RF-1.1
-  * Descrição: Criar um formulário para que o user consiga registar processos ,também vai permitir descrever os fluxos de entrada e saída
+  * Descrição: Criar um formulário para que o user consiga registar processos, também vai permitir descrever os fluxos de entrada e saída
   * Prioridade: Essencial
   * Estado: Fixo
   * Restrições: Para cada fluxo de entrada tem de haver pelo menos 1 fluxo de saída
@@ -19,7 +19,7 @@
 * Nome do requisito: Criação de fluxos
   * Categoria: Product System
   * ID: RF-1.3
-  * Descrição: Sistema deverá permitir a criação de fluxos e conseguir também anexa-los a processo.
+  * Descrição: Sistema deverá permitir a criação de fluxos e conseguir também anexá-los a processo.
   * Prioridade: Essencial
   * Estado: Fixo
   * Restrições: -------
@@ -32,3 +32,22 @@
   * Estado: Fixo
   * Restrições: -------
   * Verificação: Após a criação, os processos conservados serão apresentados em uma lista para fácil consulta.
+
+#### Data Persistence
+
+* Nome do requisito: Importação de dados
+  * ID: RF-2.1
+  * Descrição: Sistema deverá permitir a importação de processos a partir de um ficheiro .csv.
+  * Prioridade: Essencial
+  * Restrições: Ficheiro deverá ser do tipo .csv
+  * Estado: Fixo
+  * Verificação: Após importação, a informação importada deverá ser apresentada ao utilizador.
+* Nome do requisito: Exportação de relatório
+  * ID: RF-2.2
+  * Descrição: Sistema deverá permitir exportar um relatório com todos os processos, fluxos e cáculo de circularidade associados a um produto ou serviço.
+  * Prioridade: Essencial
+  * Restrições: Só importa se o cáculo da circularidade estiver correto.
+  * Estado: Fixo
+  * Verificação: Após exportação, um ficheiro deverá ser criado com o relatório pretendido.
+
+#### Calculadora de circularidade
