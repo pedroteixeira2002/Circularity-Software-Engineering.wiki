@@ -14,19 +14,20 @@ Para a realização e manutenção deste projeto será utilizado **_Semantic Ver
 
 **Identificação de Issues**
 
-- \[User Story #1: Task\]:Exemplo da tarefa
-- 
+- \[User Story #1: Task\] : Descrição da tarefa
+- \[Change Request\] : Comentário
 - Exemplo de Comentário para task desenvolvida pelos desenvolvedores.
+- #11 
 
 **Identificação de Labels**
 
 Avaliação da criticidade(Prioridade)
 
-- ~"Priority:: Critical"         || A prioridade é tão elevada que a issue tem de ser resolvida imediatamente;
-- ~"Priority::High"            || Prestar muito atenção ao problema, logo que não existam issues com prioridade superior;
-- ~"Priority::Medium"       || Problemas que surgem no dia a dia;
-- ~"Priority::Low"            || Pode ser resolvido numa altura posterior. Estes problemas podem normalmente esperar até que os mais importantes sejam resolvidos;
-- ~"Priority::No priority"   || Não é suficientemente significativo para dar prioridade.
+- ~"Priority:: Critical" || A prioridade é tão elevada que a issue tem de ser resolvida imediatamente;
+- ~"Priority::High" || Prestar muito atenção ao problema, logo que não existam issues com prioridade superior;
+- ~"Priority::Medium" || Problemas que surgem no dia a dia;
+- ~"Priority::Low" || Pode ser resolvido numa altura posterior. Estes problemas podem normalmente esperar até que os mais importantes sejam resolvidos;
+- ~"Priority::No priority" || Não é suficientemente significativo para dar prioridade.
 
 ~UserStories
 
