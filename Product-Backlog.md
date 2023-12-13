@@ -10,7 +10,7 @@ Com o produto final deverá ser possível:
 * Calcular os índices de circularidade;
 * Apresentar relatórios de acordo com determinados filtros.
 
-Especificamente, pretende-se que o sistema tenha a capacidade de configurar um processo de um determinado “ Product System”, o que implica a configuração dos respetivos fluxos e propriedades. Para cada processo, para além da indicação dos fluxos, deverá ser indicado, para cada um deles, a respetiva quantidade.
+Especificamente, pretende-se que o sistema tenha a capacidade de configurar um processo de um determinado “Product System”, o que implica a configuração dos respetivos fluxos e propriedades. Para cada processo, para além da indicação dos fluxos, deverá ser indicado, para cada um deles, a respetiva quantidade.
 
 * Product System
   * Registo de Processos:
