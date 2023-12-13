@@ -12,6 +12,43 @@ Para a realização e manutenção deste projeto será utilizado **_Semantic Ver
 
 **Patch:** Representa correções de bugs ou melhorias internas que não afetam o bom funcionamento do projeto.
 
+**Identificação de Issues**
+
+- \[User Story #1: Task\]:Exemplo da tarefa
+- 
+- Exemplo de Comentário para task desenvolvida pelos desenvolvedores.
+
+**Identificação de Labels**
+
+Avaliação da criticidade(Prioridade)
+
+- ~"Priority:: Critical"       A prioridade é tão elevada que a issue tem de ser resolvida imediatamente;
+- ~"Priority::High"           Prestar muito atenção ao problema, logo que não existam issues com prioridade superior;
+- ~"Priority::Medium"      Problemas que surgem no dia a dia;
+- ~"Priority::Low"            Pode ser resolvido numa altura posterior. Estes problemas podem normalmente esperar até que os mais    importantes sejam resolvidos;
+- ~"Priority::No priority"  Não é suficientemente significativo para dar prioridade.
+
+~UserStories 
+
+- ~"UserStories::To Do"
+- ~"UserStories::In Progress" 
+- ~"UserStories::Done" 
+
+~Development 
+
+- ~"Dev::To Do" 
+- ~"Dev::In Progress" 
+- ~"Dev::QA" 
+- ~"Dev::Coding" 
+- ~"Dev::Code Review" 
+- ~"Dev::Backlog" 
+
+~ChangeRequest 
+
+- ~"ChangeRequest::To Do" 
+- ~"ChangeRequest::Discussion" 
+- ~"ChangeRequest::Done" 
+
 ## Configuration Control
 
 Configuration Control implica que exista um processo formalizado para gerir alterações de forma controlada. Desta forma asseguramos que apenas alterações aprovadas são implementadas.
