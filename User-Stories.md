@@ -38,72 +38,52 @@
 ### Design
 
 ```plantuml
-
 @startuml
 
 class Process{
+    -int id
+    -String name
+    -Flow in[]
+    -Flow out[]
+    -double mci
 
-    -int id
+    +String setName(String name)
+    +void getName()
 
-    -String name
+    +double setMci(double mci)
+    +double getMci(double mci)
 
-    -Flow in\[\]
+    +Flow setIn(Flow in)
+    +void getIn()
 
-    -Flow out\[\]
-
-    -double mci
-
-    +String setName(String name)
-
-    +void getName()
-
-    +double setMci(double mci)
-
-    +double getMci(double mci)
-
-    +Flow setIn(Flow in)
-
-    +void getIn()
-
-    +Flow setOut(Flow out)
-
-    +void getOut()
+    +Flow setOut(Flow out)
+    +void getOut()
 
 }
 
 class Flow{
+    -String flowName
+    -FlowCategory category
+    -double qtd
+    -Unity unity
+    -double cost
 
-    -String flowName
+    +String setFlowName(String name)
+    +void getFlowName()
 
-    -FlowCategory category
+    +FlowCategory setCategory(FlowCategory category)
+    +void getFlowCategory()
 
-    -double qtd
+    +double setQtd(double qtd)
+    +void setQtd()
 
-    -Unity unity
+    +Unity setUnity(Unity unity)
+    +void getUnity()
 
-    -double cost
+    +double setCost(double cost)
+    +void getCost()
 
-    +String setFlowName(String name)
-
-    +void getFlowName()
-
-    +FlowCategory setCategory(FlowCategory category)
-
-    +void getFlowCategory()
-
-    +double setQtd(double qtd)
-
-    +void setQtd()
-
-    +Unity setUnity(Unity unity)
-
-    +void getUnity()
-
-    +double setCost(double cost)
-
-    +void getCost()
-
-    +String toString()
+    +String toString()
 
 }
 
@@ -116,68 +96,45 @@ enum FlowCategory{
 }
 
 class AglomeratedProcess{
+    -String name
+    -Process list[]
+    -double mci
 
-    -String name
-
-    -Process list\[\]
-
-    -double mci
-
-    +String setName(String name)
-
-    +void getName()
-
-    +Process addProcess(Process process)
-
-    +Process removeProcess(Process process)
-
-    +Process editProcess(Process process)
-
-    -int findProcess(Process process)
-
-    +Process seeProcess(Process process)
-
-    +String toString()
+    +String setName(String name)
+    +void getName()
+    +Process addProcess(Process process)
+    +Process removeProcess(Process process)
+    +Process editProcess(Process process)
+    -int findProcess(Process process)
+    +Process seeProcess(Process process)
+    +String toString()
 
 }
 
 class ProcessList{
+    -Process list[]
 
-    -Process list\[\]
-
-    +Process addProcess(Process process)
-
-    +Process removeProcess(Process process)
-
-    +Process editProcess(Process process)
-
-    -int findProcess(Process process)
-
-    +Process seeProcess(Process process)
-
-    +String toString()
-
+    +Process addProcess(Process process)
+    +Process removeProcess(Process process)
+    +Process editProcess(Process process)
+    -int findProcess(Process process)
+    +Process seeProcess(Process process)
+    +String toString()
 }
 
 interface CirculatityInfo{
-
-    +void sendList();
-
+    +void sendList();
 }
 
-Process "1" o-- "1..\*" Flow
 
-AglomeratedProcess "1" o-- "2..\*" Process
 
-ProcessList "1" o-- "\*" Process
-
-ProcessList "1" o-- "\*" AglomeratedProcess
-
-Process --\>Unity
-
-Process --\>FlowCategory
-
-ProcessList --|\> CirculatityInfo
+Process "1" o-- "1..*" Flow
+AglomeratedProcess "1" o-- "2..*" Process
+ProcessList "1" o-- "*" Process
+ProcessList "1" o-- "*" AglomeratedProcess
+Process -->Unity
+Process -->FlowCategory
+ProcessList --|> CirculatityInfo
 
 @enduml
 ```
