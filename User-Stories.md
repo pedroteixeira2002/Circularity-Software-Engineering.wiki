@@ -44,10 +44,32 @@
   * Verificação: Após importação, a informação importada deverá ser apresentada ao utilizador.
 * Nome do requisito: Exportação de relatório
   * ID: RF-2.2
-  * Descrição: Sistema deverá permitir exportar um relatório com todos os processos, fluxos e cáculo de circularidade associados a um produto ou serviço.
+  * Descrição: Sistema deverá permitir exportar um relatório com todos os processos, fluxos e cálculo de circularidade associados a um produto ou serviço.
   * Prioridade: Essencial
-  * Restrições: Só importa se o cáculo da circularidade estiver correto.
+  * Restrições: Só importa se o cálculo da circularidade estiver correto.
   * Estado: Fixo
   * Verificação: Após exportação, um ficheiro deverá ser criado com o relatório pretendido.
 
 #### Calculadora de circularidade
+
+* Nome do requisito: Resposta
+  * ID: RF-3.1
+  * Descrição: O sistema irá efetuar o cálculo do índice de circularidade para cada fluxo de input.
+  * Prioridade: Essencial
+  * Restrições: Deverá existir fluxos para concretização dos cálculos
+  * Estado: Fixo
+  * Verificação: Realizados os cálculos, os mesmos serão disponibilizados para a secção do Product System.
+* Nome do requisito: Envio
+  * ID: RF-3.2
+  * Descrição:  O sistema irá enviar os dados relativos aos resultados do cálculo da circularidade para a componente responsável pelo tratamento de dados.
+  * Prioridade: Essencial
+  * Restrições: Deverá existir cálculos
+  * Estado: Fixo
+  * Verificação:  Verificando-se a existência de resultados,  estes serão disponibilizados 
+* Nome do Requisito: Performance
+  * ID: RNF-3.1
+  * Descrição:  Tempo de resposta no cálculo do índice de circularidade e envio dos resultados é realizado em menos de 1 segundo.
+  * Prioridade: Essencial
+  * Restrições: 
+  * Estado: Fixo
+  * Verificação: 
