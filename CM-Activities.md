@@ -14,7 +14,7 @@ Para a realização e manutenção deste projeto será utilizado **_Semantic Ver
 
 **Identificação de Issues**
 
-- \[User Story #1: Task\] : Descrição da tarefa
+- \[User Story\] : Descrição da tarefa
 - \[Change Request\] : Comentário
 - Exemplo de Comentário para task desenvolvida pelos desenvolvedores.
 
