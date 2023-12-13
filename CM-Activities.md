@@ -42,3 +42,27 @@ As issues, no momento da sua criação, é recomendado a associação de uma ou 
 #### Como é avaliada a severidade de uma issue?
 
 ## Configuration Status and Accounting
+
+### Baselines
+
+* ProductBacklog
+* Development
+* Change Request
+
+#### ProductBacklog
+
+Baseline para gerenciar user stories definidas previamente no product backlog.
+
+#### Development
+
+Baseline para gerenciar user stories definidas previamente em product backlog.
+
+Change Request
+
+Baseline para gerenciar change requests da equipa de desenvolvimento.
+
+### Branches
+
+A definição de branches irá ser do seguinte formato "branchNomedoDeveloper".
+
+Exemplo: branchRicardoCunha
