@@ -17,7 +17,6 @@ Para a realização e manutenção deste projeto será utilizado **_Semantic Ver
 - \[User Story #1: Task\] : Descrição da tarefa
 - \[Change Request\] : Comentário
 - Exemplo de Comentário para task desenvolvida pelos desenvolvedores.
-- #11 
 
 **Identificação de Labels**
 
