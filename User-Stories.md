@@ -1,7 +1,3 @@
-# User Stories
-
-### Requisitos
-
 #### Product System
 
 * Nome do requisito: Criação de um formulário para ao user
@@ -15,7 +11,7 @@
 * Nome do requisito: Criação de processo e processos aglomerados
   * Categoria: Product System
   * ID: RF-1.2
-  * Descrição: Sistema deverá permitir a criação de processos unitários e processos aglomerados. 
+  * Descrição: Sistema deverá permitir a criação de processos unitários e processos aglomerados.
   * Prioridade: Essencial
   * Estado: Fixo
   * Restrições: -------
