@@ -158,21 +158,14 @@ ProcessList --|> CirculatityInfo
 
 #### Calculadora de circularidade
 
-* Nome do requisito: Resposta
+* Nome do requisito: Cálculo da Circularidade
   * ID: RF-3.1
   * Descrição: O sistema irá efetuar o cálculo do índice de circularidade para cada fluxo de input.
   * Prioridade: Essencial
   * Restrições: Deverá existir fluxos para concretização dos cálculos
   * Estado: Fixo
-  * Verificação: Realizados os cálculos, os mesmos serão disponibilizados para a secção do Product System.
-* Nome do requisito: Envio
-  * ID: RF-3.2
-  * Descrição: O sistema irá enviar os dados relativos aos resultados do cálculo da circularidade para a componente responsável pelo tratamento de dados.
-  * Prioridade: Essencial
-  * Restrições: Deverá existir cálculos
-  * Estado: Fixo
-  * Verificação: Verificando-se a existência de resultados, estes serão disponibilizados
-* Nome do Requisito: Performance
+  * Verificação: Realizados os cálculos, eles serão disponibilizados para a secção do Product System.
+* Nome do Requisito: Performance da calculadora
   * ID: RNF-3.1
   * Descrição: Tempo de resposta no cálculo do índice de circularidade e envio dos resultados é realizado em menos de 1 segundo.
   * Prioridade: Essencial
