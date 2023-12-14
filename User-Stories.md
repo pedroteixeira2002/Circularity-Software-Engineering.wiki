@@ -53,12 +53,9 @@ class Process{
     +double setMci(double mci)
     +double getMci(double mci)
 
-    +Flow setIn(Flow in)
-    +void getIn()
-
-    +Flow setOut(Flow out)
-    +void getOut()
-
+    +Flow addIn(Flow in)
+    +Flow addOut(Flow out)
+    +String toString()
 }
 
 class Flow{
@@ -104,7 +101,6 @@ class AglomeratedProcess{
     +void getName()
     +Process addProcess(Process process)
     +Process removeProcess(Process process)
-    +Process editProcess(Process process)
     -int findProcess(Process process)
     +Process seeProcess(Process process)
     +String toString()
@@ -116,7 +112,6 @@ class ProcessList{
 
     +Process addProcess(Process process)
     +Process removeProcess(Process process)
-    +Process editProcess(Process process)
     -int findProcess(Process process)
     +Process seeProcess(Process process)
     +String toString()
@@ -132,8 +127,8 @@ Process "1" o-- "1..*" Flow
 AglomeratedProcess "1" o-- "2..*" Process
 ProcessList "1" o-- "*" Process
 ProcessList "1" o-- "*" AglomeratedProcess
-Process -->Unity
-Process -->FlowCategory
+Flow -->Unity
+Flow -->FlowCategory
 ProcessList --|> CirculatityInfo
 
 @enduml
