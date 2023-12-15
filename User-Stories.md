@@ -152,7 +152,8 @@ ProcessList --|> CirculatityInfo
   * Verificação: Após exportação, um ficheiro deverá ser criado com o relatório pretendido. 
 
 ### Design
-```@startuml
+```plantuml
+@startuml
 
 class DataPersistence {
     -csvParser : CsvParser
