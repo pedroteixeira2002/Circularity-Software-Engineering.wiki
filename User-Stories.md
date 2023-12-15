@@ -149,7 +149,42 @@ ProcessList --|> CirculatityInfo
   * Prioridade: Essencial
   * Restrições: Só importa se o cálculo da circularidade estiver correto.
   * Estado: Fixo
-  * Verificação: Após exportação, um ficheiro deverá ser criado com o relatório pretendido.
+  * Verificação: Após exportação, um ficheiro deverá ser criado com o relatório pretendido. 
+
+### Design
+```@startuml
+
+class DataPersistence {
+    -csvParser : CsvParser
+    -yamlExporter : YamlExporter
+    +setDataParser(csvParser : CsvParser) : void
+    +setDataExporter(yamlExporter : YamlExporter) : void
+    +processData(filePath: String) : void
+    +exportData(externalData: List<String[]> : void
+}
+
+
+class CsvParser{
+    -filePath : String
+    +CsvParser(filePath: String)
+    +getFilePath()
+    +setFilePath(filePath : String)
+    +parse() : List<String[]>
+}
+
+class YamlExporter {
+    +YamlExporter(filePath: String)
+    +getFilePath() : String
+    +setFilePath(filePath : String)
+    +export(data : List<String[]>:void)
+}
+
+
+DataPersistence ..> CsvParser
+DataPersistence ..> YamlExporter
+
+@enduml
+```
 
 #### Calculadora de circularidade
 
