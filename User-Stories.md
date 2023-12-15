@@ -109,7 +109,7 @@ enum FlowCategory{
 }
 
 class Aglomerated{
-    -Process[] container
+    -Unitary[] container
     -private int count
 
 
@@ -129,6 +129,8 @@ class ProcessList{
     +void getName()
     +Process addProcess(Process process)
     +Process removeProcess(Process process)
+    +int getCount()
+
 
 }
 
