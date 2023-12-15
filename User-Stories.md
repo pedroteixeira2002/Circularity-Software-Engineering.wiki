@@ -155,18 +155,11 @@ ProcessList --|> CirculatityInfo
 
 * Nome do requisito: Cálculo da Circularidade
   * ID: RF-3.1
-  * Descrição: O sistema irá efetuar o cálculo do índice de circularidade para cada fluxo de input.
+  * Descrição: O sistema deverá efetuar o cálculo do índice de circularidade para cada fluxo de circularidade.
   * Prioridade: Essencial
   * Restrições: Deverá existir fluxos para concretização dos cálculos
   * Estado: Fixo
   * Verificação: Realizados os cálculos, eles serão disponibilizados para a secção do Product System.
-* Nome do Requisito: Performance da calculadora
-  * ID: RNF-3.1
-  * Descrição: Tempo de resposta no cálculo do índice de circularidade e envio dos resultados é realizado em menos de 1 segundo.
-  * Prioridade: Essencial
-  * Restrições:
-  * Estado: Fixo
-  * Verificação:
 
 ### Design
 
@@ -187,7 +180,6 @@ ProcessList --|> CirculatityInfo
     - massOfProduct: double
     - averageUsefulnessOfProduct: double
     - averageLifespanOfProduct: double
-
     +getVirginMaterials(): double
     +setVirginMaterials(virginMaterials: double): void
     +getRecycledMaterials(): double
@@ -209,7 +201,7 @@ ProcessList --|> CirculatityInfo
     +getProductUsefulness(): double
     +setProductUsefulness(productUsefulness: double): void
     +getRecycledMaterialsTotal(): double
-    +setRecycledMaterialsTotal(recoveredRecycledMaterials: double, recycledMaterials: double ): void
+    +setRecycledMaterialsTotal(recoveredRecycledMaterials: double, recycledMaterials: double): void
     +getMassOfProduct(): double
     +setMassOfProduct(virginMaterials: double, recycledMaterialsTotal: double): void
     +getAverageUsefulnessOfProduct(): double
@@ -217,13 +209,13 @@ ProcessList --|> CirculatityInfo
     +getAverageLifespanOfProduct(): double
     +setAverageLifespanOfProduct(averageLifespanOfProduct: double): void
     +{static}calculateCircularity(): double
-    -linearFlowIndex(virginMaterials: double, recoveredRecycledMaterials:double,massOfProduct: double, wasteOnSecondLife: double, wasteOnRecycling: double  ): double
+    -linearFlowIndex(virginMaterials: double, recoveredRecycledMaterials:double,massOfProduct: double, wasteOnSecondLife: double, wasteOnRecycling: double): double
     -usefulnessFactor(averageUsefulnessOfProduct: double, averageLifespanOfProduct: double,lifespan: double, productUsefulness: double): double
 
 }
-interface Calculator{
+interface Calculator {
     calculateCircularity(): double
 }
-CircularityCalculator <|.. Calculator : realization
+CircularityCalculator <|.. Calculator: realization
 @enduml
 ```
