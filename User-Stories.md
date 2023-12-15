@@ -203,22 +203,17 @@ ProcessList --|> CirculatityInfo
     +getEnergyNeededForSecondaryMaterials(): double
     +setEnergyNeededForSecondaryMaterials(energyNeededForSecondaryMaterials: double): void
     +getLifespan(): double
-    +setLifespan(lifespan: double): void
-    
+    +setLifespan(lifespan: double): void 
     +getProductUsefulness(): double
     +setProductUsefulness(productUsefulness: double): void
-    
     +getRecycledMaterialsTotal(): double
     +setRecycledMaterialsTotal(recoveredRecycledMaterials: double, recycledMaterials: double ): void
-    
     +getMassOfProduct(): double
     +setMassOfProduct(virginMaterials: double, recycledMaterialsTotal: double): void
-
     +getAverageUsefulnessOfProduct(): double
     +setAverageUsefulnessOfProduct(averageUsefulnessOfProduct: double): void
     +getAverageLifespanOfProduct(): double
     +setAverageLifespanOfProduct(averageLifespanOfProduct: double): void
-
     +{static}calculateCircularity(): double
     -linearFlowIndex(virginMaterials: double, recoveredRecycledMaterials:double,massOfProduct: double, wasteOnSecondLife: double, wasteOnRecycling: double  ): double
     -usefulnessFactor(averageUsefulnessOfProduct: double, averageLifespanOfProduct: double,lifespan: double, productUsefulness: double): double
