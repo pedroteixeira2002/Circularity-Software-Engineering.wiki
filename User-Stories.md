@@ -168,6 +168,8 @@ ProcessList --|> CirculatityInfo
   * Estado: Fixo
   * Verificação:
 
+### Design
+
 ```plantuml
 @startuml
  class CircularityCalculator{
