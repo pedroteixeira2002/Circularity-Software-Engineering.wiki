@@ -1,6 +1,6 @@
 ## Product System
 
-### Requesitos
+### Requisitos
 
 * Nome do requisito: Criação de um formulário para o user
   * Categoria: Product System
@@ -43,46 +43,62 @@
 class Process{
     -int id
     -String name
-    -Flow in[]
-    -Flow out[]
     -double mci
-
     +String setName(String name)
     +void getName()
-
     +double setMci(double mci)
     +double getMci(double mci)
-
-    +Flow addIn(Flow in)
-    +Flow addOut(Flow out)
-    +String toString()
 }
-
 class Flow{
-    -String flowName
-    -FlowCategory category
-    -double qtd
-    -Unity unity
-    -double cost
+    -String inFlowName
+    -FlowCategory inCategory
+    -double inQtd
+    -Unity inUnity
+    -double inCost
 
-    +String setFlowName(String name)
-    +void getFlowName()
+    -String outFlowName
+    -FlowCategory outCategory
+    -double outQtd
+    -Unity outUnity
+    -double outCost
 
-    +FlowCategory setCategory(FlowCategory category)
-    +void getFlowCategory()
+    +String setInFlowName(String name)
+    +String setOutFlowName(String name)
+    +void getInFlowName()
+    +void getOutFlowName()
 
-    +double setQtd(double qtd)
-    +void setQtd()
+    +FlowCategory setInCategory(FlowCategory category)
+    +FlowCategory setOutCategory(FlowCategory category)
+    +String getInCategory()
+    +String getOutCategory()
 
-    +Unity setUnity(Unity unity)
-    +void getUnity()
+    +double setInQtd(double qtd)
+    +double setOutQtd(double qtd)
+    +void getInQtd()
+    +void getOutQtd()
 
-    +double setCost(double cost)
-    +void getCost()
+    +Unity setInUnity(Unity unity)
+    +Unity setOutUnity(Unity unity)
+    +void getInUnity()
+    +void getOutUnity()
 
-    +String toString()
-
+    +double setInCost(double cost)
+    +double setOutCost(double cost)
+    +void getInCost()
+    +void getOutCost()
+    
 }
+
+
+class Unitary{
+    -Flow[] flow
+    -int count
+
+    +Flow addFlow(Flow flow)
+    +Flow removeFlow(Flow flow)
+    +Flow[] getFlows()
+}
+
 
 enum Unity{
 
@@ -92,44 +108,47 @@ enum FlowCategory{
 
 }
 
-class AglomeratedProcess{
-    -String name
-    -Process list[]
-    -double mci
+class Aglomerated{
+    -Process[] container
+    -private int count
 
-    +String setName(String name)
-    +void getName()
+
     +Process addProcess(Process process)
     +Process removeProcess(Process process)
-    -int findProcess(Process process)
-    +Process seeProcess(Process process)
-    +String toString()
+    +int getNProcesses();
+    +Process[] getContainer();
 
 }
 
 class ProcessList{
-    -Process list[]
-
+    -Process[] list
+    -String name
+    -int count
+    
+    +String setName(String name)
+    +void getName()
     +Process addProcess(Process process)
     +Process removeProcess(Process process)
-    -int findProcess(Process process)
-    +Process seeProcess(Process process)
-    +String toString()
+
 }
 
 interface CirculatityInfo{
-    +void sendList();
+    +Process[] sendList();
 }
 
 
 
-Process "1" o-- "1..*" Flow
-AglomeratedProcess "1" o-- "2..*" Process
-ProcessList "1" o-- "*" Process
-ProcessList "1" o-- "*" AglomeratedProcess
-Flow -->Unity
-Flow -->FlowCategory
-ProcessList --|> CirculatityInfo
+Unitary --left--|> Process
+Aglomerated --left--|>Process
+Flow  -up-> Unity
+Flow -up-> FlowCategory
+ProcessList .down.|>CirculatityInfo
+
+Unitary "1" --left--> "1..*"Flow
+Aglomerated "1" *-- "2..*" Unitary
+ProcessList "1" --> "0..*" Unitary
+ProcessList "1" --left--> "0..*" Aglomerated
+
 
 @enduml
 ```
@@ -149,9 +168,10 @@ ProcessList --|> CirculatityInfo
   * Prioridade: Essencial
   * Restrições: Só importa se o cálculo da circularidade estiver correto.
   * Estado: Fixo
-  * Verificação: Após exportação, um ficheiro deverá ser criado com o relatório pretendido. 
+  * Verificação: Após exportação, um ficheiro deverá ser criado com o relatório pretendido.
 
 ### Design
+
 ```plantuml
 @startuml
 
