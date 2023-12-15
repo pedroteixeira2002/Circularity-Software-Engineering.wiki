@@ -167,3 +167,66 @@ ProcessList --|> CirculatityInfo
   * Restrições:
   * Estado: Fixo
   * Verificação:
+
+```plantuml
+@startuml
+ class CircularityCalculator{
+    - virginMaterials: double
+    - recycledMaterials: double
+    - recoveredRecycledMaterials: double
+    - wasteToObliterate: double
+    - wasteOnRecycling: double
+    - wasteOnSecondLife: double
+    - energyNeededForMainMaterials: double
+    - energyNeededForSecondaryMaterials: double
+    - lifespan: double
+    - productUsefulness: double
+    - recycledMaterialsTotal: double
+    - massOfProduct: double
+    - averageUsefulnessOfProduct: double
+    - averageLifespanOfProduct: double
+
+    +getVirginMaterials(): double
+    +setVirginMaterials(virginMaterials: double): void
+    +getRecycledMaterials(): double
+    +setRecycledMaterials(recycledMaterials: double): void
+    +getRecoveredRecycledMaterials(): double
+    +setRecoveredRecycledMaterials(recoveredRecycledMaterials: double): void
+    +getWasteToObliterate(): double
+    +setWasteToObliterate(virginMaterials: double, recoveredRecycledMaterials: double): void
+    +getWasteOnRecycling(): double
+    +setWasteOnRecycling(wasteOnRecycling: double): void
+    +getWasteOnSecondLife(): double
+    +setWasteOnSecondLife(wasteOnSecondLife: double): void
+    +getEnergyNeededForMainMaterials(): double
+    +setEnergyNeededForMainMaterials(energyNeededForMainMaterials: double): void
+    +getEnergyNeededForSecondaryMaterials(): double
+    +setEnergyNeededForSecondaryMaterials(energyNeededForSecondaryMaterials: double): void
+    +getLifespan(): double
+    +setLifespan(lifespan: double): void
+    
+    +getProductUsefulness(): double
+    +setProductUsefulness(productUsefulness: double): void
+    
+    +getRecycledMaterialsTotal(): double
+    +setRecycledMaterialsTotal(recoveredRecycledMaterials: double, recycledMaterials: double ): void
+    
+    +getMassOfProduct(): double
+    +setMassOfProduct(virginMaterials: double, recycledMaterialsTotal: double): void
+
+    +getAverageUsefulnessOfProduct(): double
+    +setAverageUsefulnessOfProduct(averageUsefulnessOfProduct: double): void
+    +getAverageLifespanOfProduct(): double
+    +setAverageLifespanOfProduct(averageLifespanOfProduct: double): void
+
+    +{static}calculateCircularity(): double
+    -linearFlowIndex(virginMaterials: double, recoveredRecycledMaterials:double,massOfProduct: double, wasteOnSecondLife: double, wasteOnRecycling: double  ): double
+    -usefulnessFactor(averageUsefulnessOfProduct: double, averageLifespanOfProduct: double,lifespan: double, productUsefulness: double): double
+
+}
+interface Calculator{
+    calculateCircularity(): double
+}
+CircularityCalculator <|.. Calculator : realization
+@enduml
+```
