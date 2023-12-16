@@ -2,6 +2,9 @@
 
 Atualmente a indústria tem vindo cada vez mais a ser pressionada para adotar estratégias de produção mais sustentáveis e aumentar o índice de circularidade dos seus produtos/serviços. Para o efeito, as empresas necessitam de caracterizar os seus processos produtivos e recolher dados acerca do fluxo de matérias nos processos de produção, a fim de determinar o seu impacto na criação de produtos mais sustentáveis e circulares.
 
+##### O que é um fluxo?
+##### O que é um fluxo?
+
 # Produto Final
 
 Com o produto final deverá ser possível:
