@@ -11,7 +11,7 @@ component "Data Persistence" {
 port " " as P1
 port " " as P2
 [DataImport] --0)- P1 : FileData
-[DataExport] -(0- P2 : ProductData
+[DataExport] -right(0- P2 : ProductData
 }
 
 P1 -up0)- [ProductSystem] : FileData
