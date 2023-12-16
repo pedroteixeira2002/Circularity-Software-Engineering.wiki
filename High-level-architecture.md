@@ -15,8 +15,8 @@ port " " as P2
 }
 
 P1 -up0)- [ProductSystem] : FileData
-P2 -down(0- [CircularityIndexCalculator] : ProductData
-[ProductSystem]  -0)- [CircularityIndexCalculator] : CircularityInfo
+P2 -up(0- [CircularityIndexCalculator]  : ProductData
+[ProductSystem]  -right0)- [CircularityIndexCalculator] : CircularityInfo
 
 
 
@@ -31,5 +31,4 @@ artifact YamlFile
 
 
 @enduml
-
 ```
