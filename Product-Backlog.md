@@ -1,6 +1,6 @@
 # Descrição do Problema
 
-Atualmente a indústria tem vindo cada vez mais a ser pressionada para adotar estratégias de produção mais sustentáveis e aumentar o índice de circularidade dos seus produtos/serviços.Para o efeito, as empresas necessitam de caracterizar os seus processos produtivos e recolher dados acerca do fluxo de matérias nos processos de produção, a fim de determinar o seu impacto na criação de produtos mais sustentáveis e circulares.
+Atualmente a indústria tem vindo cada vez mais a ser pressionada para adotar estratégias de produção mais sustentáveis e aumentar o índice de circularidade dos seus produtos/serviços. Para o efeito, as empresas necessitam de caracterizar os seus processos produtivos e recolher dados acerca do fluxo de matérias nos processos de produção, a fim de determinar o seu impacto na criação de produtos mais sustentáveis e circulares.
 
 # Produto Final
 
@@ -20,6 +20,6 @@ Especificamente, pretende-se que o sistema tenha a capacidade de configurar um p
     * Definir Tipologia de fluxos
 * Data Persistence
   * Importação dos dados a partir de um ficheiro .csv com recurso a um Parser
-  * Exportação de dados com recurso a filtros e informação obtida a partir do ProductSystem.
+  * Exportação de dados com recurso a filtros e informação obtida a partir do Product System.
 * Circularity Index Calculation
-  * Criar os métodos necessários para executar o cálculo do índice de circularidade, recorrendo a informação obtida a partir da componente ProductSystem.
+  * Criar os métodos necessários para executar o cálculo do índice de circularidade, recorrendo a informação obtida a partir da componente Product System.
