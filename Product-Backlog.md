@@ -16,7 +16,7 @@ Atualmente a indústria tem vindo cada vez mais a ser pressionada para adotar es
 
 No contexto deste projeto, a circularidade é uma métrica que avalia a eficácia de um sistema ou processo em termos de utilização e reutilização de recursos. Em outras palavras, indica a capacidade do sistema de manter o uso do material, reciclar e minimizar o desperdício.
 
-##### ** Como é calculada o índice de circularidade?**
+##### **Como é calculada o índice de circularidade?**
 
 $LFI$ - Linear Flow Index
 
