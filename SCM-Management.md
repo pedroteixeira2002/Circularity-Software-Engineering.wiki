@@ -50,14 +50,8 @@ CCB Members é qualquer pessoa na CCB Role(temporáriamente ou permanentemente).
 
 # Scrum Roles
 
-#### Scrum Master
+**Scrum Master:** O Scrum Master escolhido é o Ricardo Cunha, responsável por liderar e facilitar o processo ágil de desenvolvimento.
 
-O Scrum Master elegido vai ser o Ricardo Cunha
+**Product Owner:** Pedro Teixeira assume o papel de Product Owner, desempenhando um papel crucial na definição e priorização das necessidades do produto.
 
-#### Product owner
-
-Pedro Teixeira
-
-#### Scrum Team
-
-Paulo Silva,Miguel Ribeiro
+**Scrum Team:** A equipa Scrum é composta por o Paulo Silva e o Miguel Ribeiro.
