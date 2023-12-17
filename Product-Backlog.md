@@ -17,7 +17,7 @@ O processo é onde ocorre uma ou mais atividades de transformação do produto, 
 
 ##### Processo Unitário e Processo Agregado
 
-Um processo pode ser considerado unitário ou agregado. Um processo unitário indica que apenas contém uma atividade Um processo agregado indica que terá múltiplas atividades e cada atividade corresponde a um processo unitário. Conclui-se que um processo agregado é, como o próprio nome indica, um container de processos unitários.
+Um processo pode ser considerado unitário ou agregado. Um processo unitário indica que apenas contém uma atividade um processo agregado indica que terá múltiplas atividades e cada atividade corresponde a um processo unitário. Conclui-se que um processo agregado é, como o próprio nome indica, um container de processos unitários.
 
 #### Modelagem de materiais para efeitos de circularidade
 
