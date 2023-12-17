@@ -24,7 +24,7 @@ F(X) - Fator de utilidade
 
 **Fórmula**
 
-MCI_p = $LFI \* $F(X)
+`MCI_p = $LFI * $F(X)`
 
 Fórmulas Auxiliares
 
