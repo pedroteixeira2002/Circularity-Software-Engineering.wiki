@@ -8,7 +8,16 @@ Atualmente a indústria tem vindo cada vez mais a ser pressionada para adotar es
 
 #### O que é um processo?
 
-##### Processo Unitário vs Processo Agregado
+O processo é onde ocorre uma ou mais atividades de transformação do produto, para cada processo/atividade existem:
+
+* Fluxos de entrada correspondentes a inputs de máteria-prima;
+* Fluxos de saída, correspondentes aos outputs do process;
+* Outros fluxos de entrada e que correspondem a cofatores de produção;
+* Outros fluxos de saída e que correspondem a emissões decorrentes das tarefas de transformação.
+
+##### Processo Unitário e Processo Agregado
+
+Um processo pode ser considerado unitário ou agregado. Um processo unitário indica que apenas contém uma atividade Um processo agregado indica que terá múltiplas atividades e cada atividade corresponde a um processo unitário. Conclui-se que um processo agregado é, como o próprio nome indica, um container de processos unitários.
 
 #### Modelagem de materiais para efeitos de circularidade
 
@@ -18,19 +27,19 @@ No contexto deste projeto, a circularidade é uma métrica que avalia a eficáci
 
 ##### **Como é calculada o índice de circularidade?**
 
-$LFI$ - Linear Flow Index
+$`LFI`$ - Linear Flow Index
 
-$F(X)$ - Fator de utilidade
+$`F(X)`$ - Fator de utilidade
 
 **Fórmula**
 
-$MCI_p = LFI * F(X)$
+$`MCI_p = LFI * F(X)`$
 
 **Fórmulas Auxiliares**
 
-$F(X) = \frac{0.9}{X}, \text{ onde } X = \frac{L}{L_{\text{avg}}} \times \frac{U}{U_{\text{avg}}}$
+$`F(X) = \frac{0.9}{X}, \text{ onde } X = \frac{L}{L_{\text{avg}}} \times \frac{U}{U_{\text{avg}}}`$
 
-$LFI = \frac{2V - R}{2M + \frac{W_F - W_C}{2}}$
+$`LFI = \frac{2V - R}{2M + \frac{W_F - W_C}{2}}`$
 
 # Produto Final
 
