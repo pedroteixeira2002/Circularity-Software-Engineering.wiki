@@ -26,7 +26,11 @@ F(X) - Fator de utilidade
 
 $MCI_p = LFI * F(X)$
 
-Fórmulas Auxiliares
+**Fórmulas Auxiliares**
+
+$F(X) = \frac{0.9}{X}, \text{ onde } X = \frac{L}{L_{\text{avg}}} \times \frac{U}{U_{\text{avg}}}$
+
+$LFI = \frac{2V - R}{2M + \frac{W_F - W_C}{2}}$
 
 # Produto Final
 
