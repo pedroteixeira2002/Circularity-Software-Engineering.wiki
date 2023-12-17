@@ -18,11 +18,15 @@ No contexto deste projeto, a circularidade é uma métrica que avalia a eficáci
 
 ##### Como é calculada o índice de circularidade?
 
-                     \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
+LFI - Linear Flow Index
 
-                    |        Fórmula    ���� = ��� . �(�)     | 
+F(X) - Fator de utilidade
 
-                    \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
+**Fórmula**
+
+MCI_p = $LFI \* $F(X)
+
+Fórmulas Auxiliares
 
 # Produto Final
 
