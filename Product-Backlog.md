@@ -18,6 +18,12 @@ No contexto deste projeto, a circularidade é uma métrica que avalia a eficáci
 
 ##### Como é calculada o índice de circularidade?
 
+                     \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
+
+                    |        Fórmula    ���� = ��� . �(�)     | 
+
+                    \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
+
 # Produto Final
 
 Com o produto final deverá ser possível:
