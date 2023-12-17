@@ -4,7 +4,7 @@ Atualmente a indústria tem vindo cada vez mais a ser pressionada para adotar es
 
 #### O que é um fluxo?
 
-##### Fluxos Elementares vs Fluxos de Produto vs Fluxos de desperdício/resíduos
+O fluxo refere-se à transferência de elementos ao longo de um processo, podendo ser classificado em três tipos: **fluxos elementares** (trocas naturais de recursos sem intervenção humana), **fluxos de produto** (movimentação de bens que requer intervenção humana) e **fluxos de resíduos** (corresponde a uma substância ou objeto que será “alienado” de alguma forma). Essas categorias revelam a dinâmica entre o sistema, a intervenção humana e a sustentabilidade ambiental.
 
 #### O que é um processo?
 
@@ -20,6 +20,8 @@ O processo é onde ocorre uma ou mais atividades de transformação do produto, 
 Um processo pode ser considerado unitário ou agregado. Um processo unitário indica que apenas contém uma atividade um processo agregado indica que terá múltiplas atividades e cada atividade corresponde a um processo unitário. Conclui-se que um processo agregado é, como o próprio nome indica, um container de processos unitários.
 
 #### Modelagem de materiais para efeitos de circularidade
+
+Esta abordagem possibilita que, a partir do desperdício gerado por um processo, sejam criados novos subprodutos em vez de simplesmente tratar resíduos. Essa prática não apenas reduz os custos associados ao tratamento de resíduos, mas também pode gerar lucros, uma vez que esses subprodutos são transformados em **materiais reciclados**. É importante ressaltar que esses materiais reciclados não causam impactos ambientais, contribuindo assim para práticas mais sustentáveis e economicamente viáveis.
 
 #### **O que é a Circularidade?**
 
