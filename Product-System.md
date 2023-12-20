@@ -71,7 +71,7 @@
 | Pré-Condição | Process != null | Process = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
 | Tipo input | Process | \- - - - - - - - |
-| Restrições | \- - - - - - - - | \- - - - - - - - - |
+| Restrições | Tem de existir espaço no array | \- - - - - - - - - |
 | Resultado | Process adicionado ao array | Process não adicionado ao array |
 
 #### removeProcess
@@ -113,7 +113,7 @@
 | Pré-Condição | Product != null | Product = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
 | Tipo input | Product | \- - - - - - - - |
-| Restrições | \- - - - - - - - | \- - - - - - - - - |
+| Restrições | Tem de existir espaço no array | \- - - - - - - - - |
 | Resultado | Product adicionado ao array | Product não adicionado ao array |
 
 #### removeProduct
