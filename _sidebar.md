@@ -29,6 +29,11 @@
 <details>
 <summary> Testing </summary>
 [ProductSystem](Product%20System)
+1. [Test Case Specification](Test%20Case%20Specification)<br>
+   1.1 [Features](Features%20) 
+   1.2 [Detalhes da abordagem aos testes](Detalhes%20da%20abordagem%20aos%20testes)
+   1.3 [Identificação dos testes](Identificação%20dos%20testes)
+   1.4 [Critérios aprovação ou falha das features](Critérios%20aprovação%20ou%20falha%20das%20features)
 
 </details>
 
