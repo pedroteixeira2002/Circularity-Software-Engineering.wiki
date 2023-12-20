@@ -20,6 +20,16 @@
 | Restrições | Flow tem de existir | \- - - - - - - - - |
 | Resultado | Flow removido do array | Flow não removido do array |
 
+#### findFlow
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | flowName != null | flowName = null |
+| Nº Inputs | 1 | \<1 ou \>1 |
+| Tipo input | String | \- - - - - - - - |
+| Restrições | Flow tem de existir | \- - - - - - - - - |
+| Resultado | Retorna a posiçao do flow | Não encontra a posição do flow |
+
 # Aglomerated
 
 #### addUnitary
@@ -41,6 +51,16 @@
 | Tipo input | Unitary | \- - - - - - - - |
 | Restrições | \- - - - - - - - | \- - - - - - - - - |
 | Resultado | Unitary removido do array | unitary não removido do array |
+
+#### findUnitary
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | id != null | id = null |
+| Nº Inputs | 1 | \<1 ou \>1 |
+| Tipo input | int | \- - - - - - - - |
+| Restrições | Unitary tem de existir | \- - - - - - - - - |
+| Resultado | Retorna a posiçao do processo unitario | Não encontra a posição do processo unitario |
 
 # Product
 
@@ -64,6 +84,26 @@
 | Restrições | \- - - - - - - - | \- - - - - - - - - |
 | Resultado | Process removido do array | Process não removido do array |
 
+#### findProcess
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | id != null | id = null |
+| Nº Inputs | 1 | \<1 ou \>1 |
+| Tipo input | int | \- - - - - - - - |
+| Restrições | Processo tem de existir | \- - - - - - - - - |
+| Resultado | Retorna a posiçao do processo | Não encontra a posição do processo |
+
+#### expandCapacity
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | \- - - - - - - - | \- - - - - - |
+| Nº Inputs | \- - - - - - - - - | \- - - - - - - - |
+| Tipo input | \- - - - - - - - - | \- - - - - - - - |
+| Restrições | Process\[\] tem de estar cheio | \- - - - - - - - - |
+| Resultado | Aumenta a capacidade maxima do array | Não permite aumentar o espaço maximo |
+
 # Productlist
 
 #### addProduct
@@ -85,4 +125,24 @@
 | Tipo input | Product | \- - - - - - - - |
 | Restrições | \- - - - - - - - | \- - - - - - - - - |
 | Resultado | Product removido do array | Product não removido do array |
+
+#### findProduct
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | ProductName != null | ProductName = null |
+| Nº Inputs | 1 | \<1 ou \>1 |
+| Tipo input | String | \- - - - - - - - |
+| Restrições | Product tem de existir | \- - - - - - - - - |
+| Resultado | Retorna a posiçao do processo produto | Não encontra a posição do produto |
+
+#### expandCapacity
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | \- - - - - - - - | \- - - - - - |
+| Nº Inputs | \- - - - - - - - - | \- - - - - - - - |
+| Tipo input | \- - - - - - - - - | \- - - - - - - - |
+| Restrições | List\[\] tem de estar cheio | \- - - - - - - - - |
+| Resultado | Aumenta a capacidade maxima do array | Não permite aumentar o espaço maximo |
 
