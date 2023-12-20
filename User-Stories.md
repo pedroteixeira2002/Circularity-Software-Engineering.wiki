@@ -44,63 +44,52 @@ class Process{
     -int id
     -String name
     -double mci
+
     +String setName(String name)
     +void getName()
     +double setMci(double mci)
     +double getMci(double mci)
 }
 class Flow{
-    -String inFlowName
-    -FlowCategory inCategory
-    -double inQtd
-    -Unity inUnity
-    -double inCost
+    -String FlowName
+    -FlowCategory Category
+    -double qtd
+    -Unit unit
+    -double cost
 
-    -String outFlowName
-    -FlowCategory outCategory
-    -double outQtd
-    -Unity outUnity
-    -double outCost
+    +String setFlowName(String name)
+    +void getFlowName()
 
-    +String setInFlowName(String name)
-    +String setOutFlowName(String name)
-    +void getInFlowName()
-    +void getOutFlowName()
+    +FlowCategory setCategory(FlowCategory category)
+    +String getCategory()
 
-    +FlowCategory setInCategory(FlowCategory category)
-    +FlowCategory setOutCategory(FlowCategory category)
-    +String getInCategory()
-    +String getOutCategory()
+    +double setQtd(double qtd)
+    +void getQtd()
 
-    +double setInQtd(double qtd)
-    +double setOutQtd(double qtd)
-    +void getInQtd()
-    +void getOutQtd()
+    +Unit setUnit(Unit unit)
+    +void getUnit()
 
-    +Unity setInUnity(Unity unity)
-    +Unity setOutUnity(Unity unity)
-    +void getInUnity()
-    +void getOutUnity()
+    +double setCost(double cost)
+    +void getCost()
 
-    +double setInCost(double cost)
-    +double setOutCost(double cost)
-    +void getInCost()
-    +void getOutCost()
-    
 }
 
 
 class Unitary{
-    -Flow[] flow
+    -Flow[] output
+    -Flow[] input
     -int count
 
-    +Flow addFlow(Flow flow)
-    +Flow removeFlow(Flow flow)
-    +Flow[] getFlows()
+    +Flow addFlowOutput(Flow output)
+    +Flow removeFlowOutput(Flow output)
+    +Flow addFlowInput(Flow input)
+    +Flow removeFlowInput(Flow input)
+    +output[] getFlows()
+    +input[] getFlows()
 }
 
 
-enum Unity{
+enum Unit{
 
 }
 
@@ -110,7 +99,7 @@ enum FlowCategory{
 
 class Aglomerated{
     -Unitary[] container
-    -private int count
+    -int count
 
 
     +Process addProcess(Process process)
@@ -119,40 +108,57 @@ class Aglomerated{
     +Process[] getContainer();
 
 }
-
-class ProcessList{
-    -Process[] list
+class Product{
     -String name
-    -int count
-    
-    +String setName(String name)
-    +void getName()
+    -int tempoVida
+    -int utilidadeProd
+    -Process[] process
+
+     +String setName(String name)
+     +void getName()
+
+    +int setTempoVida(int tempoVida)
+    +void getTempoVida()
+
+    +int setUtilidadeProd(int utilidadeProd)
+     +void getUtilidadeProd()
+
     +Process addProcess(Process process)
     +Process removeProcess(Process process)
+}
+
+class ProductList{
+    -Product[] list
+    -String name
+    -int count
+
+    +String setName(String name)
+    +void getName()
     +int getCount()
+    +Product addProduct(Product list)
+    +Product removeProduct(Product list)
 
 
 }
 
-interface CirculatityInfo{
-    +Process[] sendList();
-}
+
 
 
 
 Unitary --left--|> Process
 Aglomerated --left--|>Process
-Flow  -up-> Unity
+Flow  -up-> Unit
 Flow -up-> FlowCategory
-ProcessList .down.|>CirculatityInfo
+
 
 Unitary "1" --left--> "1..*"Flow
 Aglomerated "1" *-- "2..*" Unitary
-ProcessList "1" --> "0..*" Unitary
-ProcessList "1" --left--> "0..*" Aglomerated
-
+Product "1" --> "0..*" Unitary
+Product "1" --left--> "0..*" Aglomerated
+ProductList "1" -up-> "0..*" Product
 
 @enduml
+
 ```
 
 #### Data Persistence
