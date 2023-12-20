@@ -39,21 +39,17 @@
 
 ```plantuml
 @startuml
-
-class Process{
+abstract class Process{
     -int id
     -String name
-    -double mci
 
     +String setName(String name)
     +void getName()
-    +double setMci(double mci)
-    +double getMci(double mci)
 }
 class Flow{
     -String FlowName
     -FlowCategory Category
-    -double qtd
+    -double quantity
     -Unit unit
     -double cost
 
@@ -63,8 +59,8 @@ class Flow{
     +FlowCategory setCategory(FlowCategory category)
     +String getCategory()
 
-    +double setQtd(double qtd)
-    +void getQtd()
+    +double setQuantity(double quantity)
+    +void getQuantity()
 
     +Unit setUnit(Unit unit)
     +void getUnit()
@@ -73,8 +69,6 @@ class Flow{
     +void getCost()
 
 }
-
-
 class UnitaryProcess{
     -Flow[] output
     -Flow[] input
@@ -87,17 +81,13 @@ class UnitaryProcess{
     +output[] getFlows()
     +input[] getFlows()
 }
-
-
 enum UnitTypeEnum{
 
 }
-
 enum FlowCategory{
 
 }
-
-class AglomeratedProcess{
+class AggregatedProcess{
     -UnitaryProcess[] container
     -int count
 
@@ -117,10 +107,10 @@ class Product{
      +String setName(String name)
      +void getName()
 
-    +int setLifespan(int tempoVida)
+    +int setLifespan(int lifespan)
     +void getLifespan()
 
-    +int setProductUsefulness (int utilidadeProd)
+    +int setProductUsefulness (int productUsefulness)
      +void getProductUsefulness()
 
     +Process addProcess(Process process)
@@ -137,26 +127,19 @@ class ProductList{
     +int getCount()
     +Product addProduct(Product list)
     +Product removeProduct(Product list)
-
-
 }
 
+UnitaryProcess -down-|> Process
+AggregatedProcess -down-|>Process
+Flow  -down-> UnitTypeEnum
+Flow -down-> FlowCategory
 
 
-
-
-UnitaryProcess --left--|> Process
-AglomeratedProcess --left--|>Process
-Flow  -up-> Unit
-Flow -up-> FlowCategory
-
-
-UnitaryProcess "1" --left--> "1..*"Flow
-AglomeratedProcess "1" *-- "2..*" UnitaryProcess
-Product "1" --> "0..*" Unitary
-Product "1" --left--> "0..*" AglomeratedProcess
-ProductList "1" -up-> "0..*" Product
-
+UnitaryProcess "1" *-down- "1..*" Flow
+AggregatedProcess "1..*" --right--- "2..*" UnitaryProcess
+Product "1" *-- "0..*" UnitaryProcess
+Product "1" *-- "0..*" AggregatedProcess
+ProductList   "1"   -->   "0*"   Product
 @enduml
 
 ```
