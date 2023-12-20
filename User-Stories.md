@@ -33,7 +33,7 @@
   * Prioridade: Essencial
   * Estado: Fixo
   * Restrições: -------
-  * Verificação: Após a criação, os processos conservados serão apresentados em uma lista para fácil consulta.Design
+  * Verificação: Após a criação, os processos conservados serão apresentados em uma lista para fácil consulta
 
 ### Design
 
@@ -75,7 +75,7 @@ class Flow{
 }
 
 
-class Unitary{
+class UnitaryProcess{
     -Flow[] output
     -Flow[] input
     -int count
@@ -89,7 +89,7 @@ class Unitary{
 }
 
 
-enum Unit{
+enum UnitTypeEnum{
 
 }
 
@@ -97,8 +97,8 @@ enum FlowCategory{
 
 }
 
-class Aglomerated{
-    -Unitary[] container
+class AglomeratedProcess{
+    -UnitaryProcess[] container
     -int count
 
 
@@ -110,18 +110,18 @@ class Aglomerated{
 }
 class Product{
     -String name
-    -int tempoVida
-    -int utilidadeProd
+    -int lifespan
+    -int productUsefulness
     -Process[] process
 
      +String setName(String name)
      +void getName()
 
-    +int setTempoVida(int tempoVida)
-    +void getTempoVida()
+    +int setLifespan(int tempoVida)
+    +void getLifespan()
 
-    +int setUtilidadeProd(int utilidadeProd)
-     +void getUtilidadeProd()
+    +int setProductUsefulness (int utilidadeProd)
+     +void getProductUsefulness()
 
     +Process addProcess(Process process)
     +Process removeProcess(Process process)
@@ -145,16 +145,16 @@ class ProductList{
 
 
 
-Unitary --left--|> Process
-Aglomerated --left--|>Process
+UnitaryProcess --left--|> Process
+AglomeratedProcess --left--|>Process
 Flow  -up-> Unit
 Flow -up-> FlowCategory
 
 
-Unitary "1" --left--> "1..*"Flow
-Aglomerated "1" *-- "2..*" Unitary
+UnitaryProcess "1" --left--> "1..*"Flow
+AglomeratedProcess "1" *-- "2..*" UnitaryProcess
 Product "1" --> "0..*" Unitary
-Product "1" --left--> "0..*" Aglomerated
+Product "1" --left--> "0..*" AglomeratedProcess
 ProductList "1" -up-> "0..*" Product
 
 @enduml
