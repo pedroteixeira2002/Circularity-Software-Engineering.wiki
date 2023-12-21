@@ -10,7 +10,7 @@
 | Restrições | Têm de existir espaço no array | \- - - - - - - - - |
 | Resultado | Flow adicionado ao array | Flow não adicionado ao array |
 
-#### removeFlow
+#### removeFlowInput/removeFlowOutput
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
