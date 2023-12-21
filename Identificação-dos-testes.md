@@ -540,3 +540,281 @@
 </tr>
 </table>
 
+#### FindUnitaryProcess
+
+<table>
+<tr>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>ECP</td>
+<td>
+
+`String name`
+</td>
+<td>
+
+`UnitaryProcess un = new UnitaryProcess`
+
+`AggregatedProcess ap = new AggregatedProcess`
+
+`ap.addUnitaryProcess(un)`
+
+`ap.findUnitaryProcess(name)`
+</td>
+<td>
+
+`0`
+</td>
+</tr>
+<tr>
+<td>BVA</td>
+<td>
+
+`String name`
+</td>
+<td>
+
+`UnitaryProcess un = new UnitaryProcess`
+
+`AggregatedProcess ap = new AggregatedProcess`
+
+`ap.findUnitaryProcess(name)`
+</td>
+<td>
+
+`-1`
+</td>
+</tr>
+<tr>
+<td>BVA</td>
+<td>
+
+`String name`
+</td>
+<td>
+
+`name=null`
+
+`UnitaryProcess un = new UnitaryProcess`
+
+`AggregatedProcess ap = new AggregatedProcess`
+
+`ap.findUnitaryProcess(name)`
+</td>
+<td>
+
+`name cannot be null`
+</td>
+</tr>
+</table>
+
+## ProductList
+
+#### addProduct
+
+<table>
+<tr>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>ECP</td>
+<td>
+
+`Product prod`
+</td>
+<td>
+
+`ProductList list = new ProductList`
+
+`list.addProduct(prod)`
+</td>
+<td>
+
+`list.getCount==1`
+</td>
+</tr>
+<tr>
+<td>BVA</td>
+<td>
+
+`Product prod`
+</td>
+<td>
+
+`prod = null`
+
+`ProductList list = new ProductList`
+
+`list.addProduct(prod)`
+</td>
+<td>
+
+`Product cannot be null`
+</td>
+</tr>
+<tr>
+<td>BVA</td>
+<td>
+
+`UnitaryProcess un`
+</td>
+<td>
+
+`int max = 0`
+
+`ProductList list = new ProductList`
+
+`list.addProduct(prod)`
+</td>
+<td>
+
+`list.sendList.lenght>0`
+
+`list.getCount==1`
+</td>
+</tr>
+</table>
+
+#### removeUnitaryProcess
+
+<table>
+<tr>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>ECP</td>
+<td>
+
+`String unitaryName`
+</td>
+<td>
+
+`AggregatedProcess ap = new AggregatedProcess`
+
+`ap.addUnitaryProcess(un)`
+
+`ap.removeUnitaryProcess(unitaryName)`
+</td>
+<td>
+
+`ap.getNProcesses==0`
+</td>
+</tr>
+<tr>
+<td>BVA</td>
+<td>
+
+`String unitaryName`
+</td>
+<td>
+
+`AggregatedProcess ap = new AggregatedProcess`
+
+`ap.removeUnitaryProcess(unitaryName)`
+</td>
+<td>
+
+`unitaryName doesn't exist`
+</td>
+</tr>
+<tr>
+<td>BVA</td>
+<td>
+
+`String unitaryName`
+</td>
+<td>
+
+`AggregatedProcess ap = new AggregatedProcess`
+
+`ap.removeUnitaryProcess(unitaryName)`
+</td>
+<td>
+
+`unitaryName cannot be null`
+</td>
+</tr>
+</table>
+
+#### FindUnitaryProcess
+
+<table>
+<tr>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>ECP</td>
+<td>
+
+`String name`
+</td>
+<td>
+
+`UnitaryProcess un = new UnitaryProcess`
+
+`AggregatedProcess ap = new AggregatedProcess`
+
+`ap.addUnitaryProcess(un)`
+
+`ap.findUnitaryProcess(name)`
+</td>
+<td>
+
+`0`
+</td>
+</tr>
+<tr>
+<td>BVA</td>
+<td>
+
+`String name`
+</td>
+<td>
+
+`UnitaryProcess un = new UnitaryProcess`
+
+`AggregatedProcess ap = new AggregatedProcess`
+
+`ap.findUnitaryProcess(name)`
+</td>
+<td>
+
+`-1`
+</td>
+</tr>
+<tr>
+<td>BVA</td>
+<td>
+
+`String name`
+</td>
+<td>
+
+`name=null`
+
+`UnitaryProcess un = new UnitaryProcess`
+
+`AggregatedProcess ap = new AggregatedProcess`
+
+`ap.findUnitaryProcess(name)`
+</td>
+<td>
+
+`name cannot be null`
+</td>
+</tr>
+</table>
+
