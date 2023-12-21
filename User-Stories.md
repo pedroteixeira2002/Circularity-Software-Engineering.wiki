@@ -94,8 +94,8 @@ class AggregatedProcess{
     -int count
 
 
-    +Process addProcess(Process process)
-    +Process removeProcess(Process process)
+    +Process addProcess(UnitaryProcess process)
+    +Process removeProcess(UnitaryProcess process)
     +int getNProcesses();
     +Process[] getContainer();
 
