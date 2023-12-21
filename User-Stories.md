@@ -45,6 +45,7 @@ abstract class Process{
 
     +String setName(String name)
     +void getName()
+    -expandCapacity()
 }
 class Flow{
     -String FlowName
@@ -80,6 +81,7 @@ class UnitaryProcess{
     +Flow removeFlowInput(Flow input)
     +output[] getFlows()
     +input[] getFlows()
+    -int findFlow(String flowName)
 }
 enum UnitTypeEnum{
 
@@ -96,6 +98,7 @@ class AggregatedProcess{
     +Process removeProcess(Process process)
     +int getNProcesses();
     +Process[] getContainer();
+    -int findUnitaryProcess(String name)
 
 }
 class Product{
@@ -115,6 +118,9 @@ class Product{
 
     +Process addProcess(Process process)
     +Process removeProcess(Process process)
+    -expandCapacity()
+    -int findProcess(String name)
+
 }
 
 class ProductList{
@@ -127,6 +133,8 @@ class ProductList{
     +int getCount()
     +Product addProduct(Product list)
     +Product removeProduct(Product list)
+    -expandCapacity()
+    -int findProduct(String name)
 }
 
 UnitaryProcess -down-|> Process
