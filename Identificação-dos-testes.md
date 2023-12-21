@@ -671,6 +671,8 @@
 
 `ProductList list = new ProductList`
 
+`list.list[max]`
+
 `list.addProduct(prod)`
 </td>
 <td>
@@ -720,9 +722,7 @@
 
 `ProductList list = new ProductList`
 
-`list.addProduct(prod)`
-
-`list.removeProduct(productName1)`
+`list.removeProduct(productName)`
 </td>
 <td>
 
@@ -737,9 +737,11 @@
 </td>
 <td>
 
+`productName= null`
+
 `ProductList list = new ProductList`
 
-`list.removeProduct(productName1)`
+`list.removeProduct(productName)`
 </td>
 <td>
 
@@ -786,9 +788,7 @@
 
 `ProductList list = new ProductList`
 
-`list.addProduct(prod)`
-
-`list.findProduct(name1)`
+`list.findProduct(name)`
 </td>
 <td>
 
@@ -806,8 +806,6 @@
 `name=null`
 
 `ProductList list = new ProductList`
-
-`list.addProduct(prod)`
 
 `list.findProduct(name)`
 </td>
