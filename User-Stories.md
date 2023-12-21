@@ -38,6 +38,118 @@
 ### Design
 
 ```plantuml
-String outputName
+@startuml
+abstract class Process{
+    -int id
+    -String name
+
+    +String setName(String name)
+    +void getName()
+}
+class Flow{
+    -String FlowName
+    -FlowCategory Category
+    -double quantity
+    -Unit unit
+    -double cost
+
+    +String setFlowName(String name)
+    +void getFlowName()
+
+    +FlowCategory setCategory(FlowCategory category)
+    +String getCategory()
+
+    +double setQuantity(double quantity)
+    +void getQuantity()
+
+    +Unit setUnit(Unit unit)
+    +void getUnit()
+
+    +double setCost(double cost)
+    +void getCost()
+
+}
+class UnitaryProcess{
+    -Flow[] output
+    -Flow[] input
+    -int count
+
+    +Flow addFlowOutput(Flow output)
+    +Flow removeFlowOutput(String flowName)
+    +Flow addFlowInput(Flow input)
+    +Flow removeFlowInput(String flowName)
+    +output[] getFlows()
+    +input[] getFlows()
+    -expandCapacity()
+    -int findInFlow(String flowName)
+    -int findOutFlow(String flowName)
+
+}
+enum UnitTypeEnum{
+
+}
+enum FlowCategory{
+
+}
+class AggregatedProcess{
+    -UnitaryProcess[] container
+    -int count
+
+
+    +Process addUnitaryProcess(UnitaryProcess process)
+    +Process removeUnitaryProcess(String unitaryName)
+    +int getNProcesses();
+    +Process[] getContainer();
+    -expandCapacity()
+    -findUnitaryProcess(String name)
+
+}
+class Product{
+    -String name
+    -int lifespan
+    -int productUsefulness
+    -Process process
+
+     +String setName(String name)
+     +void getName()
+
+    +int setLifespan(int lifespan)
+    +void getLifespan()
+
+    +int setProductUsefulness (int productUsefulness)
+    +void getProductUsefulness()
+
+    +void getProcess()
+    +Process setProcess(Process process)
+
+
+}
+
+class ProductList{
+    -Product[] list
+    -String name
+    -int count
+
+    +String setName(String name)
+    +void getName()
+    +int getCount()
+    +Product addProduct(Product product)
+    +Product removeProduct(String productName)
+    -expandCapacity()
+    -int findProduct(String name)
+}
+
+UnitaryProcess -down-|> Process
+AggregatedProcess -down-|>Process
+Flow  -down-> UnitTypeEnum
+Flow -down-> FlowCategory
+
+
+UnitaryProcess "1" *-down- "1..*" Flow
+AggregatedProcess "1..*" --right--- "2..*" UnitaryProcess
+Product "1" *-- "0..*" UnitaryProcess
+Product "1" *-- "0..*" AggregatedProcess
+ProductList   "1"   -->   "0*"   Product
+@enduml
 
 ```
