@@ -1,0 +1,1 @@
+O critério de passagem ou falha dos testes é definido com base no resultado dos testes unitários realizados com recurso ao **_JUnit_**.
