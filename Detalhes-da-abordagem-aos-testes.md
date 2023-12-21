@@ -1,4 +1,4 @@
-# Unitary
+# UnitaryProcess
 
 #### addFlow
 
@@ -20,7 +20,7 @@
 | Restrições | Flow tem de existir | \- - - - - - - - - |
 | Resultado | Flow removido do array | Flow não removido do array |
 
-#### findFlow
+#### findInFlow/findOutFlow
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -30,9 +30,9 @@
 | Restrições | Flow tem de existir | \- - - - - - - - - |
 | Resultado | Retorna a posiçao do flow | Não encontra a posição do flow |
 
-# Aglomerated
+# AglomeratedProcess
 
-#### addUnitary
+#### addUnitaryProcess
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -42,7 +42,7 @@
 | Restrições | Têm de existir espaço no array | \- - - - - - - - - |
 | Resultado | Unitary adicionado ao array | Unitary não adicionado ao array |
 
-#### removeUnitary
+#### removeUnitaryProcess
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -52,7 +52,7 @@
 | Restrições | \- - - - - - - - | \- - - - - - - - - |
 | Resultado | Unitary removido do array | unitary não removido do array |
 
-#### findUnitary
+#### findUnitaryProcess
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
