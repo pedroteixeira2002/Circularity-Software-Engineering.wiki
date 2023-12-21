@@ -682,7 +682,7 @@
 </tr>
 </table>
 
-#### removeUnitaryProcess
+#### removeProduct
 
 <table>
 <tr>
@@ -695,58 +695,60 @@
 <td>ECP</td>
 <td>
 
-`String unitaryName`
+`String productName`
 </td>
 <td>
 
-`AggregatedProcess ap = new AggregatedProcess`
+`ProductList list = new ProductList`
 
-`ap.addUnitaryProcess(un)`
+`list.addProduct(prod)`
 
-`ap.removeUnitaryProcess(unitaryName)`
+`list.removeProduct(productName)`
 </td>
 <td>
 
-`ap.getNProcesses==0`
-</td>
-</tr>
-<tr>
-<td>BVA</td>
-<td>
-
-`String unitaryName`
-</td>
-<td>
-
-`AggregatedProcess ap = new AggregatedProcess`
-
-`ap.removeUnitaryProcess(unitaryName)`
-</td>
-<td>
-
-`unitaryName doesn't exist`
+`list.getCount==0`
 </td>
 </tr>
 <tr>
 <td>BVA</td>
 <td>
 
-`String unitaryName`
+`String productName`
 </td>
 <td>
 
-`AggregatedProcess ap = new AggregatedProcess`
+`ProductList list = new ProductList`
 
-`ap.removeUnitaryProcess(unitaryName)`
+`list.addProduct(prod)`
+
+`list.removeProduct(productName1)`
 </td>
 <td>
 
-`unitaryName cannot be null`
+`productName doesn't exist`
+</td>
+</tr>
+<tr>
+<td>BVA</td>
+<td>
+
+`String productName`
+</td>
+<td>
+
+`ProductList list = new ProductList`
+
+`list.removeProduct(productName1)`
+</td>
+<td>
+
+`productName cannot be null`
 </td>
 </tr>
 </table>
 
-#### FindUnitaryProcess
+#### FindProduct
 
 <table>
 <tr>
@@ -763,13 +765,11 @@
 </td>
 <td>
 
-`UnitaryProcess un = new UnitaryProcess`
+`ProductList list = new ProductList`
 
-`AggregatedProcess ap = new AggregatedProcess`
+`list.addProduct(prod)`
 
-`ap.addUnitaryProcess(un)`
-
-`ap.findUnitaryProcess(name)`
+`list.findProduct(name)`
 </td>
 <td>
 
@@ -784,11 +784,11 @@
 </td>
 <td>
 
-`UnitaryProcess un = new UnitaryProcess`
+`ProductList list = new ProductList`
 
-`AggregatedProcess ap = new AggregatedProcess`
+`list.addProduct(prod)`
 
-`ap.findUnitaryProcess(name)`
+`list.findProduct(name1)`
 </td>
 <td>
 
@@ -805,11 +805,11 @@
 
 `name=null`
 
-`UnitaryProcess un = new UnitaryProcess`
+`ProductList list = new ProductList`
 
-`AggregatedProcess ap = new AggregatedProcess`
+`list.addProduct(prod)`
 
-`ap.findUnitaryProcess(name)`
+`list.findProduct(name)`
 </td>
 <td>
 
