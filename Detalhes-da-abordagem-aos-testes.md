@@ -1,6 +1,6 @@
 # UnitaryProcess
 
-#### addFlow
+#### addFlowOutput/addFlowInput
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
