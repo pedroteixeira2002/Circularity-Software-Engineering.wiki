@@ -78,9 +78,10 @@ class UnitaryProcess{
     +Flow removeFlowOutput(String flowName)
     +Flow addFlowInput(Flow input)
     +Flow removeFlowInput(String flowName)
-    +output[] getFlows()
-    +input[] getFlows()
+    +output[] getInputFlows()
+    +input[] getOutputFlows()
     -expandCapacity()
+    +int getCount()
     -int findInFlow(String flowName)
     -int findOutFlow(String flowName)
 
@@ -139,6 +140,9 @@ class ProductList{
     -int findProduct(String name)
 }
 
+interface CirculatityInfo{
+    ProductList[] sendList()
+}
 UnitaryProcess -down-|> Process
 AggregatedProcess -down-|>Process
 Flow  -down-> UnitTypeEnum
@@ -147,9 +151,11 @@ Flow -down-> FlowCategory
 
 UnitaryProcess "1" *-down- "1..*" Flow
 AggregatedProcess "1..*" --right--- "2..*" UnitaryProcess
-Product "1" *-- "0..*" UnitaryProcess
-Product "1" *-- "0..*" AggregatedProcess
+Product "1" *-- "0..1" UnitaryProcess
+Product "1" *-- "0..1" AggregatedProcess
 ProductList   "1"   -->   "0*"   Product
+ProductList .down.|>CirculatityInfo
+
 @enduml
 
 ```
