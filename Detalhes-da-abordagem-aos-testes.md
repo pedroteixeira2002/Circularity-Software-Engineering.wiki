@@ -62,48 +62,6 @@
 | Restrições | Unitary tem de existir | \- - - - - - - - - |
 | Resultado | Retorna a posiçao do processo unitario | Não encontra a posição do processo unitario |
 
-# Product
-
-#### addProcess
-
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição | Process != null | Process = null |
-| Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | Process | \- - - - - - - - |
-| Restrições | Tem de existir espaço no array | \- - - - - - - - - |
-| Resultado | Process adicionado ao array | Process não adicionado ao array |
-
-#### removeProcess
-
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição | Process != null | Process = null |
-| Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | Process | \- - - - - - - - |
-| Restrições | \- - - - - - - - | \- - - - - - - - - |
-| Resultado | Process removido do array | Process não removido do array |
-
-#### findProcess
-
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição | id != null | id = null |
-| Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | int | \- - - - - - - - |
-| Restrições | Processo tem de existir | \- - - - - - - - - |
-| Resultado | Retorna a posiçao do processo | Não encontra a posição do processo |
-
-#### expandCapacity
-
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição | \- - - - - - - - | \- - - - - - |
-| Nº Inputs | \- - - - - - - - - | \- - - - - - - - |
-| Tipo input | \- - - - - - - - - | \- - - - - - - - |
-| Restrições | Process\[\] tem de estar cheio | \- - - - - - - - - |
-| Resultado | Aumenta a capacidade maxima do array | Não permite aumentar o espaço maximo |
-
 # Productlist
 
 #### addProduct
