@@ -2,102 +2,23 @@
 
 #### addFlowOutput/addFlowInput
 
-<table>
-<tr>
-<th>Critérios</th>
-<th>Caso Válido</th>
-<th>Caso Inválido</th>
-</tr>
-<tr>
-<td>Pré-Condição</td>
-<td>
-
-List\<Flow\> criada
-
-Flow !=null
-</td>
-<td>
-
-List\<Flow\> não criada
-
-Flow = null
-</td>
-</tr>
-<tr>
-<td>Nº Inputs</td>
-<td>1</td>
-<td>
-
-\<1 ou \>1
-</td>
-</tr>
-<tr>
-<td>Tipo input</td>
-<td>Flow</td>
-<td>!Flow</td>
-</tr>
-<tr>
-<td>Restrições</td>
-<td>
-
-\-
-</td>
-<td>
-
-\-
-</td>
-</tr>
-<tr>
-<td>Resultado</td>
-<td>Flow adicionado a lista</td>
-<td>Flow não adicionado a lista</td>
-</tr>
-</table>
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | Flow !=null | Flow = null |
+| Nº Inputs | 1 | \<1 ou \>1 |
+| Tipo input | Flow | !Flow |
+| Restrições | \- | \- |
+| Resultado | Flow adicionado a lista | Flow não adicionado a lista |
 
 #### removeFlowInput/removeFlowOutput
 
-<table>
-<tr>
-<th>Critérios</th>
-<th>Caso Válido</th>
-<th>Caso Inválido</th>
-</tr>
-<tr>
-<td>Pré-Condição</td>
-<td>
-
-
-Flow != null
-</td>
-<td>Flow = null</td>
-</tr>
-<tr>
-<td>Nº Inputs</td>
-<td>1</td>
-<td>
-
-\<1 ou \>1
-</td>
-</tr>
-<tr>
-<td>Tipo input</td>
-<td>Flow</td>
-<td>!Flow</td>
-</tr>
-<tr>
-<td>Restrições</td>
-<td>Flow tem de existir</td>
-<td>
-
-\- - - - - - - - -
-</td>
-</tr>
-<tr>
-<td>Resultado</td>
-<td>Flow removido da lista</td>
-<td>Flow não removido da lista</td>
-</tr>
-</table>
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | Flow !=null | Flow = null |
+| Nº Inputs | 1 | \<1 ou \>1 |
+| Tipo input | Flow | !Flow |
+| Restrições | Flow tem de existir | \- - - - - - - - - |
+| Resultado | Flow removido da lista | Flow não removido da lista |
 
 #### findInFlow/findOutFlow
 
@@ -118,8 +39,8 @@ Flow != null
 | Pré-Condição | Unitary != null | Unitary = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
 | Tipo input | Unitary | !Unitary |
-| Restrições | List\<UnitaryProcess\> instaciada | \- - - - - - - - - |
-| Resultado | Unitary adicionado ao array | Unitary não adicionado ao array |
+| Restrições | \- | \- |
+| Resultado | Unitary adicionado a lista | Unitary não adicionado a lista |
 
 #### removeUnitaryProcess
 
@@ -128,7 +49,7 @@ Flow != null
 | Pré-Condição | Unitary != null | Unitary = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
 | Tipo input | Unitary | !Unitary |
-| Restrições | \- - - - - - - - | \- - - - - - - - - |
+| Restrições | Unitary tem de existir | \- - - - - - - - - |
 | Resultado | Unitary removido da lista | unitary não removido do array |
 
 #### findUnitaryProcess
@@ -137,8 +58,8 @@ Flow != null
 |-----------|-------------|---------------|
 | Pré-Condição | id != null | id = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | int | \- - - - - - - - |
-| Restrições | Unitary tem de existir | \- - - - - - - - - |
+| Tipo input | int | !int |
+| Restrições | Unitary tem de existir | \- |
 | Resultado | Retorna a posiçao do processo unitario | Não encontra a posição do processo unitario |
 
 # Productlist
@@ -149,9 +70,9 @@ Flow != null
 |-----------|-------------|---------------|
 | Pré-Condição | Product != null | Product = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | Product | \- - - - - - - - |
-| Restrições | Tem de existir espaço no array | \- - - - - - - - - |
-| Resultado | Product adicionado ao array | Product não adicionado ao array |
+| Tipo input | Product | !Product |
+| Restrições | \- | \- |
+| Resultado | Product adicionado a lista | Product não adicionado a lista |
 
 #### removeProduct
 
@@ -159,9 +80,9 @@ Flow != null
 |-----------|-------------|---------------|
 | Pré-Condição | Product != null | Product = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | Product | \- - - - - - - - |
-| Restrições | \- - - - - - - - | \- - - - - - - - - |
-| Resultado | Product removido do array | Product não removido do array |
+| Tipo input | Product | !Product |
+| Restrições | \- | \- |
+| Resultado | Product removido da lista | Product não removido da lista |
 
 #### findProduct
 
@@ -169,17 +90,8 @@ Flow != null
 |-----------|-------------|---------------|
 | Pré-Condição | ProductName != null | ProductName = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | String | \- - - - - - - - |
+| Tipo input | String | !String |
 | Restrições | Product tem de existir | \- - - - - - - - - |
 | Resultado | Retorna a posiçao do processo produto | Não encontra a posição do produto |
 
-#### expandCapacity
-
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição | \- - - - - - - - | \- - - - - - |
-| Nº Inputs | \- - - - - - - - - | \- - - - - - - - |
-| Tipo input | \- - - - - - - - - | \- - - - - - - - |
-| Restrições | List\[\] tem de estar cheio | \- - - - - - - - - |
-| Resultado | Aumenta a capacidade maxima do array | Não permite aumentar o espaço maximo |
-
+#### 
