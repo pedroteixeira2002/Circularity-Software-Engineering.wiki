@@ -2,23 +2,102 @@
 
 #### addFlowOutput/addFlowInput
 
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição | Flow != null | Flow = null |
-| Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | Flow | \- - - - - - - - |
-| Restrições | Têm de existir espaço no array | \- - - - - - - - - |
-| Resultado | Flow adicionado ao array | Flow não adicionado ao array |
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+List\<Flow\> criada
+
+Flow !=null
+</td>
+<td>
+
+List\<Flow\> não criada
+
+Flow = null
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>1</td>
+<td>
+
+\<1 ou \>1
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>Flow</td>
+<td>!Flow</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+\-
+</td>
+<td>
+
+\-
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Flow adicionado a lista</td>
+<td>Flow não adicionado a lista</td>
+</tr>
+</table>
 
 #### removeFlowInput/removeFlowOutput
 
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição | Flow != null | Flow = null |
-| Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | Flow | \- - - - - - - - |
-| Restrições | Flow tem de existir | \- - - - - - - - - |
-| Resultado | Flow removido do array | Flow não removido do array |
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+
+Flow != null
+</td>
+<td>Flow = null</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>1</td>
+<td>
+
+\<1 ou \>1
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>Flow</td>
+<td>!Flow</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>Flow tem de existir</td>
+<td>
+
+\- - - - - - - - -
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Flow removido da lista</td>
+<td>Flow não removido da lista</td>
+</tr>
+</table>
 
 #### findInFlow/findOutFlow
 
@@ -26,7 +105,7 @@
 |-----------|-------------|---------------|
 | Pré-Condição | flowName != null | flowName = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | String | \- - - - - - - - |
+| Tipo input | String | !String |
 | Restrições | Flow tem de existir | \- - - - - - - - - |
 | Resultado | Retorna a posiçao do flow | Não encontra a posição do flow |
 
@@ -38,8 +117,8 @@
 |-----------|-------------|---------------|
 | Pré-Condição | Unitary != null | Unitary = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | Unitary | \- - - - - - - - |
-| Restrições | Têm de existir espaço no array | \- - - - - - - - - |
+| Tipo input | Unitary | !Unitary |
+| Restrições | List\<UnitaryProcess\> instaciada | \- - - - - - - - - |
 | Resultado | Unitary adicionado ao array | Unitary não adicionado ao array |
 
 #### removeUnitaryProcess
@@ -48,9 +127,9 @@
 |-----------|-------------|---------------|
 | Pré-Condição | Unitary != null | Unitary = null |
 | Nº Inputs | 1 | \<1 ou \>1 |
-| Tipo input | Unitary | \- - - - - - - - |
+| Tipo input | Unitary | !Unitary |
 | Restrições | \- - - - - - - - | \- - - - - - - - - |
-| Resultado | Unitary removido do array | unitary não removido do array |
+| Resultado | Unitary removido da lista | unitary não removido do array |
 
 #### findUnitaryProcess
 
