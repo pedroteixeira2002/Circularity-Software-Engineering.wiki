@@ -30,19 +30,17 @@
 <td>BVA</td>
 <td>
 
-`Flow flow2`
+`null`
 </td>
 <td>
-
-`flow2=null`
 
 `UnitaryProcess un = new UnitaryProcess`
 
-`un.addFlowOutput(flow2)`
+`un.addFlowOutput(Null)`
 </td>
 <td>
 
-`Flow cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -77,19 +75,17 @@
 <td>BVA</td>
 <td>
 
-`Flow flow2`
+`null`
 </td>
 <td>
-
-`flow2=null`
 
 `UnitaryProcess un = new UnitaryProcess`
 
-`un.addFlowInput(flow2)`
+`un.addFlowInput(null)`
 </td>
 <td>
 
-`Flow cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -143,19 +139,17 @@
 <td>BVA</td>
 <td>
 
-`String flowName`
+`null`
 </td>
 <td>
-
-`flowName=null`
 
 `UnitaryProcess un = new UnitaryProcess`
 
-`un.findInFlow(flowName)`
+`un.findInFlow(null)`
 </td>
 <td>
 
-`flowName cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -209,19 +203,17 @@
 <td>BVA</td>
 <td>
 
-`String flowName`
+`null`
 </td>
 <td>
-
-`flowName=null`
 
 `UnitaryProcess un = new UnitaryProcess`
 
-`un.findOutFlow(flowName)`
+`un.findOutFlow(null)`
 </td>
 <td>
 
-`flowName cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -277,17 +269,15 @@
 <td>BVA</td>
 <td>
 
-`String flowName`
+`null`
 </td>
 <td>
 
-`flowName=null`
-
-`UnitaryProcess un = new un.removeFlowInput(flowName)`
+`UnitaryProcess un = new un.removeFlowInput(null)`
 </td>
 <td>
 
-`flowName cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -343,17 +333,15 @@
 <td>BVA</td>
 <td>
 
-`String flowName`
+`null`
 </td>
 <td>
 
-`flowName=null`
-
-`UnitaryProcess un = new un.removeFlowOutput(flowName)`
+`UnitaryProcess un = new un.removeFlowOutput(null)`
 </td>
 <td>
 
-`flowName cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -390,19 +378,17 @@
 <td>BVA</td>
 <td>
 
-`UnitaryProcess un`
+`null`
 </td>
 <td>
-
-`un = null`
 
 `AggregatedProcess ap = new AggregatedProcess`
 
-`ap.addUnitaryProcess(un)`
+`ap.addUnitaryProcess(null)`
 </td>
 <td>
 
-`UnitaryProcess cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -456,11 +442,9 @@
 <td>BVA</td>
 <td>
 
-`int id`
+`null`
 </td>
 <td>
-
-`id=null`
 
 `AggregatedProcess ap = new AggregatedProcess`
 
@@ -468,7 +452,7 @@
 </td>
 <td>
 
-`id cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -524,11 +508,9 @@
 <td>BVA</td>
 <td>
 
-`int id`
+`null`
 </td>
 <td>
-
-`id=null`
 
 `AggregatedProcess ap = new AggregatedProcess`
 
@@ -536,7 +518,7 @@
 </td>
 <td>
 
-`id cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -573,11 +555,9 @@
 <td>BVA</td>
 <td>
 
-`Product prod`
+`null`
 </td>
 <td>
-
-`prod = null`
 
 `ProductList list = new ProductList`
 
@@ -585,7 +565,7 @@
 </td>
 <td>
 
-`Product cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -639,11 +619,9 @@
 <td>BVA</td>
 <td>
 
-`String productName`
+`null`
 </td>
 <td>
-
-`productName= null`
 
 `ProductList list = new ProductList`
 
@@ -651,7 +629,7 @@
 </td>
 <td>
 
-`productName cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
@@ -705,11 +683,9 @@
 <td>BVA</td>
 <td>
 
-`String name`
+`null`
 </td>
 <td>
-
-`name=null`
 
 `ProductList list = new ProductList`
 
@@ -717,7 +693,7 @@
 </td>
 <td>
 
-`name cannot be null`
+`cannot be null`
 </td>
 </tr>
 </table>
