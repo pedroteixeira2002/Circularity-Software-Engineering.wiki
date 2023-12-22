@@ -98,6 +98,6 @@ Baseline para gerir change requests da equipa de desenvolvimento.
 
 ### Branches
 
-A definição de branches irá ser do seguinte formato "branchNomedoDeveloper".
+A definição de branches irá ser do seguinte formato "#-nome-issue".
 
-Exemplo: branchRicardoCunha
+Exemplo: 34-desenvolver-codigo
