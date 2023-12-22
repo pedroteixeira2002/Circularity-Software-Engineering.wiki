@@ -45,29 +45,6 @@
 `Flow cannot be null`
 </td>
 </tr>
-<tr>
-<td>BVA</td>
-<td>
-
-`Flow flow3`
-</td>
-<td>
-
-`int max=0`
-
-`UnitaryProcess.OutputFlow[max]`
-
-`UnitaryProcess un = new UnitaryProcess`
-
-`un.addFlowOutput(flow2)`
-</td>
-<td>
-
-`un.getOutputFlows.lenght>0`
-
-`un.getCount==1`
-</td>
-</tr>
 </table>
 
 #### addFlowInput
@@ -113,29 +90,6 @@
 <td>
 
 `Flow cannot be null`
-</td>
-</tr>
-<tr>
-<td>BVA</td>
-<td>
-
-`Flow flow3`
-</td>
-<td>
-
-`int max=0`
-
-`UnitaryProcess.InputFlow[max]`
-
-`UnitaryProcess un = new UnitaryProcess`
-
-`un.addFlowInput(flow2)`
-</td>
-<td>
-
-`un.getInputFlows.lenght>0`
-
-`un.getCount==1`
 </td>
 </tr>
 </table>
@@ -451,29 +405,6 @@
 `UnitaryProcess cannot be null`
 </td>
 </tr>
-<tr>
-<td>BVA</td>
-<td>
-
-`UnitaryProcess un`
-</td>
-<td>
-
-`int max = 0`
-
-`AggregatedProcess ap = new AggregatedProcess`
-
-`AggregatedProcess.container[max]`
-
-`ap.addUnitaryProcess(un)`
-</td>
-<td>
-
-`un.getContainer.lenght>0`
-
-`ap.getNProcesses==1`
-</td>
-</tr>
 </table>
 
 #### removeUnitaryProcess
@@ -489,7 +420,7 @@
 <td>ECP</td>
 <td>
 
-`String unitaryName`
+`int id`
 </td>
 <td>
 
@@ -497,7 +428,7 @@
 
 `ap.addUnitaryProcess(un)`
 
-`ap.removeUnitaryProcess(unitaryName)`
+`ap.removeUnitaryProcess(un.id)`
 </td>
 <td>
 
@@ -508,34 +439,36 @@
 <td>BVA</td>
 <td>
 
-`String unitaryName`
+`int id`
 </td>
 <td>
 
 `AggregatedProcess ap = new AggregatedProcess`
 
-`ap.removeUnitaryProcess(unitaryName)`
+`ap.removeUnitaryProcess(id)`
 </td>
 <td>
 
-`unitaryName doesn't exist`
+`id doesn't exist`
 </td>
 </tr>
 <tr>
 <td>BVA</td>
 <td>
 
-`String unitaryName`
+`int id`
 </td>
 <td>
+
+`id=null`
 
 `AggregatedProcess ap = new AggregatedProcess`
 
-`ap.removeUnitaryProcess(unitaryName)`
+`ap.removeUnitaryProcess(id)`
 </td>
 <td>
 
-`unitaryName cannot be null`
+`id cannot be null`
 </td>
 </tr>
 </table>
@@ -553,7 +486,7 @@
 <td>ECP</td>
 <td>
 
-`String name`
+`int id`
 </td>
 <td>
 
@@ -563,7 +496,7 @@
 
 `ap.addUnitaryProcess(un)`
 
-`ap.findUnitaryProcess(name)`
+`ap.findUnitaryProcess(un.id)`
 </td>
 <td>
 
@@ -574,15 +507,13 @@
 <td>BVA</td>
 <td>
 
-`String name`
+`int id`
 </td>
 <td>
 
-`UnitaryProcess un = new UnitaryProcess`
-
 `AggregatedProcess ap = new AggregatedProcess`
 
-`ap.findUnitaryProcess(name)`
+`ap.findUnitaryProcess(id)`
 </td>
 <td>
 
@@ -593,13 +524,11 @@
 <td>BVA</td>
 <td>
 
-`String name`
+`int id`
 </td>
 <td>
 
-`name=null`
-
-`UnitaryProcess un = new UnitaryProcess`
+`id=null`
 
 `AggregatedProcess ap = new AggregatedProcess`
 
@@ -607,7 +536,7 @@
 </td>
 <td>
 
-`name cannot be null`
+`id cannot be null`
 </td>
 </tr>
 </table>
@@ -657,29 +586,6 @@
 <td>
 
 `Product cannot be null`
-</td>
-</tr>
-<tr>
-<td>BVA</td>
-<td>
-
-`UnitaryProcess un`
-</td>
-<td>
-
-`int max = 0`
-
-`ProductList list = new ProductList`
-
-`list.list[max]`
-
-`list.addProduct(prod)`
-</td>
-<td>
-
-`list.sendList.lenght>0`
-
-`list.getCount==1`
 </td>
 </tr>
 </table>
