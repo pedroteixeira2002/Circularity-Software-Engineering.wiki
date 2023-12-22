@@ -70,20 +70,19 @@ class Flow{
 
 }
 class UnitaryProcess{
-    -Flow[] output
-    -Flow[] input
+    -List<Flow> output
+    -List<Flow> input
     -int count
 
     +Flow addFlowOutput(Flow output)
     +Flow removeFlowOutput(String flowName)
     +Flow addFlowInput(Flow input)
     +Flow removeFlowInput(String flowName)
-    +output[] getInputFlows()
-    +input[] getOutputFlows()
-    -expandCapacity()
+    +List<Flow> getInputFlows()
+    +List<Flow> getOutputFlows()
     +int getCount()
-    -int findInFlow(String flowName)
-    -int findOutFlow(String flowName)
+    -int findInFlow(int id)
+    -int findOutFlow(int id)
 
 }
 enum UnitTypeEnum{
@@ -93,16 +92,15 @@ enum FlowCategory{
 
 }
 class AggregatedProcess{
-    -UnitaryProcess[] container
+    -List<UnitaryProcess> container
     -int count
 
 
-    +Process addUnitaryProcess(UnitaryProcess process)
-    +Process removeUnitaryProcess(String unitaryName)
-    +int getNProcesses();
-    +Process[] getContainer();
-    -expandCapacity()
-    -findUnitaryProcess(String name)
+    +UnitaryProcess addUnitaryProcess(UnitaryProcess process)
+    +UnitaryProcess removeUnitaryProcess(int id)
+    +int getCount();
+    +List<UnitaryProcess> getContainer();
+    -findUnitaryProcess(int id)
 
 }
 class Product{
@@ -127,7 +125,7 @@ class Product{
 }
 
 class ProductList{
-    -Product[] list
+    -List<Product> list
     -String name
     -int count
 
@@ -136,12 +134,11 @@ class ProductList{
     +int getCount()
     +Product addProduct(Product product)
     +Product removeProduct(String productName)
-    -expandCapacity()
     -int findProduct(String name)
 }
 
 interface CirculatityInfo{
-    ProductList[] sendList()
+    List<ProductList> sendList()
 }
 UnitaryProcess -down-|> Process
 AggregatedProcess -down-|>Process
@@ -157,5 +154,6 @@ ProductList   "1"   -->   "0*"   Product
 ProductList .down.|>CirculatityInfo
 
 @enduml
+
 
 ```
