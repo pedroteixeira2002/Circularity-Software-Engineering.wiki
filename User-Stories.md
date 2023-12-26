@@ -2,38 +2,74 @@
 
 ### Requisitos
 
-* Nome do requisito: Criação de um formulário para o user
-  * Categoria: Product System
-  * ID: RF-1.1
-  * Descrição: Criar um formulário para que o user consiga registar processos, também vai permitir descrever os fluxos de entrada e saída
-  * Prioridade: Essencial
-  * Estado: Fixo
-  * Restrições: Para cada fluxo de entrada tem de haver pelo menos 1 fluxo de saída
-  * Verificação: Depois do formulário ser preenchido verificasse que o processo foi criado
-* Nome do requisito: Criação de processo e processos aglomerados
-  * Categoria: Product System
-  * ID: RF-1.2
-  * Descrição: Sistema deverá permitir a criação de processos unitários e processos aglomerados.
-  * Prioridade: Essencial
-  * Estado: Fixo
-  * Restrições: -------
-  * Verificação: Depois de ser criado será possível ver numa lista
-* Nome do requisito: Criação de fluxos
-  * Categoria: Product System
-  * ID: RF-1.3
-  * Descrição: Sistema deverá permitir a criação de fluxos e conseguir também anexá-los a processo.
-  * Prioridade: Essencial
-  * Estado: Fixo
-  * Restrições: -------
-  * Verificação: Depois de ser criado será possível ver numa lista
-* Nome do requisito: Sistema de Conservação de Processos
-  * Categoria: Product System
-  * ID: RF-1.4
-  * Descrição: Sistema deverá permitir guardar os processos criados num ficheiro
-  * Prioridade: Essencial
-  * Estado: Fixo
-  * Restrições: -------
-  * Verificação: Após a criação, os processos conservados serão apresentados em uma lista para fácil consulta
+<table>
+<tr>
+<th>Nome Requisito</th>
+<th>Categoria</th>
+<th>ID</th>
+<th>Descrição</th>
+<th>Prioridade</th>
+<th>Estado</th>
+<th>Restrições</th>
+<th>Verificação</th>
+</tr>
+<tr>
+<td>Criação de flows</td>
+<td>Product System</td>
+<td>RF-1.1</td>
+<td>Sistema deverá permitir a criação de fluxos</td>
+<td>Essencial</td>
+<td>Fixo</td>
+<td>
+
+---
+</td>
+<td>Depois de criado será possível ver numa lista</td>
+</tr>
+<tr>
+<td>Criação de processo unitários</td>
+<td>Product System</td>
+<td>RF-1.2</td>
+<td>Sistema deverá permitir a criação de Processos unitários que por sua vez deverá armazenar o fluxo input e output</td>
+<td>Essencial</td>
+<td>Fixo</td>
+<td>Para cada fluxo de input deverá existir pelo menos 1 output</td>
+<td>Depois de criado será possível ver numa lista</td>
+</tr>
+<tr>
+<td>Criação de processo aglomerados</td>
+<td>Product System</td>
+<td>RF-1.3</td>
+<td>Sistema deverá permitir a criação de Processos aglomerados</td>
+<td>Essencial</td>
+<td>Fixo</td>
+<td>Para ser um processos aglomerado tem de existir pelo menos 2 unitários</td>
+<td>Depois de criado será possível ver numa lista</td>
+</tr>
+<tr>
+<td>Criação de produtos</td>
+<td>Product System</td>
+<td>RF-1.4</td>
+<td>Sistema deverá permitir a criação de Produtos que deve armazenar os respetivos processos</td>
+<td>Essencial</td>
+<td>Fixo</td>
+<td>É necessário ter um processo associado</td>
+<td>Depois de criado será possível ver numa lista</td>
+</tr>
+<tr>
+<td>Criação de uma lista de produtos</td>
+<td>Product System</td>
+<td>RF-1.5</td>
+<td>Sistema deverá permitir a criação de uma lista de Produtos que irá armazenar 1 ou mais produtos</td>
+<td>Essencial</td>
+<td>Fixo</td>
+<td>
+
+---
+</td>
+<td>Deve ser possível exportar a lista</td>
+</tr>
+</table>
 
 ### Design
 
