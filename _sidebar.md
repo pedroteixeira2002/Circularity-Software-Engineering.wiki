@@ -7,8 +7,8 @@
    1.1 [SCM Management](SCM%20Management)\
    1.2 [CM Activities](CM%20Activities)\
    1.3 [CM in the Software Development Life Cycle](CM%20in%20the%20Software%20Development%20Life%20Cycle)\
-   1.4 [Tools and Methodology](Tools%20and%20Methodology)
-   1.5 [Milestones](Milestones%20) 
+   1.4 [Tools and Methodology](Tools%20and%20Methodology)\
+   1.5 [Milestones](Milestones%20)\
    1.6 [Formation and Resources](Formation%20and%20Resources)
 2. [Product Backlog](Product%20Backlog)
 3. [High-level architecture](High%20level%20architecture)
