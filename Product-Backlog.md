@@ -54,11 +54,16 @@ Com o produto final deverá ser possível:
 Especificamente, pretende-se que o sistema tenha a capacidade de configurar um processo de um determinado “Product System”, o que implica a configuração dos respetivos fluxos e propriedades. Para cada processo, para além da indicação dos fluxos, deverá ser indicado, para cada um deles, a respetiva quantidade.
 
 * Product System
-  * Registo de Processos:
-    * Implementar a funcionalidade para o utilizador conseguir registar processos (unitários e agregados). Permitir a descrição de fluxos de entrada e saída.
-  * Gestão de Fluxos:
-    * Desenvolver secção para gestão e caraterização de fluxos (elementares, de produto e resíduos)
-    * Definir Tipologia de fluxos
+  * Criação de processo unitários
+    * Sistema deverá permitir a criação de Processos unitários que por sua vez deverá armazenar o fluxo input e output
+  * Criação de flows
+    * Sistema deverá permitir a criação de fluxos
+  * Criação de processo aglomerados
+    * Sistema deverá permitir a criação de Processos aglomerados
+  * Criação de produtos
+    * Sistema deverá permitir a criação de Produtos que deve armazenar os respetivos processos
+  * Criação de uma lista de produtos
+    * Sistema deverá permitir a criação de uma lista de Produtos que irá armazenar 1 ou mais produtos
 * Data Persistence
   * Importação dos dados a partir de um ficheiro .csv com recurso a um Parser
   * Exportação de dados com recurso a filtros e informação obtida a partir do Product System.
