@@ -254,7 +254,7 @@ Procedimento
 </tr>
 <tr>
 <td>27-12-2023</td>
-<td>21:28</td>
+<td>21:37</td>
 <td>
 
 @8170554
@@ -270,7 +270,7 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `UnitaryProcess`  adicionar um `Null` através do método `addFlowInput`
+Instanciar `UnitaryProcess` adicionar um `Null` através do método `addFlowInput`
 
 Procedimento
 
@@ -281,6 +281,69 @@ Procedimento
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
 | Adicionar um `Null` ao `Process` | 1 | `Null` | `cannot be Null` | Pass |
+
+</details>
+
+<details>
+<summary>T4005</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4005</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:38</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess` e `Flow` adicionar um flow através do método `addFlowInput`
+
+Usar o metodo `FindInFlow` para retornar a posição do `flow`
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `un.addFlowInput(flow1)`
+
+3- `findInFlow(flowName)`
+
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontra a posição do FlowInput | 1 | `flowName` | `0` | Pass |
 
 </details>
 
