@@ -648,3 +648,66 @@ Procedimento
 
 </details>
 
+<details>
+<summary>T4011</summary>
+
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4011</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:47</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess` e Flow adicionar um flow 
+
+Usar o metodo `removeFlowInput` para remover o flow
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `un.addFlowInput(flow1)`
+
+3-`un.removeFlowInput(flowName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover o flowInput do processo | 1 | `flowName` | `un.getCount==0` | Pass |
+
+</details>
+
