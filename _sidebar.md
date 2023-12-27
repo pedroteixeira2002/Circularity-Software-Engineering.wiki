@@ -18,8 +18,7 @@
 ---
 
 <details>
-<summary>Development</summary>
-[Development](Developement%20)
+<summary>Development(Developement%20)</summary>
 
 <details>
 <summary>UserStories</summary>
