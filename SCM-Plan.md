@@ -1,7 +1,7 @@
-1.1 [SCM Management](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/SCM%20Management)/
-1.2 [**CM Activities**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/CM%20Activities)/
-1.3 [**CM in the Software Development Life Cycle**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/CM%20in%20the%20Software%20Development%20Life%20Cycle)/
-1.4 [**Tools and Methodology**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Tools%20and%20Methodology)/
+1.1 [SCM Management](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/SCM%20Management)\
+1.2 [**CM Activities**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/CM%20Activities)\
+1.3 [**CM in the Software Development Life Cycle**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/CM%20in%20the%20Software%20Development%20Life%20Cycle)\
+1.4 [**Tools and Methodology**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Tools%20and%20Methodology)\
 
 ### Histórico de Revisão
 
