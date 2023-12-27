@@ -1012,7 +1012,7 @@ Procedimento
 
 </details>
 
-####  https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/41 AggregatedProcess
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/41 AggregatedProcess
 
 <details>
 <summary>T4101</summary>
@@ -1045,7 +1045,7 @@ Procedimento
 <td>22:03</td>
 <td>
 
-@8190465 
+@8190465
 </td>
 <td>Pass</td>
 <td>
@@ -1103,7 +1103,7 @@ Procedimento
 <td>22:07</td>
 <td>
 
-@8190465 
+@8190465
 </td>
 <td>Pass</td>
 <td>
@@ -1129,6 +1129,190 @@ Procedimento
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
 | Adicionar um `Null` ao `Process` | 1 | `Null` | `cannot be null` | Pass |
+
+</details>
+
+<details>
+<summary>T4103</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4103</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>22:14</td>
+<td>
+
+@8190465 
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `AggregatedProcess` e `UnitaryProcess` e adicionar um `UnitaryProcess` através do método `addUnitaryProcess`
+
+Usar o método removeUnitaryProcess para remover o `UnitaryProcess`
+
+Procedimento
+
+1 - `AggregatedProcess ap = new AggregatedProcess`
+
+2-`UnitaryProcess up = new UnitaryProcess`
+
+3- `ap.addUnitaryProcess(up)`
+
+4-`ap.removeUnitaryProcess(id)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover um Unitary do AggregatedProcess | 1 | `id` | `ap.getNProcesses==0` | Pass |
+
+</details>
+
+<details>
+<summary>T4104</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4104</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>22:21</td>
+<td>
+
+@8190465 
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `AggregatedProcess`
+
+Usar o método `removeUnitaryProcess` para remover o UnitaryProcess inexistente
+
+Procedimento
+
+1 - `AggregatedProcess ap = new AggregatedProcess`
+
+2-`ap.removeUnitaryProcess(id)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover um Unitary do AggregatedProcess | 1 | `id` | `id doesn´t exist` | Pass |
+
+</details>
+
+<details>
+<summary>T4105</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4105</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>22:25</td>
+<td>
+
+@8190465 
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `AggregatedProcess`
+
+Usar o método `removeUnitaryProcess` para remover`null`
+
+Procedimento
+
+1 - `AggregatedProcess ap = new AggregatedProcess`
+
+2-`ap.removeUnitaryProcess(null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover um Unitary do AggregatedProcess | 1 | `null` | `cannot be null` | Pass |
 
 </details>
 
