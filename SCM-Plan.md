@@ -27,3 +27,10 @@ Nesta secção é identificado quais e como as atividades do SDLC são apoiadas 
 ---
 
 Esta secção serve para mencionar as ferramentas e metodologia de trabalho aplicadas para o desenvolvimento do projeto.
+
+### Histórico de Revisão
+
+| Data | Versão | Descrição | Autor |
+|------|--------|-----------|-------|
+| 16/12/2022 | 1.0 | Inicial | CM |
+
