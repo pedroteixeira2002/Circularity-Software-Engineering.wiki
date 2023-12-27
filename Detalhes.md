@@ -1163,7 +1163,7 @@ Procedimento
 <td>22:14</td>
 <td>
 
-@8190465 
+@8190465
 </td>
 <td>Pass</td>
 <td>
@@ -1227,7 +1227,7 @@ Procedimento
 <td>22:21</td>
 <td>
 
-@8190465 
+@8190465
 </td>
 <td>Pass</td>
 <td>
@@ -1287,7 +1287,7 @@ Procedimento
 <td>22:25</td>
 <td>
 
-@8190465 
+@8190465
 </td>
 <td>Pass</td>
 <td>
@@ -1313,6 +1313,188 @@ Procedimento
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
 | Remover um Unitary do AggregatedProcess | 1 | `null` | `cannot be null` | Pass |
+
+</details>
+
+<details>
+<summary>T4106</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4106</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>22:30</td>
+<td>
+
+@8190465
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `AggregatedProcess` e `UnitaryProcess` e adicionar um `UnitaryProcess` através do método `addUnitaryProcess`
+
+Usar o método findUnitaryProcess para encontrar a posição do `UnitaryProcess`
+
+Procedimento
+
+1 - `AggregatedProcess ap = new AggregatedProcess`
+
+2-`UnitaryProcess up = new UnitaryProcess`
+
+3- `ap.findUnitaryProcess(id)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontrar a posição de um Unitary do AggregatedProcess | 1 | `id` | `0` | Pass |
+
+</details>
+
+<details>
+<summary>T4107</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4107</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>22:33</td>
+<td>
+
+@8190465
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `AggregatedProcess`
+
+Usar o método `findUnitaryProcess` para encontrar a posição de um UnitaryProcess inexistente
+
+Procedimento
+
+1 - `AggregatedProcess ap = new AggregatedProcess`
+
+2-`ap.findUnitaryProcess(id)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontrar a posição de um Unitary do AggregatedProcess | 1 | `id` | `id doesn´t exist` | Pass |
+
+</details>
+
+<details>
+<summary>T4108</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4108</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>22:34</td>
+<td>
+
+@8190465
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `AggregatedProcess`
+
+Usar o método `findUnitaryProcess` para encontrar `null`
+
+Procedimento
+
+1 - `AggregatedProcess ap = new AggregatedProcess`
+
+2-`ap.findUnitaryProcess(null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontrar a posição de um Unitary do AggregatedProcess | 1 | `null` | `cannot be null` | Pass |
 
 </details>
 
