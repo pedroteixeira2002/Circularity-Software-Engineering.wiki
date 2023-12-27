@@ -1,15 +1,17 @@
-## https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/40 UnitaryProcess 
+## https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/40 UnitaryProcess
 
 #### addFlowOutput
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4001</td>
 <td>ECP</td>
 <td>
 
@@ -27,6 +29,7 @@
 </td>
 </tr>
 <tr>
+<td>T4002</td>
 <td>BVA</td>
 <td>
 
@@ -49,12 +52,14 @@
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4003</td>
 <td>ECP</td>
 <td>
 
@@ -72,6 +77,7 @@
 </td>
 </tr>
 <tr>
+<td>T4004</td>
 <td>BVA</td>
 <td>
 
@@ -94,12 +100,14 @@
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4005</td>
 <td>ECP</td>
 <td>
 
@@ -119,6 +127,7 @@
 </td>
 </tr>
 <tr>
+<td>T4006</td>
 <td>BVA</td>
 <td>
 
@@ -136,6 +145,7 @@
 </td>
 </tr>
 <tr>
+<td>T4007</td>
 <td>BVA</td>
 <td>
 
@@ -158,12 +168,14 @@
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4008</td>
 <td>ECP</td>
 <td>
 
@@ -183,6 +195,7 @@
 </td>
 </tr>
 <tr>
+<td>T4009</td>
 <td>BVA</td>
 <td>
 
@@ -200,6 +213,7 @@
 </td>
 </tr>
 <tr>
+<td>T4010</td>
 <td>BVA</td>
 <td>
 
@@ -222,12 +236,14 @@
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4011</td>
 <td>ECP</td>
 <td>
 
@@ -249,6 +265,7 @@
 </td>
 </tr>
 <tr>
+<td>T4012</td>
 <td>BVA</td>
 <td>
 
@@ -266,6 +283,7 @@
 </td>
 </tr>
 <tr>
+<td>T4013</td>
 <td>BVA</td>
 <td>
 
@@ -286,12 +304,14 @@
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4014</td>
 <td>ECP</td>
 <td>
 
@@ -313,6 +333,7 @@
 </td>
 </tr>
 <tr>
+<td>T4015</td>
 <td>BVA</td>
 <td>
 
@@ -330,6 +351,7 @@
 </td>
 </tr>
 <tr>
+<td>T4016</td>
 <td>BVA</td>
 <td>
 
@@ -346,18 +368,20 @@
 </tr>
 </table>
 
-## AggregatedProcess
+## https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/41 AggregatedProcess
 
 #### addUnitaryProcess
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4101</td>
 <td>ECP</td>
 <td>
 
@@ -375,6 +399,7 @@
 </td>
 </tr>
 <tr>
+<td>T4102</td>
 <td>BVA</td>
 <td>
 
@@ -397,12 +422,14 @@
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4103</td>
 <td>ECP</td>
 <td>
 
@@ -422,6 +449,7 @@
 </td>
 </tr>
 <tr>
+<td>T4104</td>
 <td>BVA</td>
 <td>
 
@@ -439,6 +467,7 @@
 </td>
 </tr>
 <tr>
+<td>T4105</td>
 <td>BVA</td>
 <td>
 
@@ -461,12 +490,14 @@
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4106</td>
 <td>ECP</td>
 <td>
 
@@ -488,6 +519,7 @@
 </td>
 </tr>
 <tr>
+<td>T4107</td>
 <td>BVA</td>
 <td>
 
@@ -505,6 +537,7 @@
 </td>
 </tr>
 <tr>
+<td>T4108</td>
 <td>BVA</td>
 <td>
 
@@ -523,18 +556,20 @@
 </tr>
 </table>
 
-## ProductList
+## https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/43ProductList
 
 #### addProduct
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4301</td>
 <td>ECP</td>
 <td>
 
@@ -552,6 +587,7 @@
 </td>
 </tr>
 <tr>
+<td>T4302</td>
 <td>BVA</td>
 <td>
 
@@ -574,12 +610,14 @@
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4303</td>
 <td>ECP</td>
 <td>
 
@@ -599,6 +637,7 @@
 </td>
 </tr>
 <tr>
+<td>T4304</td>
 <td>BVA</td>
 <td>
 
@@ -616,6 +655,7 @@
 </td>
 </tr>
 <tr>
+<td>T4305</td>
 <td>BVA</td>
 <td>
 
@@ -638,12 +678,14 @@
 
 <table>
 <tr>
+<th>#Teste</th>
 <th>Tipo</th>
 <th>Input</th>
 <th>Condições de execução</th>
 <th>Resultado esperado</th>
 </tr>
 <tr>
+<td>T4306</td>
 <td>ECP</td>
 <td>
 
@@ -663,6 +705,7 @@
 </td>
 </tr>
 <tr>
+<td>T4307</td>
 <td>BVA</td>
 <td>
 
@@ -680,6 +723,7 @@
 </td>
 </tr>
 <tr>
+<td>T4308</td>
 <td>BVA</td>
 <td>
 
