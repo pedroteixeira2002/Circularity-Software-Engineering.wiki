@@ -830,3 +830,185 @@ Procedimento
 
 </details>
 
+<details>
+<summary>T4014</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4014</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:53</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess` e Flow adicionar um flow
+
+Usar o metodo `removeFlowOutput` para remover o flow
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `un.addFlowOutput(flow1)`
+
+3-`un.removeFlowOutput(flowName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover o flowOutput do processo | 1 | `flowName` | `un.getCount==0` | Pass |
+
+</details>
+
+<details>
+<summary>T4015</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4015</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:53</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess`
+
+Usar o metodo `removeFlowOutput` para remover um flow inexistente
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2-`un.removeFlowOutput(flowName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover o flowOutput do processo | 1 | `flowName` | `flowName doesn't exist` | Pass |
+
+</details>
+
+<details>
+<summary>T4016</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4016</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:54</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess`
+
+Usar o metodo `removeFlowOutput` para remover Null
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+3-`un.removeFlowOutput(Null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover o flowOutput do processo | 1 | `Null` | `Cannot be null` | Pass |
+
+</details>
+
