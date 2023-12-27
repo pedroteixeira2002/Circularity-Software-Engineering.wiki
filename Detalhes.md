@@ -466,3 +466,185 @@ Procedimento
 
 </details>
 
+<details>
+<summary>T4008</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4008</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:44</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess` e `Flow` adicionar um flow através do método `addFlowOutput`
+
+Usar o metodo `FindOutFlow` para retornar a posição do `flow`
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `un.addFlowOutput(flow1)`
+
+3- `findOutFlow(flowName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontra a posição do FlowOutput | 1 | `flowName` | `0` | Pass |
+
+</details>
+
+<details>
+<summary>T4009</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4009</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:45</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess`
+
+Usar o método `FindOutFlow` para retornar a posição de um flow inexistente
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `findOutFlow(flowName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontra a posição do FlowOutput | 1 | `flowName` | `-1` | Pass |
+
+</details>
+
+<details>
+<summary>T4010</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4010</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:46</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess`
+
+Usar o método `FindOutFlow` para retornar a posição do `Null`
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `findOutFlow(Null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontra a posição do FlowOutput | 1 | `Null` | `cannot be null` | Pass |
+
+</details>
+
