@@ -7,12 +7,10 @@
 <td>T9999</td>
 <td>
 
-
 ---
 </td>
 </tr>
 </table>
-
 
 <table>
 <tr>
@@ -28,7 +26,6 @@
 <td>@9999999</td>
 <td>Pass</td>
 <td>
-
 
 ---
 </td>
@@ -48,4 +45,184 @@ Procedimento
 | Funcionalidade | Inputs | Valores | Resultados esperados | Resultados obtidos |
 |----------------|--------|---------|----------------------|--------------------|
 | A | 1 | a | a |  |
+
+---
+
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/40 Unitary Process
+
+<details>
+<summary>T4001</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4001</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:19</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess` e `Flow` adicionar um flow através do método `addFlowOutput`
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `un.addFlowOutput(flow1)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| `Adicionar um flow ao Process` | 1 | `flow1` | `un.getCount==1` | Pass |
+
+</details>
+
+<details>
+<summary>T4002</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4002</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:27</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess` adicionar um Null através do método `addFlowOutput`
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `un.addFlowOutput(Null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| `Adicionar um Null ao Process` | 1 | `Null` | `cannot be null` | Pass |
+
+</details>
+
+<details>
+<summary>T4003</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4003</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:28</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess` e `Flow` adicionar um flow através do método `addFlowInput`
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `un.addFlowInput(flow1)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| `Adicionar um flow ao Process` | 1 | `flow1` | `un.getCount==1` | Pass |
+
+</details>
 
