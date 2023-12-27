@@ -340,10 +340,129 @@ Procedimento
 
 3- `findInFlow(flowName)`
 
-
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
 | Encontra a posição do FlowInput | 1 | `flowName` | `0` | Pass |
+
+</details>
+
+<details>
+<summary>T4006</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4006</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:40</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess`
+
+Usar o método `FindInFlow` para retornar a posição de um flow inexistente
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `findInFlow(flowName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontra a posição do FlowInput | 1 | `flowName` | `-1` | Pass |
+
+</details>
+
+<details>
+<summary>T4007</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4007</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:42</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess`
+
+Usar o método `FindInFlow` para retornar a posição do `Null`
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2- `findInFlow(Null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontra a posição do FlowInput | 1 | `Null` | `cannot be null` | Pass |
 
 </details>
 
