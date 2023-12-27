@@ -18,14 +18,11 @@
 ---
 
 <details>
-<summary>Development(Developement%20)</summary>
+<summary>Development</summary>
 
-<details>
-<summary>UserStories</summary>
-
-[Product System](User%20Stories)
-
-</details>
+ 1.[Development](Developement%20)\
+    1.1 [UserStories](User%20Stories)\
+        1.1.1[Product System](User%20Stories)
 
 </details>
 
