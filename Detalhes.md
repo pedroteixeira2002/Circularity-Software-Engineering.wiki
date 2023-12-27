@@ -651,7 +651,6 @@ Procedimento
 <details>
 <summary>T4011</summary>
 
-
 <table>
 <tr>
 <th>Test case ID</th>
@@ -693,7 +692,7 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `UnitaryProcess` e Flow adicionar um flow 
+Instanciar `UnitaryProcess` e Flow adicionar um flow
 
 Usar o metodo `removeFlowInput` para remover o flow
 
@@ -708,6 +707,126 @@ Procedimento
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
 | Remover o flowInput do processo | 1 | `flowName` | `un.getCount==0` | Pass |
+
+</details>
+
+<details>
+<summary>T4012</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4012</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:50</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess`
+
+Usar o metodo `removeFlowInput` para remover um flow inexistente
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+2-`un.removeFlowInput(flowName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover o flowInput do processo | 1 | `flowName` | `flowName doesn't exist` | Pass |
+
+</details>
+
+<details>
+<summary>T4013</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4013</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>21:51</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `UnitaryProcess`
+
+Usar o metodo `removeFlowInput` para remover Null
+
+Procedimento
+
+1 - `UnitaryProcess un = new UnitaryProcess`
+
+3-`un.removeFlowInput(Null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover o flowInput do processo | 1 | `Null` | `Cannot be null` | Pass |
 
 </details>
 
