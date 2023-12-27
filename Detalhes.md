@@ -1012,3 +1012,123 @@ Procedimento
 
 </details>
 
+####  https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/41 AggregatedProcess
+
+<details>
+<summary>T4101</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4101</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>22:03</td>
+<td>
+
+@8190465 
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `AggregatedProcess`e `UnitaryProcess`e adicionar um `UnitaryProcess` através do método `addUnitaryProcess`
+
+Procedimento
+
+1 - `AggregatedProcess ap = new AggregatedProcess`
+
+2- `ap.addUnitaryProcess(un)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Adicionar um `UnitaryProcess`ao `AggregatedProcess` | 1 | `un` | `ap.getNProcesses` | Pass |
+
+</details>
+
+<details>
+<summary>T4102</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4102</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>27-12-2023</td>
+<td>22:07</td>
+<td>
+
+@8190465 
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `AggregatedProcess` e adicionar um `null`através do método `addUnitaryProcess`
+
+Procedimento
+
+1 - `AggregatedProcess ap = new AggregatedProcess`
+
+2- `ap.addUnitaryProcess(null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Adicionar um `Null` ao `Process` | 1 | `Null` | `cannot be null` | Pass |
+
+</details>
+
