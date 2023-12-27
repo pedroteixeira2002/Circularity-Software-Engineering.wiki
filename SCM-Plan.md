@@ -3,7 +3,7 @@
 1.3 [**CM in the Software Development Life Cycle**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/CM%20in%20the%20Software%20Development%20Life%20Cycle)\
 1.4 [**Tools and Methodology**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Tools%20and%20Methodology)\
 2.[**Product Backlog**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Product%20Backlog)\
-3.[**High-level architecture](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/High%20level%20architecture)
+3.[**High-level architecture**](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/High%20level%20architecture)
 
 ### Histórico de Revisão
 
