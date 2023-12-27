@@ -36,7 +36,8 @@
    1.3 [Identificação dos testes](Identifica%C3%A7%C3%A3o%20dos%20testes)\
    1.4 [Critérios aprovação ou falha das features](Crit%C3%A9rios%20aprova%C3%A7%C3%A3o%20ou%20falha%20das%20features)
 2. [Test Case Outline](Test%20Case%20Outline)\
-   1.1 [Features](Features%20)\
+   1.1 [Detalhes](Detalhes%20)
+   
 
 
 
