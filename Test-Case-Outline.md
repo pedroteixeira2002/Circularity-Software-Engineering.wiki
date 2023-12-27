@@ -6,5 +6,6 @@
 
 | Data | Versão | Descrição | Autor |
 |------|--------|-----------|-------|
-| 21/12/2022 | 1.0 | Inicial | @8170554 @8190465 @8200489 @8170538  |
+| 27/12/2022 | 1.0 | Inicial | @8170554 @8190465 @8200489 @8170538 |
+| 27/12/2022 | 1.1 | Registo de testes para https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/40 | @8170554  |
 
