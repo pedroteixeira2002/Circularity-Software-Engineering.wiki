@@ -1,0 +1,16 @@
+### Tabela de conteúdos
+
+#### 1.1. [Features](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Features%20)
+
+#### 1.2. [Detalhes da abordagem aos testes](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Detalhes%20da%20abordagem%20aos%20testes)
+
+#### 1.3. [Identificação dos testes](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Identifica%C3%A7%C3%A3o%20dos%20testes)
+
+#### 1.4. [Critérios aprovação ou falha das features](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Crit%C3%A9rios%20aprova%C3%A7%C3%A3o%20ou%20falha%20das%20features)
+
+### Histórico de Revisão
+
+| Data | Versão | Descrição | Autor |
+|------|--------|-----------|-------|
+| 16/12/2022 | 1.0 | Inicial | CM |
+
