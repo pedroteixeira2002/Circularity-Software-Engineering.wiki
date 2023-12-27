@@ -20,9 +20,8 @@
 <details>
 <summary>Development</summary>
 
-1. [Development](Developement%20)\
-   1.1 [User Stories](User%20Stories)\
-      1.1.1 [Product System](Product%20System)\
+1. [Developement](Developement%20)\
+   1.1 [Product System](Product%20System)
 
 
 </details>
