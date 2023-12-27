@@ -556,7 +556,7 @@
 </tr>
 </table>
 
-## https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/43ProductList
+## https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/43 Product List
 
 #### addProduct
 
