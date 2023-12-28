@@ -1362,7 +1362,7 @@ Procedimento
 
 Instanciar `AggregatedProcess` e `UnitaryProcess` e adicionar um `UnitaryProcess` através do método `addUnitaryProcess`
 
-Usar o método findUnitaryProcess para encontrar a posição do `UnitaryProcess`
+Usar o método `findUnitaryProcess` para encontrar a posição do `UnitaryProcess`
 
 Procedimento
 
@@ -1498,10 +1498,10 @@ Procedimento
 
 </details>
 
-#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/42 ListProduct
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/43 ListProduct
 
 <details>
-<summary>T4201</summary>
+<summary>T4301</summary>
 
 <table>
 <tr>
@@ -1509,7 +1509,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T4201</td>
+<td>T4301</td>
 <td>
 
 ---
@@ -1563,7 +1563,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T4202</summary>
+<summary>T4302</summary>
 
 <table>
 <tr>
@@ -1571,7 +1571,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T4202</td>
+<td>T4302</td>
 <td>
 
 ---
@@ -1623,7 +1623,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T4203</summary>
+<summary>T4303</summary>
 
 <table>
 <tr>
@@ -1631,7 +1631,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T4203</td>
+<td>T4303</td>
 <td>
 
 ---
@@ -1687,7 +1687,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T4204</summary>
+<summary>T4304</summary>
 
 <table>
 <tr>
@@ -1695,7 +1695,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T4204</td>
+<td>T4304</td>
 <td>
 
 ---
@@ -1751,7 +1751,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T4205</summary>
+<summary>T4305</summary>
 
 <table>
 <tr>
@@ -1759,7 +1759,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T4205</td>
+<td>T4305</td>
 <td>
 
 ---
@@ -1807,6 +1807,190 @@ Procedimento
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
 | Remover um `product` da `ProductList` | 1 | `null` | `cannot be null` | Pass |
+
+</details>
+
+<details>
+<summary>T4306</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>28-12-2023</td>
+<td>12:05</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `ProductList` e `Product`
+
+Usar o método `findProduct` para encontrar um `product`
+
+Procedimento
+
+1 - `ProductList list = new ProductList`
+
+2 - `Product prod = new Product`
+
+3 - `list.addProduct(prod)`
+
+4 - `list.findProduct(productName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontrar um `product` na `ProductList` | 1 | `productName` | `0` | Pass |
+
+</details>
+
+<details>
+<summary>T4307</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4307</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>28-12-2023</td>
+<td>12:05</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `ProductList` e `Product`
+
+Usar o método `findProduct` para encontrar um `product`
+
+Procedimento
+
+1 - `ProductList list = new ProductList`
+
+2 - `list.findProduct(productName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontrar um `product` na `ProductList` | 1 | `productName` | `-1` | Pass |
+
+</details>
+
+<details>
+<summary>T4308</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4308</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>28-12-2023</td>
+<td>12:05</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `ProductList` e `Product`
+
+Usar o método `findProduct` para encontrar `null`
+
+Procedimento
+
+1 - `ProductList list = new ProductList`
+
+2 - `list.findProduct(null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontrar um `product` na `ProductList` | 1 | `Null` | `cannot be null` | Pass |
 
 </details>
 
