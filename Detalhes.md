@@ -1441,6 +1441,7 @@ Procedimento
 <details>
 <summary>T4108</summary>
 
+
 <table>
 <tr>
 <th>Test case ID</th>
@@ -1497,4 +1498,7 @@ Procedimento
 | Encontrar a posição de um Unitary do AggregatedProcess | 1 | `null` | `cannot be null` | Pass |
 
 </details>
+
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/42 ListProduct
+
 
