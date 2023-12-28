@@ -173,9 +173,6 @@ class ProductList{
     -int findProduct(String name)
 }
 
-interface CirculatityInfo{
-    List<ProductList> sendList()
-}
 UnitaryProcess -down-|> Process
 AggregatedProcess -down-|>Process
 Flow  -down-> UnitTypeEnum
@@ -187,7 +184,6 @@ AggregatedProcess "1..*" --right--- "2..*" UnitaryProcess
 Product "1" *-- "0..1" UnitaryProcess
 Product "1" *-- "0..1" AggregatedProcess
 ProductList   "1"   -->   "0*"   Product
-ProductList .down.|>CirculatityInfo
 
 @enduml
 
