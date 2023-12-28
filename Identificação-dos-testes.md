@@ -577,6 +577,8 @@
 </td>
 <td>
 
+`Product prod = new Product`
+
 `ProductList list = new ProductList`
 
 `list.addProduct(prod)`
@@ -625,6 +627,8 @@
 </td>
 <td>
 
+`Product prod = new Product`
+
 `ProductList list = new ProductList`
 
 `list.addProduct(prod)`
@@ -665,7 +669,7 @@
 
 `ProductList list = new ProductList`
 
-`list.removeProduct(productName)`
+`list.removeProduct(Null)`
 </td>
 <td>
 
@@ -692,6 +696,8 @@
 `String name`
 </td>
 <td>
+
+`Product prod = new Product`
 
 `ProductList list = new ProductList`
 
@@ -733,7 +739,7 @@
 
 `ProductList list = new ProductList`
 
-`list.findProduct(name)`
+`list.findProduct(Null)`
 </td>
 <td>
 
