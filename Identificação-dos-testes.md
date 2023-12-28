@@ -477,7 +477,7 @@
 
 `AggregatedProcess ap = new AggregatedProcess`
 
-`ap.removeUnitaryProcess(id)`
+`ap.removeUnitaryProcess(null)`
 </td>
 <td>
 
@@ -547,7 +547,7 @@
 
 `AggregatedProcess ap = new AggregatedProcess`
 
-`ap.findUnitaryProcess(name)`
+`ap.findUnitaryProcess(null)`
 </td>
 <td>
 
@@ -599,7 +599,7 @@
 
 `ProductList list = new ProductList`
 
-`list.addProduct(prod)`
+`list.addProduct(null)`
 </td>
 <td>
 
