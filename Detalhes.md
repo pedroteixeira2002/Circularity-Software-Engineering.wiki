@@ -1441,7 +1441,6 @@ Procedimento
 <details>
 <summary>T4108</summary>
 
-
 <table>
 <tr>
 <th>Test case ID</th>
@@ -1501,4 +1500,313 @@ Procedimento
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/42 ListProduct
 
+<details>
+<summary>T4201</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4201</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>28-12-2023</td>
+<td>12:05</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `ProductList` e `Product`
+
+Usar o método `addProduct` para adicionar um `product` na `ProductList`
+
+Procedimento
+
+1 - `ProductList list = new ProductList`
+
+2 - `Product prod = new Product`
+
+3 - `list.addProduct(prod)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Adicionar um `product` ao `ProductList` | 1 | `prod` | `list.getCount==1` | Pass |
+
+</details>
+
+<details>
+<summary>T4202</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4202</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>28-12-2023</td>
+<td>12:05</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `ProductList` e `Product`
+
+Usar o método `addProduct` para adicionar um `null` na `ProductList`
+
+Procedimento
+
+1 - `ProductList list = new ProductList`
+
+2 - `list.addProduct(null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Adicionar um `Null` ao `ProductList` | 1 | `Null` | `cannot be null` | Pass |
+
+</details>
+
+<details>
+<summary>T4203</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4203</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>28-12-2023</td>
+<td>12:05</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `ProductList` e `Product`
+
+Usar o método `removeProduct` para remover um `product` da `ProductList`
+
+Procedimento
+
+1 - `ProductList list = new ProductList`
+
+2 - `Product prod = new Product`
+
+3 - `list.addProduct(prod)`
+
+4 - `list.removeProduct(productName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover um `product` da `ProductList` | 1 | `productname` | `list.getCount==0` | Pass |
+
+</details>
+
+<details>
+<summary>T4204</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4204</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>28-12-2023</td>
+<td>12:05</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `ProductList` e `Product`
+
+Usar o método `removeProduct` para remover um `product` inexistente
+
+Procedimento
+
+1 - `ProductList list = new ProductList`
+
+2 - `Product prod = new Product`
+
+3 - `list.addProduct(prod)`
+
+4 - `list.removeProduct(productName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover um `product` da `ProductList` | 1 | `productName` | `productName doesn't exist` | Pass |
+
+</details>
+
+<details>
+<summary>T4205</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4205</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>28-12-2023</td>
+<td>12:05</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `ProductList` e `Product`
+
+Usar o método `removeProduct` para remover `null`
+
+Procedimento
+
+1 - `ProductList list = new ProductList`
+
+2 - `list.removeProduct(null)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Remover um `product` da `ProductList` | 1 | `null` | `cannot be null` | Pass |
+
+</details>
 
