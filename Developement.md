@@ -6,7 +6,7 @@
 
 | Data | Versão | Descrição | Autor |
 |------|--------|-----------|-------|
-| 21/12/2022 | 1.0 | Inicial | @8190465 |
-| 23/12/2022 | 1.1 | Editar diagrama classes Product System | @8190465   |
-| 27/12/2022 | 1.2 | Modificação da estrutura | @8170554  |
+| 21/12/2023 | 1.0 | Inicial | @8190465 |
+| 23/12/2023 | 1.1 | Editar diagrama classes Product System | @8190465   |
+| 27/12/2023 | 1.2 | Modificação da estrutura | @8170554  |
 
