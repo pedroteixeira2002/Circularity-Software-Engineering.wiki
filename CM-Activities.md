@@ -41,7 +41,7 @@ Avaliação da criticidade (Prioridade)
 - ~"Dev::To Do"
 - ~"Dev::In Progress"
 - ~"Dev::QA"
-- ~"Dev::Coding"
+- \~"Dev::Coding"
 - ~"Dev::Code Review"
 - ~"Dev::Backlog"
 
@@ -101,3 +101,7 @@ Baseline para gerir change requests da equipa de desenvolvimento.
 A definição de branches irá ser do seguinte formato "#-nome-issue".
 
 Exemplo: 34-desenvolver-codigo
+
+### **Testes de SW** 
+
+Os testes unitários de identificados pelo modelo TC#. Sendo o identificador numérico inequívoco da issue (Exemplo: 5) e o um número sequencial para o teste daquela issue. Exemplos: TC503, TC1201.
