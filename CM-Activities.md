@@ -41,7 +41,7 @@ Avaliação da criticidade (Prioridade)
 - ~"Dev::To Do"
 - ~"Dev::In Progress"
 - ~"Dev::QA"
-- \~"Dev::Coding"
+- <span dir="">\~</span>"Dev::Coding"
 - ~"Dev::Code Review"
 - ~"Dev::Backlog"
 
@@ -74,8 +74,6 @@ Configuration Control implica que exista um processo formalizado para gerir alte
 13. Push the merged master branch
 14. Resolve the issue
 
-#### Como é avaliada a severidade de uma issue?
-
 ## Configuration Status and Accounting
 
 ### Baselines
@@ -102,6 +100,6 @@ A definição de branches irá ser do seguinte formato "#-nome-issue".
 
 Exemplo: 34-desenvolver-codigo
 
-### **Testes de SW** 
+### **Testes de SW**
 
 Os testes unitários de identificados pelo modelo TC#. Sendo o identificador numérico inequívoco da issue (Exemplo: 5) e o um número sequencial para o teste daquela issue. Exemplos: TC503, TC1201.
