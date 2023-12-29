@@ -3,6 +3,6 @@ De acordo com a metodologia Agile SCRUM, a execução do projeto consiste em fas
 | Sprint | Início | Término | Link |
 |--------|--------|---------|------|
 | 1 | 16/12/2023 | 23/12/2023 | %"1.0.0" |
-| 2 | 26/12/2023 | 26/12/2023 | %"2.0.0"  |
+| 2 | 26/12/2023 | 29/12/2023 | %"2.0.0" |
 
 Conforme estipulado nas regras do SCRUM, todos os sprints são acompanhados de reuniões de revisão e retrospectiva supervisionadas pela equipe docente( @cds e @rmf).
