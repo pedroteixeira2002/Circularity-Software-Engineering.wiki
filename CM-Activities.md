@@ -41,7 +41,6 @@ Avaliação da criticidade (Prioridade)
 - ~"Dev::To Do"
 - ~"Dev::In Progress"
 - ~"Dev::QA"
-- ~"Dev::Coding"
 - ~"Dev::Code Review"
 - ~"Dev::Backlog"
 
