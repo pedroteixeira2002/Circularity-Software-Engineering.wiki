@@ -87,8 +87,6 @@ class Material{
 class MaterialCalculator{
     - Material:<List>
 
-    +addMaterial(Material material):Material
-    +removeMaterial(Material material):Material
     +getFlows(Produto prod):<List>
     +createMaterials(FlowsList flowList):void
     +calculateCircularity():void
