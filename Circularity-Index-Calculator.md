@@ -77,7 +77,7 @@ class Material{
  - averageLifespanOfProduct: double
  - usefulnessFactor: final double
  - linearFlowIndex: double
- - CircularityIndex: double
+ - circularityIndex: double
  + access_methods()
 
 }
