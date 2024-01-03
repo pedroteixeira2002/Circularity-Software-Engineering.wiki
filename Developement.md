@@ -6,10 +6,62 @@
 
 ### Histórico de Revisão
 
-| Data | Versão | Descrição | Autor |
-|------|--------|-----------|-------|
-| 21/12/2023 | 1.0 | Inicial | @8190465 |
-| 23/12/2023 | 1.1 | Editar diagrama classes Product System | @8190465 |
-| 27/12/2023 | 1.2 | Modificação da estrutura | @8170554 |
-| 28/12/2023 | 1.3 | Alteração do diagrama de classes | @8200489 |
+<table>
+<tr>
+<th>Data</th>
+<th>Versão</th>
+<th>Descrição</th>
+<th>Autor</th>
+</tr>
+<tr>
+<td>21/12/2023</td>
+<td>1.0</td>
+<td>Inicial</td>
+<td>
+
+@8190465
+</td>
+</tr>
+<tr>
+<td>23/12/2023</td>
+<td>1.1</td>
+<td>Editar diagrama classes Product System</td>
+<td>
+
+@8190465
+</td>
+</tr>
+<tr>
+<td>27/12/2023</td>
+<td>1.2</td>
+<td>Modificação da estrutura</td>
+<td>
+
+@8170554
+</td>
+</tr>
+<tr>
+<td>28/12/2023</td>
+<td>1.3</td>
+<td>Alteração do diagrama de classes</td>
+<td>
+
+@8200489
+</td>
+</tr>
+<tr>
+<td>03/01/2024</td>
+<td>1.4</td>
+<td>
+
+Criação de requisitos e diagrama de classes 
+
+para a Circularity Index Calculator
+</td>
+<td>
+
+@8170554 @8190465 
+</td>
+</tr>
+</table>
 
