@@ -21,7 +21,9 @@
 <summary>Development</summary>
 
 1. [Developement](Developement%20)\
-   1.1 [Product System](Product%20System)
+   1.1 [Product System](Product%20System) 
+
+   1.2 [Circularity Index Calculator]()
 
 </details>
 
@@ -37,9 +39,6 @@
    1.4 [Critérios aprovação ou falha das features](Crit%C3%A9rios%20aprova%C3%A7%C3%A3o%20ou%20falha%20das%20features)
 2. [Test Case Outline](Test%20Case%20Outline)\
    1.1 [Detalhes](Detalhes%20)
-   
-
-
 
 </details>
 
@@ -51,5 +50,4 @@
 [Contributors](Contributors%20)
 
 </details>
-
 
