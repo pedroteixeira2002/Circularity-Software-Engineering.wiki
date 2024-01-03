@@ -35,11 +35,9 @@
 <td>Fixo</td>
 <td>
 
-
 ---
 </td>
 <td>
-
 
 ---
 </td>
@@ -56,3 +54,54 @@
 </tr>
 </table>
 
+### Design
+
+```plantuml
+@startuml
+
+class Material{
+
+    -materialName:String
+    -materialVirgem:double
+    -materialRecuperado:double
+    -wasteReciclagem:double
+    -wasteTotal:double
+    -wasteRadiotivo:double
+    -materialReciclado:double
+    -energiaPrincipal:double
+    -energiaSecundaria:double
+    -wasteProducao:double
+    -inputReciclado:double
+    -massa:double
+    -tempoVida:double
+    -utilidade:double
+    -x:final double
+    -fx:final double
+    -lfi:double
+    -mcip:double
+    -mciTotal:double
+
+    + access_methods()
+
+}
+class MaterialCalculator{
+    - Material:<List>
+
+    +addMaterial(Material material):Material
+    +removeMaterial(Material material):Material
+    +getFlows(Produto prod):<List>
+    +createMaterials(FlowsList flowList):void
+    +calculateCircularity():void
+}
+
+class Calculate{
+    +calculteMciTotal(ListaMaterial lista):double
+    +calculateLfi(ListaMaterial lista):double
+    +calculateMcip(ListaMaterial lista):double
+}
+
+
+MaterialCalculator -left-> Calculate
+MaterialCalculator -right-> Material
+@enduml
+```
