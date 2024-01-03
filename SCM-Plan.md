@@ -10,5 +10,6 @@
 | Data | Versão | Descrição | Autor |
 |------|--------|-----------|-------|
 | 16/12/2023 | 1.0 | Inicial | CM |
-| 23/12/2023 | 1.1 | Adição regras de testes | @8170538  |
+| 23/12/2023 | 1.1 | Adição regras de testes | @8170538 |
+| 03/01/2024 | 1.2 | Adição de requisitos no Product Backlog | @8190465  |
 
