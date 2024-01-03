@@ -68,4 +68,9 @@ Especificamente, pretende-se que o sistema tenha a capacidade de configurar um p
   * Importação dos dados a partir de um ficheiro .csv com recurso a um Parser
   * Exportação de dados com recurso a filtros e informação obtida a partir do Product System.
 * Circularity Index Calculation
-  * Criar os métodos necessários para executar o cálculo do índice de circularidade, recorrendo a informação obtida a partir da componente Product System.
+  * Criação de Materiais
+    * Sistema deverá permitir a criação de materiais
+  * Criação de listas de materiais
+    * Sistema deverá permitir a criação de listas de materiais que por sua vez deverão armazenar os materiais de cada processo
+  * Criação do cálculo
+    * Sistema deverá para cada material calcular o seu LFI e MCI e o MCI total do processo
