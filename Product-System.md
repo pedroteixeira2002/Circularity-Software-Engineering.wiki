@@ -75,18 +75,37 @@
 
 ```plantuml
 @startuml
-abstract class Process{
-    -int id
-    -String name
 
+class ProductList{
+    -List<Product> list
+    -String name
+    +String setName(String name)
+    +void getName()
+    +Product addProduct(Product product)
+    +Product removeProduct(String productName)
+    -int findProduct(String name)
+}
+
+class Product{
+    -String name
+    -Process processList
+     +String setName(String name)
+     +void getName()
+    +void getProcessList()
+    }
+
+
+abstract class Process{
+    -{static} int id
+    -String name
     +String setName(String name)
     +void getName()
 }
 class Flow{
-    -String FlowName
-    -FlowCategory Category
+    -String name
+    -FlowCategoryEnum category
     -double quantity
-    -Unit unit
+    -UnitTypeEnum unit
     -double cost
 
     +String setFlowName(String name)
@@ -124,59 +143,25 @@ class UnitaryProcess{
 enum UnitTypeEnum{
 
 }
-enum FlowCategory{
+enum FlowCategoryEnum{
 
 }
 class AggregatedProcess{
+
     -List<UnitaryProcess> container
-    -int count
-
-
     +UnitaryProcess addUnitaryProcess(UnitaryProcess process)
     +UnitaryProcess removeUnitaryProcess(int id)
-    +int getCount();
     +List<UnitaryProcess> getContainer();
     -findUnitaryProcess(int id)
 
 }
-class Product{
-    -String name
-    -int lifespan
-    -int productUsefulness
-    -Process process
-
-     +String setName(String name)
-     +void getName()
-
-    +int setLifespan(int lifespan)
-    +void getLifespan()
-
-    +int setProductUsefulness (int productUsefulness)
-    +void getProductUsefulness()
-
-    +void getProcess()
-    +Process setProcess(Process process)
 
 
-}
-
-class ProductList{
-    -List<Product> list
-    -String name
-    -int count
-
-    +String setName(String name)
-    +void getName()
-    +int getCount()
-    +Product addProduct(Product product)
-    +Product removeProduct(String productName)
-    -int findProduct(String name)
-}
 
 UnitaryProcess -down-|> Process
 AggregatedProcess -down-|>Process
 Flow  -down-> UnitTypeEnum
-Flow -down-> FlowCategory
+Flow -down-> FlowCategoryEnum
 
 
 UnitaryProcess "1" *-down- "1..*" Flow
