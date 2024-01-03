@@ -60,35 +60,32 @@
 @startuml
 
 class Material{
-
-    -materialName:String
-    -materialVirgem:double
-    -materialRecuperado:double
-    -wasteReciclagem:double
-    -wasteTotal:double
-    -wasteRadiotivo:double
-    -materialReciclado:double
-    -energiaPrincipal:double
-    -energiaSecundaria:double
-    -wasteProducao:double
-    -inputReciclado:double
-    -massa:double
-    -tempoVida:double
-    -utilidade:double
-    -x:final double
-    -fx:final double
-    -lfi:double
-    -mcip:double
-    -mciTotal:double
-
-    + access_methods()
+ - nameMaterial: String
+ - virginMaterial: double
+ - recycledMaterial: double
+ - recoveredRecycledMaterial: double
+ - wasteToObliterate: double
+ - wasteOnRecycling: double
+ - wasteOnSecondLife: double
+ - energyNeededForMainMaterial: double
+ - energyNeededForSecondaryMaterial: double
+ - productLifespan: double
+ - productUsefulness: double
+ - recycledMaterialsTotal: double
+ - massOfProduct: double
+ - averageUsefulnessOfProduct: double
+ - averageLifespanOfProduct: double
+ - usefulnessFactor: final double
+ - linearFlowIndex: double
+ - CircularityIndex: double
+ + access_methods()
 
 }
 class MaterialCalculator{
     - Material:<List>
 
     +getFlows(Product product):<List>
-    +createMaterial( ):Material
+    +createMaterial():Material
     +calculateCircularity():void
 }
 
