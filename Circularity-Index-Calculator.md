@@ -93,9 +93,9 @@ class MaterialCalculator{
 }
 
 class Calculate{
-    +calculteMciTotal(ListaMaterial lista):double
-    +calculateLfi(ListaMaterial lista):double
-    +calculateMcip(ListaMaterial lista):double
+    +calculteMciTotal(List<Material> lista):double
+    +calculateLfi(List<Material> lista):double
+    +calculateMcip(List<Material> lista):double
 }
 
 
