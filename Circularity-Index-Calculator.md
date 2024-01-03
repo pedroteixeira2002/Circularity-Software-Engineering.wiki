@@ -90,9 +90,9 @@ class MaterialCalculator{
 }
 
 class Calculate{
-    +calculteMciTotal(List<Material> lista):double
-    +calculateLfi(List<Material> lista):double
-    +calculateMcip(List<Material> lista):double
+    +calculateCicularityIndexTotal(List<Material> lista):double
+    +calculateLinearFlowIndex(List<Material> lista):double
+    +calculateCircularityIndex(List<Material> lista):double
 }
 
 
