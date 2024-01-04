@@ -87,12 +87,13 @@ class MaterialCalculator{
     +getFlows(Product product):<List>
     +createMaterial():Material
     +addMaterial(Material material): boolean
+    +calculateCircularity(List<Material> list) : void
 }
 
 class Calculations{
-    +calculateCicularityIndexTotal(List<Material> lista):double
-    +calculateLinearFlowIndex(List<Material> lista):double
-    +calculateCircularityIndex(List<Material> lista):double
+    +calculateCicularityIndexTotal(List<Material> list):double
+    +calculateLinearFlowIndex(List<Material> list):double
+    +calculateCircularityIndex(List<Material> list):double
 }
 
 
