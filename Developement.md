@@ -54,13 +54,22 @@
 <td>1.4</td>
 <td>
 
-Criação de requisitos e diagrama de classes 
+Criação de requisitos e diagrama de classes
 
 para a Circularity Index Calculator
 </td>
 <td>
 
-@8170554 @8190465 
+@8170554 @8190465
+</td>
+</tr>
+<tr>
+<td>04/01/2024</td>
+<td>1.5</td>
+<td>Alteração do diagrama de atividades</td>
+<td>
+
+@8170554 
 </td>
 </tr>
 </table>
