@@ -86,6 +86,7 @@ class MaterialCalculator{
 
     +getFlows(Product product):<List>
     +createMaterial():Material
+    +addMaterial(Material material): boolean
 }
 
 class Calculations{
