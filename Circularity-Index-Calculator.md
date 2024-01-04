@@ -60,44 +60,60 @@
 @startuml
 
 class Material{
- - nameMaterial: String
- - virginMaterial: double
- - recycledMaterial: double
- - recoveredRecycledMaterial: double
- - wasteToObliterate: double
- - wasteOnRecycling: double
- - wasteOnSecondLife: double
- - energyNeededForMainMaterial: double
- - energyNeededForSecondaryMaterial: double
- - productLifespan: double
- - productUsefulness: double
- - recycledMaterialsTotal: double
- - massOfProduct: double
- - averageUsefulnessOfProduct: double
- - averageLifespanOfProduct: double
- - usefulnessFactor: final double
- - linearFlowIndex: double
- - circularityIndex: double
- + access_methods()
+
+    -nameMaterial:String
+    -virginMaterial:double
+    -recoveredMaterial:double
+    -wasteOnRecycling:double
+    -wasteTotal:double
+    -wasteRadioctive:double
+    -recycledMaterial:double
+    -energyMain:double
+    -energySecondary:double
+    -wasteProduction:double
+    -lifespan:double
+    -usefulness:double
+    -averageUsefulness:double
+    -averageLifespan:double
+
+    + access_methods()
+    +getTotalWaste():double
+    +getMass():double
+    +getInputRecycled():double
+    +getLifespan():double
+    +getUsefulness():double
+    +getfX():double
+    +getLinearFlowIndex():double
+    +getCircularityIndexP():double
 
 }
-class MaterialCalculator{
+
+class MaterialList{
     - Material:<List>
 
-    +getFlows(Product product):<List>
-    +createMaterial():Material
-    +addMaterial(Material material): boolean
-    +calculateCircularity(List<Material> list) : void
+    -getMaterialName(Process p):List<String>
+    -getVirginMaterial(String name,Process p):double
+    -getRecoveredMaterial(String name,Process p):double
+    -getRecycledWaste(String name,Process p):double
+    -getRadioctiveWaste(String name,Process p):double
+    -getRecycledMaterial(String name,Process p):double
+    -getMainEnergy(String name,Process p):double
+    -getSecondaryEnergy(String name,Process p):double
+    -getWasteProduction(String name,Process p):double
+    -Material createMaterial(String name,Process p):double
+    -createAllMaterials(Process p):double
+    +getMaterials():List<Material>
 }
 
-class Calculations{
-    +calculateCicularityIndexTotal(List<Material> list):double
-    +calculateLinearFlowIndex(List<Material> list):double
-    +calculateCircularityIndex(List<Material> list):double
+class ProductMci{
+    -mciTotal(ListaMateriais materials):double
+    +productmciTotal(Product product):void
+    +ProductListMciTotal(ProductList productList):void
 }
 
 
-MaterialCalculator -left-> Calculations
-MaterialCalculator -right-> Material
+MaterialList -left-> ProductMci
+MaterialList -right-> Material
 @enduml
+
 ```
