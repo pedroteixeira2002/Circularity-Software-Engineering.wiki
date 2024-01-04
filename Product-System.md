@@ -103,7 +103,7 @@ abstract class Process{
 }
 class Flow{
     -String name
-    -FlowCategoryEnum category
+    -String flowCategory 
     -double quantity
     -UnitTypeEnum unit
     -double cost
@@ -143,9 +143,6 @@ class UnitaryProcess{
 enum UnitTypeEnum{
 
 }
-enum FlowCategoryEnum{
-
-}
 class AggregatedProcess{
 
     -List<UnitaryProcess> container
@@ -161,7 +158,6 @@ class AggregatedProcess{
 UnitaryProcess -down-|> Process
 AggregatedProcess -down-|>Process
 Flow  -down-> UnitTypeEnum
-Flow -down-> FlowCategoryEnum
 
 
 UnitaryProcess "1" *-down- "1..*" Flow
