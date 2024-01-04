@@ -818,7 +818,7 @@
 </tr>
 </table>
 
-#### CalculateLinearFlowIndex
+#### productMciTotal
 
 <table>
 <tr>
@@ -886,7 +886,7 @@
 </tr>
 </table>
 
-#### CalculateCircularityIndex
+#### productListMciTotal
 
 <table>
 <tr>
@@ -954,7 +954,7 @@
 </tr>
 </table>
 
-## #48 MaterialCalculator
+## #48 MaterialList
 
 #### getFlows
 
