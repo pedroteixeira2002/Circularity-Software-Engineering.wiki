@@ -86,7 +86,6 @@ class MaterialCalculator{
 
     +getFlows(Product product):<List>
     +createMaterial():Material
-    +calculateCircularity():void
 }
 
 class Calculate{
