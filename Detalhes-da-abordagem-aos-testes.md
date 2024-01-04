@@ -151,15 +151,15 @@ Não existe `Product`
 <td>Restrições</td>
 <td>
 
-`product.getInputFlows != (empty || null)`
+`product.getInput != (empty || null)`
 
-`product.getOutputFlow != (empty || null)`
+`product.getOutput != (empty || null)`
 </td>
 <td>
 
-`product.getInputFlows == (empty || null)`
+`product.getInput == (empty || null)`
 
-`product.getOutputFlow == (empty || null)`
+`product.getOutput == (empty || null)`
 </td>
 </tr>
 <tr>
@@ -187,7 +187,7 @@ Existe `List<Material>`
 </td>
 <td>
 
-Não existe  `List<Material>`
+Não existe `List<Material>`
 </td>
 </tr>
 <tr>
@@ -285,15 +285,15 @@ Não existe `List<Material>` e/ou `Material`
 <td>Restrições</td>
 <td>
 
-`List != null`  
+`List != null`
 
 `List != empty`
 
-`0<linearFlowIndex<1` 
+`0<linearFlowIndex<1`
 </td>
 <td>
 
-`List == null` 
+`List == null`
 
 `List == empty`
 
