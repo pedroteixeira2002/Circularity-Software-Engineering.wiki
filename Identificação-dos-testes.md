@@ -748,3 +748,278 @@
 </tr>
 </table>
 
+## #48 Calculations
+
+#### CalculateCircularityIndexTotal
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`List<Material> list`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`cal.calculateCircularityIndexTotal(list)`
+</td>
+<td>
+
+`0 | > 0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`List<Material> list`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`list.size = 0`
+
+`cal.calculateCircularity(list)`
+</td>
+<td>
+
+`list cannot be empty`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`cal.calculateCircularityIndexTotal(Null)`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
+#### CalculateLinearFlowIndex
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`List<Material> list`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`cal.calculateLinearFlowIndex(list)`
+</td>
+<td>
+
+`0 | > 0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`List<Material> list`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`list.size = 0`
+
+`cal.calculateLinearFlowIndex(list)`
+</td>
+<td>
+
+`list cannot be empty`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`cal.calculateCircularityIndexTotal(Null)`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
+#### CalculateCircularityIndex
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`List<Material> list`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`cal.calculateCircularityIndex(list)`
+</td>
+<td>
+
+`0 | > 0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`List<Material> list`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`list.size = 0`
+
+`cal.calculateCircularityIndex(list)`
+</td>
+<td>
+
+`list cannot be empty`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`cal.calculateCircularityIndex(Null)`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
+## #48 MaterialCalculator
+
+#### getFlows 
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`Product prod`
+</td>
+<td>
+
+`MaterialCalculator mc = new MaterialCalculator`
+
+`mc.getFlows(prod)`
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`List<Material> list`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`list.size = 0`
+
+`cal.calculateCircularityIndex(list)`
+</td>
+<td>
+
+`list cannot be empty`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null`
+</td>
+<td>
+
+`Calculations cal = new Calculations()`
+
+`cal.calculateCircularityIndex(Null)`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
