@@ -89,9 +89,64 @@
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
 | Pré-Condição | `ProductName != null` | `ProductName = null` |
-| Nº Inputs | `1` | `<1 ou >1` |
+| Nº Inputs | `1`  | `<1 ou >1` |
 | Tipo input | `String` | `!String` |
 | Restrições | `Product tem de existir` | `-` |
 | Resultado | `Retorna a posiçao do processo produto` | `Não encontra a posição do produto` |
 
-#### 
+# MaterialCalculator
+
+#### createMaterial
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `-` | `-` |
+| Nº Inputs | \`\` | \`\` |
+| Tipo input | \`\` | \`\` |
+| Restrições | \`\` | \`\` |
+| Resultado | `Material adicionado à lista` | \`\` |
+
+#### getFlows
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `-` | `-` |
+| Nº Inputs | \`\` | \`\` |
+| Tipo input | \`\` | \`\` |
+| Restrições | \`\` | \`\` |
+| Resultado | `Material adicionado à lista` | \`\` |
+
+# Calculations
+
+#### calculateCicularityIndexTotal
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `-` | `-` |
+| Nº Inputs | \`\` | \`\` |
+| Tipo input | \`\` | \`\` |
+| Restrições | \`\` | \`\` |
+| Resultado | `Material adicionado à lista` | \`\` |
+
+#### calculateLinearFlowIndex
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `-` | `-` |
+| Nº Inputs | \`\` | \`\` |
+| Tipo input | \`\` | \`\` |
+| Restrições | \`\` | \`\` |
+| Resultado | `Material adicionado à lista` | \`\` |
+
+#### calculateCircularityIndex
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `-` | `-` |
+| Nº Inputs | \`\` | \`\` |
+| Tipo input | \`\` | \`\` |
+| Restrições | \`\` | \`\` |
+| Resultado | `Material adicionado à lista` | \`\` |
+
+
+
