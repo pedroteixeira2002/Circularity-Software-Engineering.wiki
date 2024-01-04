@@ -106,7 +106,7 @@ class MaterialList{
 }
 
 class ProductMci{
-    -mciTotal(ListaMateriais materials):double
+    -mciTotal(MaterialList materials):double
     +productmciTotal(Product product):void
     +ProductListMciTotal(ProductList productList):void
 }
