@@ -101,50 +101,293 @@
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
 | Pré-Condição | `-` | `-` |
-| Nº Inputs | 0 | !0 |
+| Nº Inputs | `0` | `!0` |
 | Tipo input | `Material` | `! Material` |
-| Restrições |  |  |
+| Restrições | `-` | `-` |
 | Resultado | Material adicionado à lista | Material não adicionado à lista |
 
 #### getFlows
 
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição | Existe `Product`  | Não existe `Product` |
-| Nº Inputs | 1 | !1 |
-| Tipo input | `Product` | `!Product` |
-| Restrições |  |  |
-| Resultado | É criada uma lista com todos os Flows do Produto | É apresentado erro ao executar esta tarefa |
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+Existe `Product`
+</td>
+<td>
+
+Não existe `Product`
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`1`
+</td>
+<td>
+
+`!= 1`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`Product`
+</td>
+<td>
+
+`!= Product`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`product.getInputFlows != (empty || null)`
+
+`product.getOutputFlow != (empty || null)`
+</td>
+<td>
+
+`product.getInputFlows == (empty || null)`
+
+`product.getOutputFlow == (empty || null)`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>É criada uma lista com todos os Flows do Produto</td>
+<td>É apresentado erro ao executar esta tarefa</td>
+</tr>
+</table>
 
 # Calculations
 
 #### calculateCicularityIndexTotal
 
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição |  |  |
-| Nº Inputs |  |  |
-| Tipo input |  |  |
-| Restrições |  |  |
-| Resultado |  |  |
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+Existe `List<Material>`
+</td>
+<td>
+
+Não existe  `List<Material>`
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`1`
+</td>
+<td>
+
+`!= 1`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`List<Material>`
+</td>
+<td>
+
+`List<Material>`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`List != null`
+
+`List != empty`
+
+`0<circularityIndex<1`
+</td>
+<td>
+
+`List == null`
+
+`List == empty`
+
+`circularityIndex>1`
+
+`circularityIndex<0`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Resultado do cálculo do índice de Fluxos Lineares em double</td>
+<td>É apresentado erro. O cálculo não é apresentado</td>
+</tr>
+</table>
 
 #### calculateLinearFlowIndex
 
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição |  |  |
-| Nº Inputs |  |  |
-| Tipo input |  |  |
-| Restrições |  |  |
-| Resultado |  |  |
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+Existe `List<Material>` e `Material`
+</td>
+<td>
+
+Não existe `List<Material>` e/ou `Material`
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`1`
+</td>
+<td>
+
+`!1`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`List<Material>`
+</td>
+<td>
+
+`List<Material`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`List != null`  
+
+`List != empty`
+
+`0<linearFlowIndex<1` 
+</td>
+<td>
+
+`List == null` 
+
+`List == empty`
+
+`linearFlowIndex<0`
+
+`linearFlowIndex>1`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>
+
+Resultado do cálculo do índice de Fluxos Lineares em `double`
+</td>
+<td>
+
+É apresentado erro.
+
+O cálculo não é apresentado
+</td>
+</tr>
+</table>
 
 #### calculateCircularityIndex
 
-| Critérios | Caso Válido | Caso Inválido |
-|-----------|-------------|---------------|
-| Pré-Condição | Existe `List<Material>` e `Material` | Não existe `List<Material>` e `Material` |
-| Nº Inputs |  |  |
-| Tipo input |  |  |
-| Restrições |  |  |
-| Resultado |  |  |
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+Existe `List<Material>` e `Material`
+</td>
+<td>
+
+Não existe `List<Material>` e `Material`
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`1`
+</td>
+<td>
+
+`!1`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`List<Material>`
+</td>
+<td>
+
+`List<Material>`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`List != null`
+
+`List != empty`
+
+`0<CircularityIndex<1`
+</td>
+<td>
+
+`List == null`
+
+`List == empty`
+
+`CircularityIndex>1`
+
+`CircularityIndex<0`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Resultado do cálculo do índice de circularidade em double</td>
+<td>
+
+É apresentado erro.
+
+O cálculo não é apresentado.
+</td>
+</tr>
+</table>
 
