@@ -748,9 +748,9 @@
 </tr>
 </table>
 
-## #48 Calculations
+## #48 ProductMCI
 
-#### CalculateCircularityIndexTotal
+#### mciTotal
 
 <table>
 <tr>
@@ -956,7 +956,7 @@
 
 ## #48 MaterialCalculator
 
-#### getFlows 
+#### getFlows
 
 <table>
 <tr>
@@ -975,32 +975,32 @@
 </td>
 <td>
 
+`Product prod = new product`
+
 `MaterialCalculator mc = new MaterialCalculator`
 
 `mc.getFlows(prod)`
 </td>
-<td>
-
-</td>
+<td>0</td>
 </tr>
 <tr>
 <td>T4307</td>
 <td>BVA</td>
 <td>
 
-`List<Material> list`
+`Product prod`
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`Product prod = new product`
 
-`list.size = 0`
+`MaterialCalculator mc = new MaterialCalculator`
 
-`cal.calculateCircularityIndex(list)`
+`mc.getFlows(prod.getName)`
 </td>
 <td>
 
-`list cannot be empty`
+`product name doesn´t exist`
 </td>
 </tr>
 <tr>
@@ -1012,9 +1012,76 @@
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`MaterialCalculator mc = new MaterialCalculator`
 
-`cal.calculateCircularityIndex(Null)`
+`mc.calculateCircularityIndex(Null)`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
+#### createMaterial
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`Material mat`
+</td>
+<td>
+
+`Material mat = new Material`
+
+`MaterialCalculator mc = new MaterialCalculator`
+
+`mc.getFlows(prod)`
+</td>
+<td>0</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`Product prod`
+</td>
+<td>
+
+`Product prod = new product`
+
+`MaterialCalculator mc = new MaterialCalculator`
+
+`mc.getFlows(prod.getName)`
+</td>
+<td>
+
+`product name doesn´t exist`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null`
+</td>
+<td>
+
+`MaterialCalculator mc = new MaterialCalculator`
+
+`mc.calculateCircularityIndex(Null)`
 </td>
 <td>
 
