@@ -88,8 +88,8 @@
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
-| Pré-Condição | `ProductName != null` | `ProductName = null` |
-| Nº Inputs | `1`  | `<1 ou >1` |
+| Pré-Condição | `productName != null` | `productName = null` |
+| Nº Inputs | `1` | `<1 ou >1` |
 | Tipo input | `String` | `!String` |
 | Restrições | `Product tem de existir` | `-` |
 | Resultado | `Retorna a posiçao do processo produto` | `Não encontra a posição do produto` |
@@ -101,20 +101,20 @@
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
 | Pré-Condição | `-` | `-` |
-| Nº Inputs | \`\` | \`\` |
-| Tipo input | \`\` | \`\` |
-| Restrições | \`\` | \`\` |
-| Resultado | `Material adicionado à lista` | \`\` |
+| Nº Inputs | 0 | !0 |
+| Tipo input | `Material` | `! Material` |
+| Restrições |  |  |
+| Resultado | Material adicionado à lista | Material não adicionado à lista |
 
 #### getFlows
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
-| Pré-Condição | `-` | `-` |
-| Nº Inputs | \`\` | \`\` |
-| Tipo input | \`\` | \`\` |
-| Restrições | \`\` | \`\` |
-| Resultado | `Material adicionado à lista` | \`\` |
+| Pré-Condição | Existe `Product`  | Não existe `Product` |
+| Nº Inputs | 1 | !1 |
+| Tipo input | `Product` | `!Product` |
+| Restrições |  |  |
+| Resultado | É criada uma lista com todos os Flows do Produto | É apresentado erro ao executar esta tarefa |
 
 # Calculations
 
@@ -122,31 +122,29 @@
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
-| Pré-Condição | `-` | `-` |
-| Nº Inputs | \`\` | \`\` |
-| Tipo input | \`\` | \`\` |
-| Restrições | \`\` | \`\` |
-| Resultado | `Material adicionado à lista` | \`\` |
+| Pré-Condição |  |  |
+| Nº Inputs |  |  |
+| Tipo input |  |  |
+| Restrições |  |  |
+| Resultado |  |  |
 
 #### calculateLinearFlowIndex
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
-| Pré-Condição | `-` | `-` |
-| Nº Inputs | \`\` | \`\` |
-| Tipo input | \`\` | \`\` |
-| Restrições | \`\` | \`\` |
-| Resultado | `Material adicionado à lista` | \`\` |
+| Pré-Condição |  |  |
+| Nº Inputs |  |  |
+| Tipo input |  |  |
+| Restrições |  |  |
+| Resultado |  |  |
 
 #### calculateCircularityIndex
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
-| Pré-Condição | `-` | `-` |
-| Nº Inputs | \`\` | \`\` |
-| Tipo input | \`\` | \`\` |
-| Restrições | \`\` | \`\` |
-| Resultado | `Material adicionado à lista` | \`\` |
-
-
+| Pré-Condição | Existe `List<Material>` e `Material` | Não existe `List<Material>` e `Material` |
+| Nº Inputs |  |  |
+| Tipo input |  |  |
+| Restrições |  |  |
+| Resultado |  |  |
 
