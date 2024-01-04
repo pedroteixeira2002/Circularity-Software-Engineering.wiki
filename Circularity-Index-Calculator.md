@@ -88,14 +88,14 @@ class MaterialCalculator{
     +createMaterial():Material
 }
 
-class Calculate{
+class Calculations{
     +calculateCicularityIndexTotal(List<Material> lista):double
     +calculateLinearFlowIndex(List<Material> lista):double
     +calculateCircularityIndex(List<Material> lista):double
 }
 
 
-MaterialCalculator -left-> Calculate
+MaterialCalculator -left-> Calculations
 MaterialCalculator -right-> Material
 @enduml
 ```
