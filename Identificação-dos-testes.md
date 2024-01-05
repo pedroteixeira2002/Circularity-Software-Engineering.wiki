@@ -765,13 +765,13 @@
 <td>ECP</td>
 <td>
 
-`List<Material> list`
+`List<MaterialList> list`
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`ProductMci p = new ProductMci();`
 
-`cal.calculateCircularityIndexTotal(list)`
+`p.mciTotal(list);`
 </td>
 <td>
 
@@ -783,15 +783,15 @@
 <td>BVA</td>
 <td>
 
-`List<Material> list`
+`List<MaterialList> list`
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`ProductMci p = new ProductMci();`
 
-`list.size = 0`
+`list.size = 0;`
 
-`cal.calculateCircularity(list)`
+`p.mciTotal(list);`
 </td>
 <td>
 
@@ -807,9 +807,9 @@
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`ProductMci p = new ProductMci();`
 
-`cal.calculateCircularityIndexTotal(Null)`
+`p.mciTotal(Null);`
 </td>
 <td>
 
@@ -833,13 +833,13 @@
 <td>ECP</td>
 <td>
 
-`List<Material> list`
+`Product prod`
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`ProductMci p = new ProductMci();`
 
-`cal.calculateLinearFlowIndex(list)`
+`p.productMciTotal(prod);`
 </td>
 <td>
 
@@ -851,19 +851,17 @@
 <td>BVA</td>
 <td>
 
-`List<Material> list`
+`Product prod`
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`ProductMci p = new ProductMci();`
 
-`list.size = 0`
-
-`cal.calculateLinearFlowIndex(list)`
+`p.productMciTotal(prod);`
 </td>
 <td>
 
-`list cannot be empty`
+`product doesn´t exist`
 </td>
 </tr>
 <tr>
@@ -875,9 +873,9 @@
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`ProductMci p = new ProductMci()`
 
-`cal.calculateCircularityIndexTotal(Null)`
+`p.productMciTotal(Null)`
 </td>
 <td>
 
@@ -901,13 +899,13 @@
 <td>ECP</td>
 <td>
 
-`List<Material> list`
+`List<ProductList> list`
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`ProductMci p = new ProductMci();`
 
-`cal.calculateCircularityIndex(list)`
+`p.productListMciTotal(list);`
 </td>
 <td>
 
@@ -919,15 +917,15 @@
 <td>BVA</td>
 <td>
 
-`List<Material> list`
+`List<ProductList> list`
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`ProductMci p = new ProductMci();`
 
-`list.size = 0`
+`list.size = 0;` 
 
-`cal.calculateCircularityIndex(list)`
+`p.productListMciTotal(list);`
 </td>
 <td>
 
@@ -943,9 +941,9 @@
 </td>
 <td>
 
-`Calculations cal = new Calculations()`
+`ProductMci P = new ProductMci();`
 
-`cal.calculateCircularityIndex(Null)`
+`p.productListMciTotal(Null);`
 </td>
 <td>
 
