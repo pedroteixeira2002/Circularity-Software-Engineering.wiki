@@ -1047,7 +1047,9 @@
 </td>
 <td>
 
-`MaterialList materialList = new MaterialList();materialList.getMaterialName(null,name)`
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getMaterialName(null,name)`
 </td>
 <td>
 
@@ -1067,9 +1069,9 @@
 </td>
 <td>
 
-`MaterialCalculator mc = new MaterialCalculator`
+`MaterialList materialList = new MaterialList();`
 
-`mc.calculateCircularityIndex(process,name)`
+`materialList.getMaterialName(process,name)`
 </td>
 <td>
 
@@ -1103,11 +1105,11 @@
 
 `MaterialList materialList = new MaterialList();`
 
-`materialList.getVirginMaterial(process,name))`
+`materialList.getRecoveredMaterial(process,name))`
 </td>
 <td>
 
-`materialList.getVirginMaterial >=0`
+`materialList.getRecoveredMaterial >=0`
 </td>
 </tr>
 <tr>
@@ -1123,7 +1125,9 @@
 </td>
 <td>
 
-`MaterialList materialList = new MaterialList();materialList.getMaterialName(null,name)`
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRecoveredMaterial(null,name)`
 </td>
 <td>
 
@@ -1143,9 +1147,9 @@
 </td>
 <td>
 
-`MaterialCalculator mc = new MaterialCalculator`
+`MaterialList materialList = new MaterialList();`
 
-`mc.calculateCircularityIndex(process,name)`
+`materialList.getRecoveredMaterial(process,null)`
 </td>
 <td>
 
@@ -1153,3 +1157,238 @@
 </td>
 </tr>
 </table>
+
+#### getRecycledWaste
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRecycledWaste(process,name))`
+</td>
+<td>
+
+`materialList.getRecoveredMaterial >=0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRecycledWaste(null,name)`
+</td>
+<td>
+
+`name cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRecycledWaste(process,null)`
+</td>
+<td>
+
+`process cannot be null`
+</td>
+</tr>
+</table>
+
+#### getRadioactiveWaste
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRadioactiveWaste(process,name))`
+</td>
+<td>
+
+`materialList.getRecoveredMaterial >=0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRadioactiveWaste(null,name)`
+</td>
+<td>
+
+`name cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRadioactiveWaste(process,null)`
+</td>
+<td>
+
+`process cannot be null`
+</td>
+</tr>
+</table>
+
+#### getRecycledMaterial
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRecycledMaterial(process,name))`
+</td>
+<td>
+
+`materialList.getRecoveredMaterial >=0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRecycledMaterial(null,name)`
+</td>
+<td>
+
+`name cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getRecycledMaterial(process,null)`
+</td>
+<td>
+
+`process cannot be null`
+</td>
+</tr>
+</table>
+
