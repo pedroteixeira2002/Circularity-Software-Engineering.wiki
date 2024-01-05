@@ -17,7 +17,7 @@
 <td>Criação de Materiais</td>
 <td>Circularity Index Calculator</td>
 <td>RF-2.1</td>
-<td>Sistema deverá permitir a criação de materiais</td>
+<td>Sistema deverá permitir a criação de materiais e o cálculo das variáveis necessárias para MCI </td>
 <td>Essencial</td>
 <td>Fixo</td>
 <td>
@@ -46,7 +46,7 @@
 <td>Criação do cálculo</td>
 <td>Circularity Index Calculator</td>
 <td>RF-2.3</td>
-<td>Sistema deverá para cada material calcular o seu LFI e MCI e o MCI total do processo</td>
+<td>Sistema deverá para cada material calcular o seu MCI e o MCI total do processo</td>
 <td>Essencial</td>
 <td>Fixo</td>
 <td>É necessário existir materiais</td>
