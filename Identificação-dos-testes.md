@@ -1813,26 +1813,6 @@
 `zero cannot be divided`
 </td>
 </tr>
-<tr>
-<td>T4308</td>
-<td>BVA</td>
-<td>
-
-`-`
-</td>
-<td>
-
-`Material m = new Material`
-
-`m.getLifespan = null`
-
-`m.getUsefullness = null`
-</td>
-<td>
-
-`<null> cannot be converted to double`
-</td>
-</tr>
 </table>
 
 #### getLinearFlowIndex
@@ -1897,32 +1877,6 @@
 `cannot be less then zero`
 </td>
 </tr>
-<tr>
-<td>T4308</td>
-<td>BVA</td>
-<td>
-
-`-`
-</td>
-<td>
-
-`Material m = new Material`
-
-`m.getVirginMaterial = null`
-
-`m.getRecoveredMaterial = null`
-
-`m.getMass = null`
-
-`m.getWasteProduction = null`
-
-`m.getWasteOnRecycling = null`
-</td>
-<td>
-
-`<null> cannot be converted to double`
-</td>
-</tr>
 </table>
 
 #### getCircularityIndex
@@ -1952,7 +1906,7 @@
 </td>
 <td>
 
-`m.getLinearFlowIndex > 0`
+`> 0`
 </td>
 </tr>
 <tr>
@@ -1973,26 +1927,6 @@
 <td>
 
 `cannot be zero or less`
-</td>
-</tr>
-<tr>
-<td>T4308</td>
-<td>BVA</td>
-<td>
-
-`-`
-</td>
-<td>
-
-`Material m = new Material`
-
-`m.getLinearFlowIndex = null`
-
-`m.getFx = null`
-</td>
-<td>
-
-`<null> cannot be converted to double`
 </td>
 </tr>
 </table>
@@ -2024,7 +1958,7 @@
 </td>
 <td>
 
-`m.getLinearFlowIndex > 0`
+`> 0`
 </td>
 </tr>
 <tr>
@@ -2045,26 +1979,6 @@
 <td>
 
 `cannot be zero or less`
-</td>
-</tr>
-<tr>
-<td>T4308</td>
-<td>BVA</td>
-<td>
-
-`-`
-</td>
-<td>
-
-`Material m = new Material`
-
-`m.Usefulness = null`
-
-`m.getAverageUsefulness = null`
-</td>
-<td>
-
-`<null> cannot be converted to double`
 </td>
 </tr>
 </table>
@@ -2096,7 +2010,7 @@
 </td>
 <td>
 
-`m.getLinearFlowIndex > 0`
+ `> 0`
 </td>
 </tr>
 <tr>
@@ -2117,26 +2031,6 @@
 <td>
 
 `zero or less cannot be divided`
-</td>
-</tr>
-<tr>
-<td>T4308</td>
-<td>BVA</td>
-<td>
-
-`-`
-</td>
-<td>
-
-`Material m = new Material`
-
-`m.Lifespan = null`
-
-`m.getAverafeLifespan = null`
-</td>
-<td>
-
-`<null> cannot be converted to double`
 </td>
 </tr>
 </table>
@@ -2171,26 +2065,6 @@
 `valores positivos ou negativos`
 </td>
 </tr>
-<tr>
-<td>T4308</td>
-<td>BVA</td>
-<td>
-
-`-`
-</td>
-<td>
-
-`Material m = new Material`
-
-`m.getRecycledMaterial = null`
-
-`m.getInputRecycled = null`
-</td>
-<td>
-
-`<null> cannot be converted to double`
-</td>
-</tr>
 </table>
 
 #### getMass
@@ -2220,7 +2094,7 @@
 </td>
 <td>
 
-`m.getLinearFlowIndex > 0`
+`> 0`
 </td>
 </tr>
 <tr>
@@ -2240,27 +2114,7 @@
 </td>
 <td>
 
-`cannot be less or equal then zero` 
-</td>
-</tr>
-<tr>
-<td>T4308</td>
-<td>BVA</td>
-<td>
-
-`-`
-</td>
-<td>
-
-`Material m = new Material`
-
-`m.getVirginMateria = null`
-
-`m.getInputRecycled = null`
-</td>
-<td>
-
-`<null> cannot be converted to double`
+`cannot be less or equal then zero`
 </td>
 </tr>
 </table>
@@ -2292,7 +2146,7 @@
 </td>
 <td>
 
-`m.getLinearFlowIndex > 0`
+`> 0`
 </td>
 </tr>
 <tr>
@@ -2312,27 +2166,7 @@
 </td>
 <td>
 
- `cannot be less or equal then zero`
-</td>
-</tr>
-<tr>
-<td>T4308</td>
-<td>BVA</td>
-<td>
-
-`-`
-</td>
-<td>
-
-`Material m = new Material`
-
-`m.getVirginMateria = null`
-
-`m.getInputRecycled = null`
-</td>
-<td>
-
-`<null> cannot be converted to double`
+`cannot be less or equal then zero`
 </td>
 </tr>
 </table>
