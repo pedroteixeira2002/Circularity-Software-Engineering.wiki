@@ -923,7 +923,7 @@
 
 `ProductMci p = new ProductMci();`
 
-`list.size = 0;` 
+`list.size = 0;`
 
 `p.productListMciTotal(list);`
 </td>
@@ -954,7 +954,7 @@
 
 ## #48 MaterialList
 
-#### getFlows
+#### getMaterialName
 
 <table>
 <tr>
@@ -969,36 +969,17 @@
 <td>ECP</td>
 <td>
 
-`Product prod`
+`Process process`
 </td>
 <td>
 
-`Product prod = new product`
+`MaterialList materialList = new MaterialList();`
 
-`MaterialCalculator mc = new MaterialCalculator`
-
-`mc.getFlows(prod)`
-</td>
-<td>0</td>
-</tr>
-<tr>
-<td>T4307</td>
-<td>BVA</td>
-<td>
-
-`Product prod`
+`materialList.getMaterialName(process)`
 </td>
 <td>
 
-`Product prod = new product`
-
-`MaterialCalculator mc = new MaterialCalculator`
-
-`mc.getFlows(prod.getName)`
-</td>
-<td>
-
-`product name doesn´t exist`
+`material.getMaterialName>=0`
 </td>
 </tr>
 <tr>
@@ -1010,9 +991,9 @@
 </td>
 <td>
 
-`MaterialCalculator mc = new MaterialCalculator`
+`MaterialList materialList = new MaterialList();`
 
-`mc.calculateCircularityIndex(Null)`
+`materialList.getMaterialName(Null)`
 </td>
 <td>
 
@@ -1021,7 +1002,7 @@
 </tr>
 </table>
 
-#### createMaterial
+#### getVirginMaterial
 
 <table>
 <tr>
@@ -1036,36 +1017,41 @@
 <td>ECP</td>
 <td>
 
-`Material mat`
+`Process process`
+
+`String`
+
+`name`
 </td>
 <td>
 
-`Material mat = new Material`
+`MaterialList materialList = new MaterialList();`
 
-`MaterialCalculator mc = new MaterialCalculator`
-
-`mc.getFlows(prod)`
+`materialList.getVirginMaterial(process,name))`
 </td>
-<td>0</td>
+<td>
+
+`materialList.getVirginMaterial >=0`
+</td>
 </tr>
 <tr>
 <td>T4307</td>
 <td>BVA</td>
 <td>
 
-`Product prod`
+`Process process`
+
+`String`
+
+`name`
 </td>
 <td>
 
-`Product prod = new product`
-
-`MaterialCalculator mc = new MaterialCalculator`
-
-`mc.getFlows(prod.getName)`
+`MaterialList materialList = new MaterialList();materialList.getMaterialName(null,name)`
 </td>
 <td>
 
-`product name doesn´t exist`
+`name cannot be null`
 </td>
 </tr>
 <tr>
@@ -1073,18 +1059,97 @@
 <td>BVA</td>
 <td>
 
-`Null`
+`Process process`
+
+`String`
+
+`name`
 </td>
 <td>
 
 `MaterialCalculator mc = new MaterialCalculator`
 
-`mc.calculateCircularityIndex(Null)`
+`mc.calculateCircularityIndex(process,name)`
 </td>
 <td>
 
-`cannot be null`
+`process cannot be null`
 </td>
 </tr>
 </table>
 
+#### getRecoveredMaterial
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getVirginMaterial(process,name))`
+</td>
+<td>
+
+`materialList.getVirginMaterial >=0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();materialList.getMaterialName(null,name)`
+</td>
+<td>
+
+`name cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Process process`
+
+`String`
+
+`name`
+</td>
+<td>
+
+`MaterialCalculator mc = new MaterialCalculator`
+
+`mc.calculateCircularityIndex(process,name)`
+</td>
+<td>
+
+`process cannot be null`
+</td>
+</tr>
+</table>
