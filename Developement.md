@@ -69,6 +69,15 @@ para a Circularity Index Calculator
 <td>Alteração do diagrama de atividades</td>
 <td>
 
+@8170554
+</td>
+</tr>
+<tr>
+<td>05/01/2024</td>
+<td>1.6</td>
+<td>Correção dos requisitos</td>
+<td>
+
 @8170554 
 </td>
 </tr>
