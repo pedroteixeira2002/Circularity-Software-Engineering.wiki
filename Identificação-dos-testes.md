@@ -1761,3 +1761,168 @@
 </tr>
 </table>
 
+## #XX Material
+
+#### getFx
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getLifespan > 0`
+
+`m.getUsefulness > 0`
+</td>
+<td>
+
+`m.getFx > 0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getLifespan = 0`
+
+`m.getUsefullness = 0`
+</td>
+<td>
+
+`zero cannot be divided`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getLifespan = null`
+
+`m.getUsefullness = null`
+</td>
+<td>
+
+`<null> cannot be converted to double`
+</td>
+</tr>
+</table>
+
+#### getLinearFlowIndex
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getVirginMaterial > 0`
+
+`m.getRecoveredMaterial > 0`
+
+`m.getMass > 0`
+
+`m.getWasteProduction > 0`
+
+`m.getWasteOnRecycling > 0`
+</td>
+<td>
+
+`m.getLinearFlowIndex > 0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getVirginMaterial <= 0`
+
+`m.getRecoveredMaterial <= 0`
+
+`m.getMass <= 0`
+
+`m.getWasteProduction <= 0`
+
+`m.getWasteOnRecycling <= 0`
+</td>
+<td>
+
+`cannot be zero or less`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getVirginMaterial = null`
+
+`m.getRecoveredMaterial = null`
+
+`m.getMass = null`
+
+`m.getWasteProduction = null`
+
+`m.getWasteOnRecycling = null`
+</td>
+<td>
+
+`<null> cannot be converted to double`
+</td>
+</tr>
+</table>
+
+#### getCircularityIndex
