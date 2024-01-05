@@ -1926,3 +1926,74 @@
 </table>
 
 #### getCircularityIndex
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getLinearFlowIndex > 0`
+
+`m.getFx > 0`
+</td>
+<td>
+
+`m.getLinearFlowIndex > 0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getLinearFlowIndex <= 0`
+
+`m.getFx <= 0`
+</td>
+<td>
+
+`cannot be zero or less`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getLinearFlowIndex = null`
+
+`m.getFx = null`
+</td>
+<td>
+
+`<null> cannot be converted to double`
+</td>
+</tr>
+</table>
+
