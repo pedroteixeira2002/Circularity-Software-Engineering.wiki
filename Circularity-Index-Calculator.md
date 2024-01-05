@@ -66,7 +66,7 @@ class Material{
     -recoveredMaterial:double
     -wasteOnRecycling:double
     -wasteTotal:double
-    -wasteRadioctive:double
+    -wasteRadioactive:double
     -recycledMaterial:double
     -energyMain:double
     -energySecondary:double
@@ -90,6 +90,7 @@ class Material{
 
 class MaterialList{
     - Material:<List>
+    - Process process
 
     -getMaterialName(Process p):List<String>
     -getVirginMaterial(String name,Process p):double
