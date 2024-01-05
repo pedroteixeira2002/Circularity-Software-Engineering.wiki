@@ -775,7 +775,7 @@
 </td>
 <td>
 
-`0 | > 0`
+`Valor entre 0 e 1, inclusive` 
 </td>
 </tr>
 <tr>
@@ -795,7 +795,7 @@
 </td>
 <td>
 
-`list cannot be empty`
+`lista não pode estar vazia`
 </td>
 </tr>
 <tr>
@@ -813,7 +813,43 @@
 </td>
 <td>
 
-`cannot be null`
+`lista não pode ser null`
+</td>
+</tr>
+<tr>
+<td>T4804</td>
+<td>BVA</td>
+<td>
+
+`List<MaterialList> list`
+</td>
+<td>
+
+`ProductMci p = new ProductMci();`
+
+`p.mciTotal(list);`
+</td>
+<td>
+
+`Valor não pode ser superior a 1`
+</td>
+</tr>
+<tr>
+<td>73805</td>
+<td>BVA</td>
+<td>
+
+`List<MaterialList> list`
+</td>
+<td>
+
+`ProductMci p = new ProductMci();`
+
+`p.mciTotal(list);`
+</td>
+<td>
+
+`Valor não pode ser inferior a 0`
 </td>
 </tr>
 </table>
@@ -829,25 +865,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4804</td>
-<td>ECP</td>
-<td>
-
-`Product product`
-</td>
-<td>
-
-`ProductMci p = new ProductMci();`
-
-`p.productMciTotal(product);`
-</td>
-<td>
-
-`Valor entre 0 e 1, inclusive`
-</td>
-</tr>
-<tr>
-<td>T4805</td>
+<td>T4806</td>
 <td>BVA</td>
 <td>
 
@@ -865,7 +883,7 @@
 </td>
 </tr>
 <tr>
-<td>T4806</td>
+<td>T4807</td>
 <td>BVA</td>
 <td>
 
@@ -884,23 +902,6 @@
 `Produto não pode ser null`
 </td>
 </tr>
-<tr>
-<td>T4807</td>
-<td>BVA</td>
-<td>
-
-`Product product`
-</td>
-<td>
-
-`ProductMci p = new ProductMci();`
-
-`p.productMciTotal(product);`
-</td>
-<td>
-
-</td>
-</tr>
 </table>
 
 #### productListMciTotal
@@ -915,24 +916,6 @@
 </tr>
 <tr>
 <td>T4808</td>
-<td>ECP</td>
-<td>
-
-`List<ProductList> list`
-</td>
-<td>
-
-`ProductMci p = new ProductMci();`
-
-`p.productListMciTotal(list);`
-</td>
-<td>
-
-`0 | > 0`
-</td>
-</tr>
-<tr>
-<td>T4809</td>
 <td>BVA</td>
 <td>
 
@@ -948,11 +931,11 @@
 </td>
 <td>
 
-`list cannot be empty`
+`list não pode ser vazia`
 </td>
 </tr>
 <tr>
-<td>T4810</td>
+<td>T4809</td>
 <td>BVA</td>
 <td>
 
@@ -966,7 +949,7 @@
 </td>
 <td>
 
-`cannot be null`
+`list não pode ser null`
 </td>
 </tr>
 </table>
@@ -1761,7 +1744,7 @@
 </tr>
 </table>
 
-## #48  Material
+## #48 Material
 
 #### getFx
 
