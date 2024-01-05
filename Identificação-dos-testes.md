@@ -761,7 +761,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4301</td>
 <td>ECP</td>
 <td>
 
@@ -779,7 +779,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4302</td>
 <td>BVA</td>
 <td>
 
@@ -799,7 +799,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4303</td>
 <td>BVA</td>
 <td>
 
@@ -829,43 +829,43 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4304</td>
 <td>ECP</td>
 <td>
 
-`Product prod`
+`Product product`
 </td>
 <td>
 
 `ProductMci p = new ProductMci();`
 
-`p.productMciTotal(prod);`
+`p.productMciTotal(product);`
 </td>
 <td>
 
-`0 | > 0`
+`Valor entre 0 e 1, inclusive`
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4305</td>
 <td>BVA</td>
 <td>
 
-`Product prod`
+`Product product`
 </td>
 <td>
 
 `ProductMci p = new ProductMci();`
 
-`p.productMciTotal(prod);`
+`p.productMciTotal(product);`
 </td>
 <td>
 
-`product doesn´t exist`
+`Produto não existe`
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4306</td>
 <td>BVA</td>
 <td>
 
@@ -873,13 +873,32 @@
 </td>
 <td>
 
-`ProductMci p = new ProductMci()`
+`Product product = null;`
 
-`p.productMciTotal(Null)`
+`ProductMci p = new ProductMci();`
+
+`p.productMciTotal(product);`
 </td>
 <td>
 
-`cannot be null`
+`Produto não pode ser null`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`Product product`
+</td>
+<td>
+
+`ProductMci p = new ProductMci();`
+
+`p.productMciTotal(product);`
+</td>
+<td>
+
 </td>
 </tr>
 </table>
@@ -895,7 +914,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4307</td>
 <td>ECP</td>
 <td>
 
@@ -913,7 +932,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4308</td>
 <td>BVA</td>
 <td>
 
@@ -933,7 +952,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4309</td>
 <td>BVA</td>
 <td>
 
@@ -1462,8 +1481,6 @@
 </tr>
 </table>
 
-
-
 #### getSecondaryEnergy
 
 <table>
@@ -1631,7 +1648,7 @@
 </td>
 <td>
 
- `Material`
+`Material`
 </td>
 </tr>
 <tr>
@@ -1743,3 +1760,4 @@
 </td>
 </tr>
 </table>
+
