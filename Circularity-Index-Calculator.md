@@ -95,13 +95,13 @@ class MaterialList{
     -getVirginMaterial(String name,Process p):double
     -getRecoveredMaterial(String name,Process p):double
     -getRecycledWaste(String name,Process p):double
-    -getRadioctiveWaste(String name,Process p):double
+    -getRadioactiveWaste(String name,Process p):double
     -getRecycledMaterial(String name,Process p):double
     -getMainEnergy(String name,Process p):double
     -getSecondaryEnergy(String name,Process p):double
     -getWasteProduction(String name,Process p):double
-    -Material createMaterial(String name,Process p):double
-    -createAllMaterials(Process p):double
+    -Material createMaterial(String name,Process p):Material
+    -createAllMaterials(Process p):Void
     +getMaterials():List<Material>
 }
 
