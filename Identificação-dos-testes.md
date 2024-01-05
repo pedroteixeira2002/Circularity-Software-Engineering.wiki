@@ -1392,3 +1392,354 @@
 </tr>
 </table>
 
+#### getMainEnergy
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`String name;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getMainEnergy(name,process);`
+</td>
+<td>
+
+[`material.getEnergyMain =>0`]()
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`String name;`
+
+`Null;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();`
+
+`materialList.getMainEnergy(name,null);`
+</td>
+<td>
+
+`Process cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();materialList.getMainEnergy(null,process);`
+</td>
+<td>
+
+`String cannot be null`
+</td>
+</tr>
+</table>
+
+
+
+#### getSecondaryEnergy
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`String name;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getSecondaryEnergy(name,process);`
+</td>
+<td>
+
+`material.getEnergySecondar =>0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`String name;`
+
+`Null;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();`
+
+`materialList.getSecondaryEnergy(name,null);`
+</td>
+<td>
+
+`Process cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();materialList.getSecondaryEnergy(null,process);`
+</td>
+<td>
+
+`String cannot be null`
+</td>
+</tr>
+</table>
+
+#### getWasteProduction
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`String name;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.getWasteProduction(name,process);`
+</td>
+<td>
+
+`material.getWasteProduction =>0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`String name;`
+
+`Null;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();`
+
+`materialList.getWasteProduction(name,null);`
+</td>
+<td>
+
+`Process cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();materialList.getWasteProduction(null,process);`
+</td>
+<td>
+
+`String cannot be null`
+</td>
+</tr>
+</table>
+
+#### createMaterial
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`String name;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.createMaterial(name,process);`
+</td>
+<td>
+
+ `Material`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`String name;`
+
+`Null;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();`
+
+`materialList.createMaterial(name,null);`
+</td>
+<td>
+
+`Process cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();materialList.createMaterial(null,process);`
+</td>
+<td>
+
+`String cannot be null`
+</td>
+</tr>
+</table>
+
+#### createAllMaterials
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`String name;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList = new MaterialList();`
+
+`materialList.createAllMaterial(name,process);`
+</td>
+<td>
+
+`materialList.getMaterials.size > 0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`String name;`
+
+`Null;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();`
+
+`materialList.createAllMaterial(name,null);`
+</td>
+<td>
+
+`Process cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`Null;`
+
+`Process process;`
+</td>
+<td>
+
+`MaterialList materialList=newMaterialList();materialList.createAllMaterial(null,process);`
+</td>
+<td>
+
+`String cannot be null`
+</td>
+</tr>
+</table>
