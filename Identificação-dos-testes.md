@@ -1856,19 +1856,19 @@
 
 `Material m = new Material`
 
-`m.getVirginMaterial > 0`
+`m.getVirginMaterial >= 0`
 
-`m.getRecoveredMaterial > 0`
+`m.getRecoveredMaterial >= 0`
 
-`m.getMass > 0`
+`m.getMass >= 0`
 
-`m.getWasteProduction > 0`
+`m.getWasteProduction >= 0`
 
-`m.getWasteOnRecycling > 0`
+`m.getWasteOnRecycling >= 0`
 </td>
 <td>
 
-`m.getLinearFlowIndex > 0`
+`Valor entre 0 e 1`
 </td>
 </tr>
 <tr>
@@ -1882,19 +1882,19 @@
 
 `Material m = new Material`
 
-`m.getVirginMaterial <= 0`
+`m.getVirginMaterial < 0`
 
-`m.getRecoveredMaterial <= 0`
+`m.getRecoveredMaterial < 0`
 
-`m.getMass <= 0`
+`m.getMass < 0`
 
-`m.getWasteProduction <= 0`
+`m.getWasteProduction < 0`
 
-`m.getWasteOnRecycling <= 0`
+`m.getWasteOnRecycling < 0`
 </td>
 <td>
 
-`cannot be zero or less`
+`cannot be less then zero`
 </td>
 </tr>
 <tr>
@@ -2133,6 +2133,202 @@
 `m.Lifespan = null`
 
 `m.getAverafeLifespan = null`
+</td>
+<td>
+
+`<null> cannot be converted to double`
+</td>
+</tr>
+</table>
+
+#### getInputRecycled
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getRecycledMaterial >= 0 | < 0`
+
+`m.getInputRecycled > 0 | < 0`
+</td>
+<td>
+
+`valores positivos ou negativos`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getRecycledMaterial = null`
+
+`m.getInputRecycled = null`
+</td>
+<td>
+
+`<null> cannot be converted to double`
+</td>
+</tr>
+</table>
+
+#### getMass
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getVirginMaterial > 0`
+
+`m.getInputRecycled > 0`
+</td>
+<td>
+
+`m.getLinearFlowIndex > 0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getVirginMaterial <= 0`
+
+`m.getInputRecycled <= 0`
+</td>
+<td>
+
+`cannot be less or equal then zero` 
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getVirginMateria = null`
+
+`m.getInputRecycled = null`
+</td>
+<td>
+
+`<null> cannot be converted to double`
+</td>
+</tr>
+</table>
+
+#### getWasteTotal
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>ECP</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getVirginMaterial > 0`
+
+`m.getRecoveredMaterial >= 0`
+</td>
+<td>
+
+`m.getLinearFlowIndex > 0`
+</td>
+</tr>
+<tr>
+<td>T4307</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getVirginMaterial <= 0`
+
+`m.getInputRecycled <= 0`
+</td>
+<td>
+
+ `cannot be less or equal then zero`
+</td>
+</tr>
+<tr>
+<td>T4308</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`Material m = new Material`
+
+`m.getVirginMateria = null`
+
+`m.getInputRecycled = null`
 </td>
 <td>
 
