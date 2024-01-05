@@ -761,7 +761,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4301</td>
+<td>T4801</td>
 <td>ECP</td>
 <td>
 
@@ -779,7 +779,7 @@
 </td>
 </tr>
 <tr>
-<td>T4302</td>
+<td>T4802</td>
 <td>BVA</td>
 <td>
 
@@ -799,7 +799,7 @@
 </td>
 </tr>
 <tr>
-<td>T4303</td>
+<td>T4803</td>
 <td>BVA</td>
 <td>
 
@@ -829,7 +829,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4304</td>
+<td>T4804</td>
 <td>ECP</td>
 <td>
 
@@ -847,7 +847,7 @@
 </td>
 </tr>
 <tr>
-<td>T4305</td>
+<td>T4805</td>
 <td>BVA</td>
 <td>
 
@@ -865,7 +865,7 @@
 </td>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4806</td>
 <td>BVA</td>
 <td>
 
@@ -885,7 +885,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4807</td>
 <td>BVA</td>
 <td>
 
@@ -914,7 +914,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4808</td>
 <td>ECP</td>
 <td>
 
@@ -932,7 +932,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4809</td>
 <td>BVA</td>
 <td>
 
@@ -952,7 +952,7 @@
 </td>
 </tr>
 <tr>
-<td>T4309</td>
+<td>T4810</td>
 <td>BVA</td>
 <td>
 
@@ -984,7 +984,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4811</td>
 <td>ECP</td>
 <td>
 
@@ -1002,7 +1002,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4812</td>
 <td>BVA</td>
 <td>
 
@@ -1032,7 +1032,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4813</td>
 <td>ECP</td>
 <td>
 
@@ -1054,7 +1054,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4814</td>
 <td>BVA</td>
 <td>
 
@@ -1076,7 +1076,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4815</td>
 <td>BVA</td>
 <td>
 
@@ -1110,7 +1110,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4816</td>
 <td>ECP</td>
 <td>
 
@@ -1132,7 +1132,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4817</td>
 <td>BVA</td>
 <td>
 
@@ -1154,7 +1154,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4818</td>
 <td>BVA</td>
 <td>
 
@@ -1188,7 +1188,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4819</td>
 <td>ECP</td>
 <td>
 
@@ -1210,7 +1210,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4820</td>
 <td>BVA</td>
 <td>
 
@@ -1232,7 +1232,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4821</td>
 <td>BVA</td>
 <td>
 
@@ -1266,7 +1266,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4822</td>
 <td>ECP</td>
 <td>
 
@@ -1288,7 +1288,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4823</td>
 <td>BVA</td>
 <td>
 
@@ -1310,7 +1310,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4824</td>
 <td>BVA</td>
 <td>
 
@@ -1344,7 +1344,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4325</td>
 <td>ECP</td>
 <td>
 
@@ -1366,7 +1366,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4826</td>
 <td>BVA</td>
 <td>
 
@@ -1388,7 +1388,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4827</td>
 <td>BVA</td>
 <td>
 
@@ -1422,7 +1422,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4828</td>
 <td>ECP</td>
 <td>
 
@@ -1442,7 +1442,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4829</td>
 <td>BVA</td>
 <td>
 
@@ -1462,7 +1462,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4830</td>
 <td>BVA</td>
 <td>
 
@@ -1492,7 +1492,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4831</td>
 <td>ECP</td>
 <td>
 
@@ -1512,7 +1512,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4832</td>
 <td>BVA</td>
 <td>
 
@@ -1532,7 +1532,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4833</td>
 <td>BVA</td>
 <td>
 
@@ -1562,7 +1562,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4834</td>
 <td>ECP</td>
 <td>
 
@@ -1582,7 +1582,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4835</td>
 <td>BVA</td>
 <td>
 
@@ -1602,7 +1602,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4836</td>
 <td>BVA</td>
 <td>
 
@@ -1632,7 +1632,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4837</td>
 <td>ECP</td>
 <td>
 
@@ -1652,7 +1652,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4838</td>
 <td>BVA</td>
 <td>
 
@@ -1672,7 +1672,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4839</td>
 <td>BVA</td>
 <td>
 
@@ -1702,7 +1702,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4840</td>
 <td>ECP</td>
 <td>
 
@@ -1722,7 +1722,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4841</td>
 <td>BVA</td>
 <td>
 
@@ -1742,7 +1742,7 @@
 </td>
 </tr>
 <tr>
-<td>T4308</td>
+<td>T4842</td>
 <td>BVA</td>
 <td>
 
@@ -1761,7 +1761,7 @@
 </tr>
 </table>
 
-## #XX Material
+## #48  Material
 
 #### getFx
 
@@ -1774,7 +1774,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4843</td>
 <td>ECP</td>
 <td>
 
@@ -1794,7 +1794,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4844</td>
 <td>BVA</td>
 <td>
 
@@ -1826,7 +1826,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4845</td>
 <td>ECP</td>
 <td>
 
@@ -1852,7 +1852,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4846</td>
 <td>BVA</td>
 <td>
 
@@ -1890,7 +1890,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4847</td>
 <td>ECP</td>
 <td>
 
@@ -1910,7 +1910,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4848</td>
 <td>BVA</td>
 <td>
 
@@ -1942,7 +1942,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4849</td>
 <td>ECP</td>
 <td>
 
@@ -1962,7 +1962,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4850</td>
 <td>BVA</td>
 <td>
 
@@ -1994,7 +1994,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4850</td>
 <td>ECP</td>
 <td>
 
@@ -2010,11 +2010,11 @@
 </td>
 <td>
 
- `> 0`
+`> 0`
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4851</td>
 <td>BVA</td>
 <td>
 
@@ -2046,7 +2046,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4852</td>
 <td>ECP</td>
 <td>
 
@@ -2078,7 +2078,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4853</td>
 <td>ECP</td>
 <td>
 
@@ -2098,7 +2098,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4854</td>
 <td>BVA</td>
 <td>
 
@@ -2130,7 +2130,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4306</td>
+<td>T4855</td>
 <td>ECP</td>
 <td>
 
@@ -2150,7 +2150,7 @@
 </td>
 </tr>
 <tr>
-<td>T4307</td>
+<td>T4856</td>
 <td>BVA</td>
 <td>
 
