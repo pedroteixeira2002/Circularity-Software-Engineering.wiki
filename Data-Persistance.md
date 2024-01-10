@@ -26,8 +26,16 @@ class ImportCsv{
     +sendProduct():Product 
 
 }
+class ExportCsv{
+    -Product product
+    -List<Materials> list
 
+    +writeToCsv(String fileName):void 
+
+}
 ImportCsv -left->Row
+ExportCsv -right->Row
+
 
 
 
