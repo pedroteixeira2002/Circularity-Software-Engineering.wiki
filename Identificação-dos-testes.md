@@ -775,7 +775,7 @@
 </td>
 <td>
 
-`Valor entre 0 e 1, inclusive` 
+`Valor entre 0 e 1, inclusive`
 </td>
 </tr>
 <tr>
@@ -2150,6 +2150,273 @@
 <td>
 
 `cannot be less or equal then zero`
+</td>
+</tr>
+</table>
+
+
+## #74 ImportCsv
+
+#### importRowsFromCSV
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T7401</td>
+<td>ECP</td>
+<td>
+
+`String name`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(name)`
+
+`List<Row> rows = import.importRowsFromCsv(name)`
+</td>
+<td>
+
+`List<Row> != null`
+</td>
+</tr>
+<tr>
+<td>T7402</td>
+<td>BVA</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(null)`
+
+`List rows = import.importRowsFromCsv(null)`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
+#### getProcessNames
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T7403</td>
+<td>ECP</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(name)`
+
+`List<String> names= import.getProcessNames()`
+</td>
+<td>
+
+`List<String> != null`
+</td>
+</tr>
+<tr>
+<td>T7404</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(File not found)`
+
+`List names= import.getProcessNames()`
+</td>
+<td>
+
+`File not found`
+</td>
+</tr>
+</table>
+
+#### createProcess
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T7405</td>
+<td>ECP</td>
+<td>
+
+`List<String> names`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(name)`
+
+`Product product =import.createProcess(names)`
+</td>
+<td>
+
+`product !=null product.getProcess !=null`
+</td>
+</tr>
+<tr>
+<td>T7406</td>
+<td>BVA</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(name)`
+
+`Product product=import.createProcess(null)`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
+#### createUnitaryProcess
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T7407</td>
+<td>ECP</td>
+<td>
+
+`Product product`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(name)`
+
+`Product product = import.createProcess(import.getProcessNames)`
+
+`if(product.getprocess() instance of UnitaryProcess){`
+
+`createUnitaryProcess(product)`
+
+`}`
+</td>
+<td>
+
+`product !=null product.getProcess !=null`
+</td>
+</tr>
+<tr>
+<td>T7408</td>
+<td>BVA</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(name)`
+
+`Product product = import.createProcess(import.getProcessNames)`
+
+`if(product.getprocess() instance of UnitaryProcess){`
+
+`createUnitaryProcess(null)`
+
+`}`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
+#### createAggregatedProcess
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T7409</td>
+<td>ECP</td>
+<td>
+
+`Product product`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(name)`
+
+`Product product = import.createProcess(import.getProcessNames)`
+
+`if(product.getprocess() instance of AggregatedProcess){`
+
+`createAggregatedProcess(product)`
+
+`}`
+</td>
+<td>
+
+`product !=null product.getProcess !=null`
+</td>
+</tr>
+<tr>
+<td>T7410</td>
+<td>BVA</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(name)`
+
+`Product product = import.createProcess(import.getProcessNames)`
+
+`if(product.getprocess() instance of AggregatedProcess){`
+
+`createAggregatedProcess(null)`
+
+`}`
+</td>
+<td>
+
+`cannot be null`
 </td>
 </tr>
 </table>
