@@ -17,7 +17,7 @@
 <td>Criação de Materiais</td>
 <td>Circularity Index Calculator</td>
 <td>RF-2.1</td>
-<td>Sistema deverá permitir a criação de materiais e o cálculo das variáveis necessárias para MCI </td>
+<td>Sistema deverá permitir a criação de materiais e o cálculo das variáveis necessárias para MCI</td>
 <td>Essencial</td>
 <td>Fixo</td>
 <td>
