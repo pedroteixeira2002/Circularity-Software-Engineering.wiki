@@ -2,7 +2,9 @@
 
 #### 1.1. [Product System](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Product%20System)
 
-#### 1.2.[Circularity Index Calculator](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Circularity%20Index%20Calculator)
+#### 1.2. [Circularity Index Calculator](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Circularity%20Index%20Calculator)
+
+#### 1.3. [Data persistance](https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/wikis/Data%20Persistance)
 
 ### Histórico de Revisão
 
@@ -78,7 +80,21 @@ para a Circularity Index Calculator
 <td>Correção dos requisitos</td>
 <td>
 
-@8170554 
+@8170554
+</td>
+</tr>
+<tr>
+<td>10/01/2024</td>
+<td>1.7</td>
+<td>
+
+Criação dos requesitos e diagrama de atividades para
+
+Data Persistance
+</td>
+<td>
+
+@8190465 
 </td>
 </tr>
 </table>
