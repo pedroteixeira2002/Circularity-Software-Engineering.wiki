@@ -3,7 +3,7 @@
 <details>
 <summary>SCM Plan</summary>
 
-1. [SCM Plan](SCM%20Plan)\
+1. [System Requirements Specification](SCM%20Plan)\
    1.1 [SCM Management](SCM%20Management)\
    1.2 [CM Activities](CM%20Activities)\
    1.3 [CM in the Software Development Life Cycle](CM%20in%20the%20Software%20Development%20Life%20Cycle)\
@@ -25,7 +25,6 @@
    1.2 [Circularity Index Calculator](Circularity%20Index%20Calculator)\
    1.3 [Data Persistance](Data%20Persistance)
 
-
 </details>
 
 ---
@@ -40,9 +39,6 @@
    1.4 [Critérios aprovação ou falha das features](Crit%C3%A9rios%20aprova%C3%A7%C3%A3o%20ou%20falha%20das%20features)
 2. [Test Case Outline](Test%20Case%20Outline)\
    1.1 [Detalhes](Detalhes%20)
-   
-
-
 
 </details>
 
