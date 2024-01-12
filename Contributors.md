@@ -1,7 +1,7 @@
-Miguel
+**Miguel Ângelo Barbosa Ribeiro**
 
-Pedro 
+**João Pedro Ferreira Teixeira** 
 
-Paulo 
+**Paulo Jorge Silvestre da Silva**
 
-Ricardo
+**Ricardo da Silva Cunha **
