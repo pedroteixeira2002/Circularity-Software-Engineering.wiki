@@ -2154,6 +2154,158 @@
 </tr>
 </table>
 
+## #48 CreateMaterials
+
+#### createMaterial
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4857</td>
+<td>ECP</td>
+<td>
+
+`Process p`
+
+`String name`
+</td>
+<td>
+
+`Process p = new Process();`
+
+`String name = "Teste";`
+
+`CreateMaterials k = new CreateMaterials(p);`
+
+`k.createMaterial(Teste,p);`
+</td>
+<td>
+
+`material != null`
+</td>
+</tr>
+<tr>
+<td>T4858</td>
+<td>BVA</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`CreateMaterials k = new CreateMaterials(null);`
+
+`k.createMaterial(null,null);`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
+### createAllMaterials
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4859</td>
+<td>ECP</td>
+<td>
+
+`Process p`
+</td>
+<td>
+
+`UnitaryProcess p = new UnitaryProcess();`
+
+`CreateMaterials k = new CreateMaterials(p);`
+
+`k.createaAllMaterial(p);`
+</td>
+<td>
+
+`material != null`
+</td>
+</tr>
+<tr>
+<td>T4860</td>
+<td>BVA</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`CreateMaterials k = new CreateMaterials(null);`
+
+`k.createAllMaterial(null);`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
+### getMaterials
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4859</td>
+<td>ECP</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`UnitaryProcess p = new UnitaryProcess();`
+
+`createAllMaterial(p);`
+</td>
+<td>
+
+`List<Material> != null`
+</td>
+</tr>
+<tr>
+<td>T4860</td>
+<td>BVA</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`createAllMaterial(null);`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
 ## #74 ImportCsv
 
 #### importRowsFromCSV
@@ -2438,6 +2590,8 @@
 <td>
 
 `Product product`
+
+`String filepath`
 </td>
 <td>
 
@@ -2477,108 +2631,3 @@
 </td>
 </tr>
 </table>
-
-## #48 CreateMaterials
-
-#### createMaterial
-
-<table>
-<tr>
-<th>#Teste</th>
-<th>Tipo</th>
-<th>Input</th>
-<th>Condições de execução</th>
-<th>Resultado esperado</th>
-</tr>
-<tr>
-<td>T4857</td>
-<td>ECP</td>
-<td>
-
-`Process p`
-</td>
-<td>
-
-`Process p = new Process();`
-
-`String name = "Teste";`
-
-`CreateMaterials k = new CreateMaterials(p);`
-
-`k.createMaterial(Teste,p);`
-</td>
-<td>
-
-`material != null`
-</td>
-</tr>
-<tr>
-<td>T7602</td>
-<td>BVA</td>
-<td>
-
-`null`
-</td>
-<td>
-
-`CreateMaterials k = new CreateMaterials(null);`
-
-`k.createMaterial(null,null);`
-</td>
-<td>
-
-`cannot be null`
-</td>
-</tr>
-</table>
-
-### createAllMaterials
-
-<table>
-<tr>
-<th>#Teste</th>
-<th>Tipo</th>
-<th>Input</th>
-<th>Condições de execução</th>
-<th>Resultado esperado</th>
-</tr>
-<tr>
-<td>T4857</td>
-<td>ECP</td>
-<td>
-
-`Process p`
-</td>
-<td>
-
-`Process p = new Process();`
-
-`CreateMaterials k = new CreateMaterials(p);`
-
-`k.createaAllMaterial(p);`
-</td>
-<td>
-
-`material != null`
-</td>
-</tr>
-<tr>
-<td>T7602</td>
-<td>BVA</td>
-<td>
-
-`null`
-</td>
-<td>
-
-`CreateMaterials k = new CreateMaterials(null);`
-
-`k.createAllMaterial(null);`
-</td>
-<td>
-
-`cannot be null`
-</td>
-</tr>
-</table>
-
