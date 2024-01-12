@@ -1,9 +1,9 @@
 # Conteúdos
 
 <details>
-<summary>SCM Plan</summary>
+<summary>System Requirements Management</summary>
 
-1. [SCM Plan](SCM%20Plan)\
+1. [System Requirements Management](System%20Requirements%20Requirements)\
    1.1 [SCM Management](SCM%20Management)\
    1.2 [CM Activities](CM%20Activities)\
    1.3 [CM in the Software Development Life Cycle](CM%20in%20the%20Software%20Development%20Life%20Cycle)\
@@ -20,7 +20,7 @@
 <details>
 <summary>Development</summary>
 
-1. [Developement](Developement%20)\
+1. [Development](Development%20)\
    1.1 [Product System](Product%20System)\
    1.2 [Circularity Index Calculator](Circularity%20Index%20Calculator)\
    1.3 [Data Persistance](Data%20Persistance)
