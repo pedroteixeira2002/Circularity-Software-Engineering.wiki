@@ -12,8 +12,9 @@
 
 | Data | Versão | Descrição | Autor |
 |------|--------|-----------|-------|
-| 21/12/2023 | 1.0 | Inicial | @8170554 @8190465 @8170538 @8200489 |
+| 21/12/2023 | 1.0 | Adicionar conteúdo da sprint semanal (UserStory#1) | @8170554 @8190465 @8170538 @8200489 |
 | 28/12/2023 | 1.1 | Correção de erros | @8170554 |
-|  |  |  |  |
-|  |  |  |  |
+| 04/01/2023 | 2.0 | Adicionar conteúdo da sprint semanal (UserStory#2) | @8170538 @8170554 @8190465 @8200489  |
+| 05/01/2023 | 2.1 | Correção de erros  | @8170538 @8200489  |
+| 12/01/2024 | 3.0 | Adicionar conteúdo da sprint semanal (UserStory#3) | @8170538 @8170554 @8190465 @8200489  |
 
