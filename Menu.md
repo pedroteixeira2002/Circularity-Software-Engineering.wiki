@@ -45,9 +45,9 @@
 ---
 
 <details>
-<summary>Contributors</summary>
+<summary>
 
 [Contributors](Contributors%20)
 
-</details>
+</summary></details>
 
