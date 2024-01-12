@@ -2478,3 +2478,60 @@
 </tr>
 </table>
 
+## #48 CreateMaterials
+
+#### createMaterial
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T7601</td>
+<td>ECP</td>
+<td>
+
+`Product product`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(filepath);` 
+
+`Product product = import.sendProduct();`
+
+`ExportCsv export = new ExportCsv(filepath, product);`
+
+`export.writeCsv();` 
+</td>
+<td>
+
+`product !=null` 
+</td>
+</tr>
+<tr>
+<td>T7602</td>
+<td>BVA</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`ImportCsv import = new ImportCsv(null);`
+
+`Product product = import.sendProduct`
+
+`ExportCsv export = new ExportCsv(null,null);`
+
+`export.writeCsv();`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
