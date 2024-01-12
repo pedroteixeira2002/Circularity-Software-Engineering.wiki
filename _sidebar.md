@@ -3,7 +3,7 @@
 <details>
 <summary>System Requirements Management</summary>
 
-1. [System Requirements Management](System%20Requirements%20Requirements)\
+1. [System Requirements Management](SCM%20Plan)\
    1.1 [SCM Management](SCM%20Management)\
    1.2 [CM Activities](CM%20Activities)\
    1.3 [CM in the Software Development Life Cycle](CM%20in%20the%20Software%20Development%20Life%20Cycle)\
