@@ -10,11 +10,71 @@
 
 ### Histórico de Revisão
 
-| Data | Versão | Descrição | Autor |
-|------|--------|-----------|-------|
-| 21/12/2023 | 1.0 | Adicionar conteúdo da sprint semanal (UserStory#1) | @8170554 @8190465 @8170538 @8200489 |
-| 28/12/2023 | 1.1 | Correção de erros | @8170554 |
-| 04/01/2023 | 2.0 | Adicionar conteúdo da sprint semanal (UserStory#2) | @8170538 @8170554 @8190465 @8200489  |
-| 05/01/2023 | 2.1 | Correção de erros  | @8170538 @8200489  |
-| 12/01/2024 | 3.0 | Adicionar conteúdo da sprint semanal (UserStory#3) | @8170538 @8170554 @8190465 @8200489  |
+<table>
+<tr>
+<th>Data</th>
+<th>Versão</th>
+<th>Descrição</th>
+<th>Autor</th>
+</tr>
+<tr>
+<td>21/12/2023</td>
+<td>1.0</td>
+<td>Adicionar conteúdo da sprint semanal (UserStory#1)</td>
+<td>
+
+@8170554 @8190465 @8170538 @8200489
+</td>
+</tr>
+<tr>
+<td>28/12/2023</td>
+<td>1.1</td>
+<td>Correção de erros</td>
+<td>
+
+@8170554
+</td>
+</tr>
+<tr>
+<td>04/01/2023</td>
+<td>2.0</td>
+<td>Adicionar conteúdo da sprint semanal (UserStory#2)</td>
+<td>
+
+@8170538 @8170554 @8190465 @8200489
+</td>
+</tr>
+<tr>
+<td>05/01/2023</td>
+<td>2.1</td>
+<td>Correção de erros</td>
+<td>
+
+@8170538 @8200489
+</td>
+</tr>
+<tr>
+<td>12/01/2024</td>
+<td>3.0</td>
+<td>Adicionar conteúdo da sprint semanal (UserStory#3)</td>
+<td>
+
+@8170538 @8170554 @8190465 @8200489
+</td>
+</tr>
+<tr>
+<td>12/01/2024</td>
+<td>3.1</td>
+<td>
+
+Identificação e registo de testes da classe ExportCsv.
+
+Correção e registo(CreateMaterials) de testes anteriores.
+</td>
+<td>
+
+@8170538 @8200489 
+</td>
+</tr>
+</table>
 
