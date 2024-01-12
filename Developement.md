@@ -97,5 +97,18 @@ Data Persistance
 @8190465 
 </td>
 </tr>
+<td>12/01/2024</td>
+<td>1.8</td>
+<td>
+
+Atualização do Diagrama de classes Product System, Circularity Index Calculator e Data Persistence
+
+</td>
+<td>
+
+@8190465 @8170538 
+</td>
+</tr>
+
 </table>
 
