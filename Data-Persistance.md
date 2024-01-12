@@ -75,7 +75,6 @@ class ExportCsv{
 }
 
 ImportCsv -left->Row
-ExportCsv -right->Row
 
 @enduml
 ```
