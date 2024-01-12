@@ -2271,7 +2271,7 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T4859</td>
+<td>T4861</td>
 <td>ECP</td>
 <td>
 
@@ -2289,7 +2289,7 @@
 </td>
 </tr>
 <tr>
-<td>T4860</td>
+<td>T4862</td>
 <td>BVA</td>
 <td>
 
@@ -2631,3 +2631,4 @@
 </td>
 </tr>
 </table>
+
