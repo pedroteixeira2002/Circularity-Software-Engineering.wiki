@@ -57,64 +57,63 @@
 ### Design
 
 ```plantuml
-@startuml
-
 class Material{
 
-    -nameMaterial:String
-    -virginMaterial:double
-    -recoveredMaterial:double
-    -wasteOnRecycling:double
-    -wasteTotal:double
-    -wasteRadioactive:double
-    -recycledMaterial:double
-    -energyMain:double
-    -energySecondary:double
-    -wasteProduction:double
-    -lifespan:double
-    -usefulness:double
-    -averageUsefulness:double
-    -averageLifespan:double
+    -nameMaterial : String
+    -virginMaterial : double
+    -recoveredMaterial : double
+    -wasteOnRecycling : double
+    -wasteTotal : double
+    -wasteRadioactive : double
+    -recycledMaterial : double
+    -energyMain : double
+    -energySecondary : double
+    -wasteProduction : double
+    -lifespan : double
+    -usefulness : double
+    -averageUsefulness : double
+    -averageLifespan : double
 
-    + access_methods()
-    +getTotalWaste():double
-    +getMass():double
-    +getInputRecycled():double
-    +getLifespan():double
-    +getUsefulness():double
-    +getfX():double
-    +getLinearFlowIndex():double
-    +getCircularityIndexP():double
+    +access_methods()
+    +getMass() : double
+    +getInputRecycled() : double
+    +getfX() : double
+    +getLinearFlowIndex() : double
+    +circularityIndex() : double
 
 }
 
 class MaterialList{
-    - Material:<List>
-    - Process process
+    #Material:<List>
+    #Process process
 
-    -getMaterialName(Process p):List<String>
-    -getVirginMaterial(String name,Process p):double
-    -getRecoveredMaterial(String name,Process p):double
-    -getRecycledWaste(String name,Process p):double
-    -getRadioactiveWaste(String name,Process p):double
-    -getRecycledMaterial(String name,Process p):double
-    -getMainEnergy(String name,Process p):double
-    -getSecondaryEnergy(String name,Process p):double
-    -getWasteProduction(String name,Process p):double
-    -Material createMaterial(String name,Process p):Material
-    -createAllMaterials(Process p):Void
-    +getMaterials():List<Material>
+    +getMaterialName(Process p) : List<String>
+    #getVirginMaterial(String name,Process p) : double
+    #getRecoveredMaterial(String name,Process p) : double
+    #getRecycledWaste(String name,Process p) : double
+    #getRadioactiveWaste(String name,Process p) : double
+    #getRecycledMaterial(String name,Process p) : double
+    #getMainEnergy(String name,Process p) : double
+    #getSecondaryEnergy(String name,Process p) : double
+    #getWasteProduction(String name,Process p) : double
 }
 
 class ProductMci{
-    -mciTotal(MaterialList materials):double
-    +productmciTotal(Product product):void
-    +ProductListMciTotal(ProductList productList):void
+    +{static}mciTotal(CreateMaterial materials) : double
+    +{static}productmciTotal(Product product) : void
+    +{static}productListMciTotal(ProductList products) : void
 }
 
+class CreateMaterial {
+    #createMaterial(String name, Process p): Material
+    #createAllMaterial(Process p): void
+    +getMaterials(): List<Material>
+}
 
-MaterialList -left-> ProductMci
-MaterialList -right-> Material
+ProductMci --> CreateMaterial
+CreateMaterial -up-> MaterialList
+CreateMaterial -up-> Material
+
 @enduml
 
 ```
