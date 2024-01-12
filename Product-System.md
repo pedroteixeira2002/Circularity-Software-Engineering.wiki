@@ -77,87 +77,91 @@
 @startuml
 
 class ProductList{
-    -List<Product> list
-    -String name
-    +String setName(String name)
-    +void getName()
-    +Product addProduct(Product product)
-    +Product removeProduct(String productName)
-    -int findProduct(String name)
+    -list : List<Product>
+    -name : String
+    +setName(String name) : void
+    +getName() : String
+    +addProduct(Product product) : Product
+    +getList() : Lis<Product>
+    +removeProduct(String name) : Product
+    +findProduct(String name) : int
 }
 
 class Product{
-    -String name
-    -Process processList
-     +String setName(String name)
-     +void getName()
-    +void getProcessList()
+    -name : String
+    -process : Process
+    -mci : double
+    +setName(String name) : void
+    +getName() : String
+    +getProcess() : Process
+    +setProcess(Process process) : void
+    +getMci() : double
+    +setMci(double mci) : void
     }
 
 
 abstract class Process{
-    -{static} int id
-    -String name
-    +String setName(String name)
-    +void getName()
+    -{static} nextId : int
+    -id : int
+    -name : String
+    +setName(String name) : void
+    +getName() : String
+    +getId() : int
+    +{static}getNextId : int 
 }
 class Flow{
-    -String name
-    -String flowCategory 
-    -double quantity
-    -UnitTypeEnum unit
-    -double cost
+    -flowName : String
+    -category : String 
+    -quantity : quantity
+    -unit : UnitType
+    -cost : double
 
-    +String setFlowName(String name)
-    +void getFlowName()
+    +setFlowName(String flowName) : void
+    +getFlowName() : String
 
-    +FlowCategory setCategory(FlowCategory category)
-    +String getCategory()
+    +setCategory(String category) : void
+    +getCategory() : double
 
-    +double setQuantity(double quantity)
-    +void getQuantity()
+    +setQuantity(double quantity) : void
+    +getQuantity() : double
 
-    +Unit setUnit(Unit unit)
-    +void getUnit()
+    +setUnit(UnitType unit) : void
+    +getUnit() : UnitType
 
-    +double setCost(double cost)
-    +void getCost()
-
+    +setCost(double cost) : void
+    +getCost() : double
 }
 class UnitaryProcess{
-    -List<Flow> output
-    -List<Flow> input
-    -int count
+    -output : List<Flow>
+    -input : List<Flow>  
 
-    +Flow addFlowOutput(Flow output)
-    +Flow removeFlowOutput(String flowName)
-    +Flow addFlowInput(Flow input)
-    +Flow removeFlowInput(String flowName)
-    +List<Flow> getInputFlows()
-    +List<Flow> getOutputFlows()
+    +addFlowOutput(Flow output) : Flow 
+    +removeFlowOutput(String flowName) : Flow 
+    +addFlowInput(Flow input) : Flow 
+    +removeFlowInput(String flowName) : Flow
+    +getInput() : List<Flow> 
+    +getOutput() : List<Flow>  
     +int getCount()
-    -int findInFlow(int id)
-    -int findOutFlow(int id)
-
+    +findInFlow(String flowName) : int 
+    +findOutFlow(String flowName) : int
 }
-enum UnitTypeEnum{
 
+enum UnitType{
+KG
+MJ
 }
+
 class AggregatedProcess{
-
-    -List<UnitaryProcess> container
-    +UnitaryProcess addUnitaryProcess(UnitaryProcess process)
-    +UnitaryProcess removeUnitaryProcess(int id)
-    +List<UnitaryProcess> getContainer();
-    -findUnitaryProcess(int id)
-
+    -container : List<UnitaryProcess>
+    +findUnitaryProcess(int id) : int
+    +addUnitaryProcess(UnitaryProcess un) : UnitaryProcess
+    +removeUnitaryProcess(int id) : UnitaryProcess
+    +getContainer() : List<UnitaryProcess>
 }
-
-
 
 UnitaryProcess -down-|> Process
 AggregatedProcess -down-|>Process
-Flow  -down-> UnitTypeEnum
+Flow --> UnitType
 
 
 UnitaryProcess "1" *-down- "1..*" Flow
