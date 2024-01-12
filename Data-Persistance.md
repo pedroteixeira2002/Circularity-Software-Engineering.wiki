@@ -42,43 +42,40 @@
 ```plantuml
 @startuml
 
-
 class Row{
-    -String product
-    -String processo
-    -String flowType
-    -String flow
-    -String category
-    -double quantity
-    -String unity
-    -double cost;
+    -product : String
+    -process : String
+    -type : String 
+    -flow : String
+    -category : String
+    -quantity : double
+    -unity : String
+    -cost : double
 
-    acess_methods();
+    acess_methods()
 }
 class ImportCsv{
-    -String filePath
-    -List<Row> list
+    -filePath : String
+    -list : List<Row>
 
-    +importRowsFromCSV(String name):List<Row> 
-    +getProcessNames():List<String> 
-    +createProcess(List<String> names):Product 
-    +createUnitaryProcess(Product product):void 
-    +createAggregatedProcess(Product product):void 
-    +sendProduct():Product 
+    +importFlowsFromCSV(String filePath) : List<Row> 
+    +getProcessNames() : List<String> 
+    +createProcess(List<String> lista) : Product 
+    +createUnitaryProcess(Product product) : void 
+    +createAggregatedProcess(Product product) : void 
+    +sendProduct() : Product 
 
 }
 class ExportCsv{
-    -Product product
-    -List<Materials> list
-
-    +writeToCsv(String fileName):void 
-
+    -product : Product
+    -materials : List<Material>
+    -createMaterials : CreateMaterials
+    -fileName : String
+    +writeToCsv() : boolean
 }
+
 ImportCsv -left->Row
 ExportCsv -right->Row
-
-
-
 
 @enduml
 ```
