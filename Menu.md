@@ -44,10 +44,4 @@
 
 ---
 
-<details>
-<summary>
-
 [Contributors](Contributors%20)
-
-</summary></details>
-
