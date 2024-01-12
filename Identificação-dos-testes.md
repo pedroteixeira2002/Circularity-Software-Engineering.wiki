@@ -2441,17 +2441,17 @@
 </td>
 <td>
 
-`ImportCsv import = new ImportCsv(filepath);` 
+`ImportCsv import = new ImportCsv(filepath);`
 
 `Product product = import.sendProduct();`
 
 `ExportCsv export = new ExportCsv(filepath, product);`
 
-`export.writeCsv();` 
+`export.writeCsv();`
 </td>
 <td>
 
-`product !=null` 
+`product !=null`
 </td>
 </tr>
 <tr>
@@ -2491,25 +2491,25 @@
 <th>Resultado esperado</th>
 </tr>
 <tr>
-<td>T7601</td>
+<td>T4857</td>
 <td>ECP</td>
 <td>
 
-`Product product`
+`Process p`
 </td>
 <td>
 
-`ImportCsv import = new ImportCsv(filepath);` 
+`Process p = new Process();`
 
-`Product product = import.sendProduct();`
+`String name = "Teste";`
 
-`ExportCsv export = new ExportCsv(filepath, product);`
+`CreateMaterials k = new CreateMaterials(p);`
 
-`export.writeCsv();` 
+`k.createMaterial(Teste,p);`
 </td>
 <td>
 
-`product !=null` 
+`material != null`
 </td>
 </tr>
 <tr>
@@ -2521,13 +2521,9 @@
 </td>
 <td>
 
-`ImportCsv import = new ImportCsv(null);`
+`CreateMaterials k = new CreateMaterials(null);`
 
-`Product product = import.sendProduct`
-
-`ExportCsv export = new ExportCsv(null,null);`
-
-`export.writeCsv();`
+`k.createMaterial(null,null);`
 </td>
 <td>
 
@@ -2535,3 +2531,54 @@
 </td>
 </tr>
 </table>
+
+### createAllMaterials
+
+<table>
+<tr>
+<th>#Teste</th>
+<th>Tipo</th>
+<th>Input</th>
+<th>Condições de execução</th>
+<th>Resultado esperado</th>
+</tr>
+<tr>
+<td>T4857</td>
+<td>ECP</td>
+<td>
+
+`Process p`
+</td>
+<td>
+
+`Process p = new Process();`
+
+`CreateMaterials k = new CreateMaterials(p);`
+
+`k.createaAllMaterial(p);`
+</td>
+<td>
+
+`material != null`
+</td>
+</tr>
+<tr>
+<td>T7602</td>
+<td>BVA</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`CreateMaterials k = new CreateMaterials(null);`
+
+`k.createAllMaterial(null);`
+</td>
+<td>
+
+`cannot be null`
+</td>
+</tr>
+</table>
+
