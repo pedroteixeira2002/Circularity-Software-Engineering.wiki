@@ -113,7 +113,7 @@
 | Pré-Condição | `-` | `-` |
 | Nº Inputs | `0` | `!= 0` |
 | Tipo input | `-` | `-` |
-| Restrições | `this.process != null`  | `this.process == null` |
+| Restrições | `this.process != null` | `this.process == null` |
 | Resultado | É criada uma lista com objetos do tipo `Material` | `-` |
 
 # ProductMCI
@@ -214,13 +214,189 @@ O cálculo não é apresentado.
 
 # Material
 
+#### getFx
+
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
-| Pré-Condição | Existe `Product` | Não existe `Product` |
+| Pré-Condição | `-` | `-` |
+| Nº Inputs | `0` | `!= 0` |
+| Tipo input | `-` | `-` |
+| Restrições | `usefulness / averageUsefulness > 0`<br>`lifespan / averageLifespan > 0` | `usefulness/averageUsefulness <= 0`<br>`lifespan / averageLifespan <= 0` |
+| Resultado | Retorna o valor da divisão em double  | Lança uma exceção |
+
+#### getLinearFlowIndex
+
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`0`
+</td>
+<td>
+
+`!= 0`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`(virginMaterial-recoveredMaterial) <= getMass()`
+
+`getmass() >= virginMaterial`
+
+`recycledMaterial < (virginMaterial-recoveredMaterial)`
+
+`wasteProduction >=wasteOnRecycling`
+</td>
+<td>
+
+`(virginMaterial-recoveredMaterial) > getMass()`
+
+`getmass() < virginMaterial`
+
+`recycledMaterial >= (virginMaterial-recoveredMaterial)`
+
+`wasteProduction <wasteOnRecycling`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Retorna o valor da divisão em double</td>
+<td>Lança uma exceção</td>
+</tr>
+</table>
+
+#### circularityIndex
+
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`0`
+</td>
+<td>
+
+`!= 0`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`0 <= linearFlowIndex() <= 1`
+
+`getFx() != 0`
+</td>
+<td>
+
+`0 > linearFlowIndex() > 1`
+
+`getFx() = 0`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Retorna o valor do cálculo em double</td>
+<td>Lança uma exceção</td>
+</tr>
+</table>
+
+#### getInputRecycled
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `-` | `-` |
+| Nº Inputs | `0` | `!= 0` |
+| Tipo input | `-` | `-` |
+| Restrições | `recycledMaterial + recoveredMaterial >= 0` | `recycledMaterial + recoveredMaterial < 0` |
+| Resultado | Retorna o valor do cálculo em double | Lança uma exceção |
+
+#### getMass
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `-` | `-` |
+| Nº Inputs | `0` | `!= 0` |
+| Tipo input | `-` | `-` |
+| Restrições | `virginMaterial + getInputRecycled() >= 0` | `virginMaterial + getInputRecycled() < 0` |
+| Resultado | Retorna o valor do cálculo em double | Lança uma exceção |
+
+#### setUsefulness/ setAverageUsefulness / setLifespan/ setAverageLifespan
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `-` | `-` |
 | Nº Inputs | `1` | `!= 1` |
-| Tipo input | `Product` | `!= Product` |
-| Restrições | `Product != null` | `Product == null` |
-| Resultado | `void` | `void` |
+| Tipo input | `double` | `double` |
+| Restrições | `value > 0` | `value <= 0` |
+| Resultado | Retorna o valor  | Apresentado erro |
+
+#### getWasteTotal
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `-` | `-` |
+| Nº Inputs | `0` | `-` |
+| Tipo input | `-` | `-` |
+| Restrições | `-` | `-` |
+| Resultado | Retorna o valor do cálculo em double | `-` |
 
 # MaterialList
 
