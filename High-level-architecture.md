@@ -22,10 +22,10 @@ P2 -up(0- [CircularityIndexCalculator]  : ProductData
 
 
 artifact CSVFile 
-artifact YamlFile
+artifact newCSVFile
 
 [CSVParser] ..> CSVFile : "uses"
-[DataExport] --> YamlFile : "creates"
+[DataExport] --> CSVFile : "creates"
 
 [ProductSystem] -up-( UserInput
 
