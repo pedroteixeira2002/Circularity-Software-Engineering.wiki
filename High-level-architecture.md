@@ -18,11 +18,7 @@ P1 -up0)- [ProductSystem] : FileData
 P2 -up(0- [CircularityIndexCalculator]  : ProductData
 [ProductSystem]  -right0)- [CircularityIndexCalculator] : CircularityInfo
 
-
-
-
 artifact CSVFile 
-artifact newCSVFile
 
 [CSVParser] ..> CSVFile : "uses"
 [DataExport] --> CSVFile : "creates"
