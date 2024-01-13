@@ -79,8 +79,8 @@
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
 | Pré-Condição | `Product != null` | `Product = null` |
-| Nº Inputs | `1` | `<1 ou >1` |
-| Tipo input | `Product` | `!Product` |
+| Nº Inputs | `1` | `!= 1` |
+| Tipo input | `Product` | `!= Product` |
 | Restrições | `-` | `-` |
 | Resultado | `Product removido da lista` | `Product não removido da lista` |
 
@@ -89,85 +89,32 @@
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
 | Pré-Condição | `productName != null` | `productName = null` |
-| Nº Inputs | `1` | `<1 ou >1` |
-| Tipo input | `String` | `!String` |
+| Nº Inputs | `1` | `!= 1` |
+| Tipo input | `String` | `!= String` |
 | Restrições | `Product tem de existir` | `-` |
 | Resultado | `Retorna a posiçao do processo produto` | `Não encontra a posição do produto` |
 
-# MaterialCalculator
+# CreateMaterials
 
-#### createMaterial
+#### createAllMaterial
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | Existe `Process` | Não existe `Process` |
+| Nº Inputs | `1` | `!= 1` |
+| Tipo input | `Process` | `!= Process` |
+| Restrições | `-` | `Process == null` |
+| Resultado | Retorna o objeto do tipo Material adicionado à lista | Lança uma exceção |
+
+#### getMaterials
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
 | Pré-Condição | `-` | `-` |
-| Nº Inputs | `0` | `!0` |
-| Tipo input | `Material` | `! Material` |
-| Restrições | `-` | `-` |
-| Resultado | Material adicionado à lista | Material não adicionado à lista |
-
-#### getFlows
-
-<table>
-<tr>
-<th>Critérios</th>
-<th>Caso Válido</th>
-<th>Caso Inválido</th>
-</tr>
-<tr>
-<td>Pré-Condição</td>
-<td>
-
-Existe `Product`
-</td>
-<td>
-
-Não existe `Product`
-</td>
-</tr>
-<tr>
-<td>Nº Inputs</td>
-<td>
-
-`1`
-</td>
-<td>
-
-`!= 1`
-</td>
-</tr>
-<tr>
-<td>Tipo input</td>
-<td>
-
-`Product`
-</td>
-<td>
-
-`!= Product`
-</td>
-</tr>
-<tr>
-<td>Restrições</td>
-<td>
-
-`product.getInput != (empty || null)`
-
-`product.getOutput != (empty || null)`
-</td>
-<td>
-
-`product.getInput == (empty || null)`
-
-`product.getOutput == (empty || null)`
-</td>
-</tr>
-<tr>
-<td>Resultado</td>
-<td>É criada uma lista com todos os Flows do Produto</td>
-<td>É apresentado erro ao executar esta tarefa</td>
-</tr>
-</table>
+| Nº Inputs | `0` | `!= 0` |
+| Tipo input | `-` | `-` |
+| Restrições | `this.process != null`  | `this.process == null` |
+| Resultado | É criada uma lista com objetos do tipo `Material` | `-` |
 
 # ProductMCI
 
@@ -185,13 +132,13 @@ Não existe `Product`
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
-| Pré-Condição | Existe `Product` | Não existe `Product`  |
+| Pré-Condição | Existe `Product` | Não existe `Product` |
 | Nº Inputs | `1` | `!= 1` |
 | Tipo input | `Product` | `!= Product` |
 | Restrições | `Product != null` | `Product == null` |
-| Resultado | `void`  | `void` |
+| Resultado | `void` | `void` |
 
-#### mciTotal 
+#### mciTotal
 
 <table>
 <tr>
@@ -218,7 +165,7 @@ Não existe `List<CreateMaterials>` e/ou `Material`
 </td>
 <td>
 
-`!=1`
+`!= 1`
 </td>
 </tr>
 <tr>
@@ -265,3 +212,20 @@ O cálculo não é apresentado.
 </tr>
 </table>
 
+# Material
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | Existe `Product` | Não existe `Product` |
+| Nº Inputs | `1` | `!= 1` |
+| Tipo input | `Product` | `!= Product` |
+| Restrições | `Product != null` | `Product == null` |
+| Resultado | `void` | `void` |
+
+# MaterialList
+
+# ExportCsv
+
+# ImportCsv
+
+# Row
