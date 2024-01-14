@@ -1,7 +1,7 @@
 # Diagrama de Componentes
 
 Diagrama de Componentes
-```
+```plantuml
 @startuml
 
 component "Data Persistence" {
