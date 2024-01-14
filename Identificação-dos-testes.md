@@ -1205,7 +1205,7 @@
 </td>
 <td>
 
-`MaterialList materialList = new MaterialList();` 
+`MaterialList materialList = new MaterialList();`
 
 `materialList.getRecycledWaste(name, null)`
 </td>
@@ -1227,7 +1227,7 @@
 </td>
 <td>
 
-`MaterialList materialList = new MaterialList();` 
+`MaterialList materialList = new MaterialList();`
 
 `materialList.getRecycledWaste(null,process)`
 </td>
@@ -1903,7 +1903,7 @@
 
 `Material m = new Material`
 
-`m.getLinearFlowIndex <= 0`
+`m.getLinearFlowIndex < 0`
 
 `m.getFx <= 0`
 </td>
