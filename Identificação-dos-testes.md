@@ -1055,7 +1055,7 @@
 </td>
 <td>
 
-`name cannot be null`
+`process cannot be null`
 </td>
 </tr>
 <tr>
@@ -1073,11 +1073,11 @@
 
 `MaterialList materialList = new MaterialList();`
 
-`materialList.getMaterialName(process,name)`
+`materialList.getMaterialName(process,null)`
 </td>
 <td>
 
-`process cannot be null`
+`name cannot be null`
 </td>
 </tr>
 </table>
