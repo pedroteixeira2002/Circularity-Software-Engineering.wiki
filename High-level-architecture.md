@@ -1,6 +1,5 @@
 # Diagrama de Componentes
 
-```plantuml
 Diagrama de Componentes
 @startuml
 
@@ -28,6 +27,7 @@ artifact CSVFile
 
 @enduml
 
+# Diagrama de classes
 Diagrama de classes
 
 @startuml
