@@ -2002,6 +2002,139 @@ Procedimento
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/65 MaterialList
 
+<details>
+<summary>T6501 getMaterialName</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4305</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>20:47</td>
+<td>
+
+@8170554 
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+
+Instanciar `Process`e `Flow`
+
+Adicionar flows ao processoAdicioar Processo a Lista de materiais
+
+Usar o método `getMaterialName`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2-`flow = new Flow("teste","Transport",9,UnitType.`_`unit`_`,10);`
+
+3 - `un.addFlowInput(flow1)`
+
+4-`MaterialList materialList = new MaterialList(un)`
+
+5-`List<String> result= materialList.getMaterialName(un)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Obter nome dos materiais no processo | 1 | `Process` | `cannot be null` | Pass |
+
+</details>
+
+<details>
+<summary>T4306</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T4306</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>28-12-2023</td>
+<td>12:05</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `ProductList` e `Product`
+
+Usar o método `findProduct` para encontrar um `product`
+
+Procedimento
+
+1 - `ProductList list = new ProductList`
+
+2 - `Product prod = new Product`
+
+3 - `list.addProduct(prod)`
+
+4 - `list.findProduct(productName)`
+
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
+|----------------|--------|---------|----------------------|--------------------|
+| Encontrar um `product` na `ProductList` | 1 | `productName` | `0` | Pass |
+
+</details>
+
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/66 Class Material
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/67 ProductMCI
