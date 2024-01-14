@@ -420,8 +420,396 @@ O cálculo não é apresentado.
 | Restrições | `Process != null` | `Process == null` |
 | Resultado | Retorna o valor da quantidade desse material | `0` (caso não encontre nenhum) |
 
-# ExportCsv
+#### Escrita para ficheiro
 
-# ImportCsv
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
 
-# Row
+`-`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`0`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`filename != null;`
+
+`product != null;`
+</td>
+<td>
+
+`filename == null;`
+
+`product == null;`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>
+
+Retorna `true`
+</td>
+<td>Lança uma exceção</td>
+</tr>
+</table>
+
+#### Leitura de colunas de um ficheiro `.csv`
+
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+`filepath` é um caminho válido
+
+`ImportCSV` instanciado
+</td>
+<td>
+
+`filepath` é um caminho inválido
+
+`ImportCSV` não instanciado
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`1`
+</td>
+<td>
+
+`!= 1`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`String`
+</td>
+<td>
+
+`!= String`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`.csv contém colunas`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Retorna parsed list</td>
+<td>Lança uma exceção</td>
+</tr>
+</table>
+
+####  Obter nomes para os processos através da leitura de ficheiro
+
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+`ImportCSV` instanciado
+</td>
+<td>
+
+`ImportCSV` não instanciado
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`0`
+</td>
+<td>
+
+`!= 0`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`-`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`List<Row> != null`
+</td>
+<td>
+
+`List<Row> == null`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>
+
+Retorna `List<String> names` (nomes
+
+dos processos encontrados)
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+</table>
+
+#### Obter lista de Flows de um determinado processo 
+
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+`filepath` é um caminho válido
+
+`ImportCSV` instanciado
+</td>
+<td>
+
+`filepath` é um caminho inválido
+
+`ImportCSV` não instanciado
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`1`
+</td>
+<td>
+
+`!= 1`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`String`
+</td>
+<td>
+
+`!= String`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`.csv contém colunas`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Retorna parsed list</td>
+<td>Lança uma exceção</td>
+</tr>
+</table>
+
+#### Criação de um processo do tipo agregado ou unitário
+
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+`Product` instanciado
+
+`ImportCSV` instanciado
+</td>
+<td>
+
+`Product` não instanciado
+
+`ImportCSV` não instanciado
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`1`
+</td>
+<td>
+
+`!= 1`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`List<String>`
+</td>
+<td>
+
+`!= List<String>`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`lista != null`
+</td>
+<td>
+
+`lista == null`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>
+
+retorna `new AgreggatedProcess()`
+
+retorna `new UnitaryProcess()` 
+</td>
+<td>
+
+`Lança uma exceção`
+</td>
+</tr>
+</table>
+
+####  Criação de um processo a partir da leitura de ficheiro
+
+<table>
+<tr>
+<th>Critérios</th>
+<th>Caso Válido</th>
+<th>Caso Inválido</th>
+</tr>
+<tr>
+<td>Pré-Condição</td>
+<td>
+
+`filepath` é um caminho válido
+
+`ImportCSV` instanciado
+</td>
+<td>
+
+`filepath` é um caminho inválido
+
+`ImportCSV` não instanciado
+</td>
+</tr>
+<tr>
+<td>Nº Inputs</td>
+<td>
+
+`1`
+</td>
+<td>
+
+`!= 1`
+</td>
+</tr>
+<tr>
+<td>Tipo input</td>
+<td>
+
+`String`
+</td>
+<td>
+
+`!= String`
+</td>
+</tr>
+<tr>
+<td>Restrições</td>
+<td>
+
+`.csv contém colunas`
+</td>
+<td>
+
+`-`
+</td>
+</tr>
+<tr>
+<td>Resultado</td>
+<td>Retorna parsed list</td>
+<td>Lança uma exceção</td>
+</tr>
+</table>
+
