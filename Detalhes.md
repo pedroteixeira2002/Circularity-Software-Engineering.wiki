@@ -2122,7 +2122,7 @@ Procedimento
 <td>21:07</td>
 <td>
 
-@8170554 
+@8170554
 </td>
 <td>Pass</td>
 <td>
@@ -2135,7 +2135,7 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar`MaterialList` 
+Instanciar`MaterialList`
 
 Usar o método `getMaterialName`
 
@@ -2143,7 +2143,7 @@ Procedimento
 
 1 - `MaterialList list = new MaterialList`
 
-2-  `UnitaryProcess un = null`
+2- `UnitaryProcess un = null`
 
 3 - `list.getMaterialname(un)`
 
@@ -2176,291 +2176,6 @@ Process cannot be null
 
 <details>
 <summary>T6503 getVirginMaterialTest</summary>
-
-
-<table>
-<tr>
-<th>Test case ID</th>
-<th>Dependências</th>
-</tr>
-<tr>
-<td>T6503</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<th>Data de Execução</th>
-<th>Hora</th>
-<th>Tester</th>
-<th>Resultado</th>
-<th>Resumo falha</th>
-</tr>
-<tr>
-<td>14-01-2024</td>
-<td>21:20</td>
-<td>
-
-@8170554
-</td>
-<td>Pass</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-#### 
-
-#### Pré-Condições
-
-Instanciar `Process` e `Flow`
-
-Adicionar `Flows` ao processo
-
-Criar a Lista de materiais
-
-Usar o método `getMaterialName`
-
-Procurar o `Flowname` `Material virgem (V)` 
-
-Procedimento
-
-1 -  `un = new UnitaryProcess`
-
-2-   `flow = new Flow`
-
-3 - `un.addFlowInput(flow1)`
-
-4-  `MaterialList materialList = new MaterialList(un)`
-
-5-  `list.getVirginMaterial(name,un)`
-
-<table>
-<tr>
-<th>Funcionalidade</th>
-<th>Inputs</th>
-<th>Valores</th>
-<th>Resultados esperados</th>
-<th>Pass/fail/untested</th>
-</tr>
-<tr>
-<td>
-
-Obter a `Quantaty` dos materiais virgem
-</td>
-<td>2</td>
-<td>
-
-
-`Process`
-
-`Name`
-</td>
-<td>
-
-Devolve uma lista com a `Quantity`
-
-dos processos virgem
-</td>
-<td>Pass</td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary>T6504 getVirginMaterialProcessNullTest</summary>
-
-<table>
-<tr>
-<th>Test case ID</th>
-<th>Dependências</th>
-</tr>
-<tr>
-<td>T6504</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<th>Data de Execução</th>
-<th>Hora</th>
-<th>Tester</th>
-<th>Resultado</th>
-<th>Resumo falha</th>
-</tr>
-<tr>
-<td>14-01-2024</td>
-<td>21:40</td>
-<td>
-
-@8170554
-</td>
-<td>Pass</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-#### Pré-Condições
-
-Instanciar `MaterialList`
-
-Usar o método `getMaterialName`
-
-Procedimento
-
-1 - `MaterialList list = new MaterialList`
-
-2 - `list.getVirginMaterial(name,null)`
-
-<table>
-<tr>
-<th>Funcionalidade</th>
-<th>Inputs</th>
-<th>Valores</th>
-<th>Resultados esperados</th>
-<th>Pass/fail/untested</th>
-</tr>
-<tr>
-<td>
-
-Obter a `Quantaty` dos materiais virgem
-</td>
-<td>2</td>
-<td>
-
-`Name`
-
-`Null`
-</td>
-<td>
-
-`IllegalArgumentException`
-
-Process cannot be null
-</td>
-<td>Pass</td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary>T6505 getVirginMaterialStringNullTest</summary>
-
-
-
-<table>
-<tr>
-<th>Test case ID</th>
-<th>Dependências</th>
-</tr>
-<tr>
-<td>T6504</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<th>Data de Execução</th>
-<th>Hora</th>
-<th>Tester</th>
-<th>Resultado</th>
-<th>Resumo falha</th>
-</tr>
-<tr>
-<td>14-01-2024</td>
-<td>21:40</td>
-<td>
-
-@8170554
-</td>
-<td>Pass</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-#### Pré-Condições
-
-Instanciar `Process` e `Flow`
-
-Adicionar `Flows` ao processo
-
-Criar a Lista de materiais
-
-Usar o método `getMaterialName`
-
-Procurar o `Flowname Material virgem (V)`
-
-Procedimento
-
-1 - `un = new UnitaryProcess`
-
-2- `flow = new Flow`
-
-3- `un.addFlowInput(flow1)`
-
-4- `MaterialList materialList = new MaterialList(un)`
-
-5- `list.getVirginMaterial(null,un)`
-
-<table>
-<tr>
-<th>Funcionalidade</th>
-<th>Inputs</th>
-<th>Valores</th>
-<th>Resultados esperados</th>
-<th>Pass/fail/untested</th>
-</tr>
-<tr>
-<td>Obter a quantidade dos materias virgem</td>
-<td>2</td>
-<td>
-
-`null`
-
-`Process`
-</td>
-<td>
-
-`IllegalArgumentException`
-
-String cannot be null
-</td>
-<td>Pass</td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary>T6506 getVirginMaterialTest</summary>
 
 <table>
 <tr>
@@ -2538,7 +2253,7 @@ Procedimento
 <tr>
 <td>
 
-Obter a `Quantaty` dos materiais virgem
+Obter a `Quantity` dos materiais virgem
 </td>
 <td>2</td>
 <td>
@@ -2551,7 +2266,476 @@ Obter a `Quantaty` dos materiais virgem
 
 Devolve uma lista com a `Quantity`
 
-dos processos virgem
+dos Materiais virgem
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6504 getVirginMaterialProcessNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>21:40</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `MaterialList`
+
+Usar o método `getVirginMaterial`
+
+Procedimento
+
+1 - `MaterialList list = new MaterialList`
+
+2 - `list.getVirginMaterial(name,null)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obter a `Quantity` dos materiais virgem
+</td>
+<td>2</td>
+<td>
+
+`Name`
+
+`Null`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+Process cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6505 getVirginMaterialStringNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>21:40</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getMaterialName`
+
+Procurar o `Flowname Material virgem (V)`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3- `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getVirginMaterial(null,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obter a  `Quantity` dos materias virgem
+</td>
+<td>2</td>
+<td>
+
+`null`
+
+`Process`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+String cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6506 getRecoveredMaterialTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6503</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>22:20</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getMaterialName`
+
+Procurar o `Flowname` `Materiais recuperados EoL (Rr)`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3 - `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getRecoveredMaterial(name,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obter a `Quantity` dos materiais Recuperados
+</td>
+<td>2</td>
+<td>
+
+`Process`
+
+`Name`
+</td>
+<td>
+
+Devolve uma lista com a `Quantity`
+
+dos Materiais Recuperados
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6504 getRecoveredMaterialProcessNullTest</summary>
+
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>22:27</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `MaterialList`
+
+Usar o método `getRecoveredMaterial`
+
+Procedimento
+
+1 - `MaterialList list = new MaterialList`
+
+2 - `list.getRecoveredMaterial(name,null)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obter a `Quantity` dos materiais Recuperados
+</td>
+<td>2</td>
+<td>
+
+`Name`
+
+`Null`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+Process cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6505 getVirginMaterialStringNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>22:30</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getMaterialName`
+
+Procurar o flowName`Materiais recuperados EoL (Rr)`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3- `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.RecoveredMaterial(null,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obter a `Quantity` dos materias virgem
+</td>
+<td>2</td>
+<td>
+
+`null`
+
+`Process`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+String cannot be null
 </td>
 <td>Pass</td>
 </tr>
