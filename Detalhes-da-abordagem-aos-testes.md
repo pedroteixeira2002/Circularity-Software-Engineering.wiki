@@ -1,6 +1,6 @@
 # UnitaryProcess
 
-#### addFlowOutput/addFlowInput
+#### Adição de um flow (in ou out) a um processo unitário
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -10,7 +10,7 @@
 | Restrições | `-` | `-` |
 | Resultado | `Flow adicionado a lista` | `Flow não adicionado a lista` |
 
-#### removeFlowInput/removeFlowOutput
+#### Remoção de um flow (in ou out) da lista do processo unitário
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -20,7 +20,9 @@
 | Restrições | `Flow tem de existir` | `- - - - - - - - -` |
 | Resultado | `Flow removido da lista` | `Flow não removido da lista` |
 
-#### findInFlow/findOutFlow
+#### 
+
+#### Pesquisa por um flow (in ou out) da lista do processo unitário
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -32,7 +34,7 @@
 
 # AglomeratedProcess
 
-#### addUnitaryProcess
+#### Adição de um processo unitário(atividade) ao processo agregado
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -42,7 +44,7 @@
 | Restrições | `-` | `-` |
 | Resultado | `Unitary adicionado a lista` | `Unitary não adicionado a lista` |
 
-#### removeUnitaryProcess
+#### Remoção de um processo unitário da lista de processos agregados de um produto
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -52,7 +54,7 @@
 | Restrições | `Unitary tem de existir` | `-` |
 | Resultado | `Unitary removido da lista` | `unitary não removido do array` |
 
-#### findUnitaryProcess
+#### Pesquisa por um processo unitário na lista
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -64,7 +66,7 @@
 
 # Productlist
 
-#### addProduct
+#### Adicionar produto à lista
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -74,7 +76,7 @@
 | Restrições | `-` | `-` |
 | Resultado | `Product adicionado a lista` | `Product não adicionado a lista` |
 
-#### removeProduct
+#### Remover produto da lista
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -84,7 +86,7 @@
 | Restrições | `-` | `-` |
 | Resultado | `Product removido da lista` | `Product não removido da lista` |
 
-#### findProduct
+#### Encontrar um produto na lista
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -96,7 +98,7 @@
 
 # CreateMaterials
 
-#### createAllMaterial
+#### Obtenção do nome dos materiais de um processo
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -106,7 +108,7 @@
 | Restrições | `-` | `Process == null` |
 | Resultado | Retorna o objeto do tipo Material adicionado à lista | Lança uma exceção |
 
-#### getMaterials
+#### Criação de materiais através de um processo
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -138,7 +140,7 @@
 | Restrições | `Product != null` | `Product == null` |
 | Resultado | `void` | `void` |
 
-#### Obtenção do índice de circularidade de uma lista de materiais 
+#### Obtenção do índice de circularidade de uma lista de materiais
 
 <table>
 <tr>
@@ -368,7 +370,7 @@ O cálculo não é apresentado.
 | Restrições | `recycledMaterial + recoveredMaterial >= 0` | `recycledMaterial + recoveredMaterial < 0` |
 | Resultado | Retorna o valor do cálculo em double | Lança uma exceção |
 
-#### Obtenção do valor da massa 
+#### Obtenção do valor da massa
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -378,7 +380,7 @@ O cálculo não é apresentado.
 | Restrições | `virginMaterial + getInputRecycled() >= 0` | `virginMaterial + getInputRecycled() < 0` |
 | Resultado | Retorna o valor do cálculo em double | Lança uma exceção |
 
-####  Obtenção de valores para a utilidade, tempo de vida e respetivas médias para esses valores
+#### Obtenção de valores para a utilidade, tempo de vida e respetivas médias para esses valores
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -388,7 +390,7 @@ O cálculo não é apresentado.
 | Restrições | `value > 0` | `value <= 0` |
 | Resultado | Retorna o valor | Apresentado erro |
 
-#### getWasteTotal
+#### Obtenção do valor do desperdício total
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -400,7 +402,7 @@ O cálculo não é apresentado.
 
 # MaterialList
 
-#### Obtenção dos nomes dos materiais 
+#### Obtenção dos nomes dos materiais
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
