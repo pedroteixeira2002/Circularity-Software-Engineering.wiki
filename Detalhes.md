@@ -4,13 +4,19 @@
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T9999</td>
+<td>Txxyy</td>
 <td>
 
 ---
 </td>
 </tr>
 </table>
+
+T-\>test
+
+xx-\>numero da issue
+
+yy-\>ordenar de forma incremental
 
 <table>
 <tr>
@@ -1994,3 +2000,12 @@ Procedimento
 
 </details>
 
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/65 MaterialList
+
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/66 Class Material
+
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/67 ProductMCI
+
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/70 ImportCsv
+
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/72 ExportCsv
