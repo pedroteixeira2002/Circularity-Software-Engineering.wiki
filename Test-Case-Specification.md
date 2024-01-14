@@ -73,7 +73,16 @@ Correção e registo(CreateMaterials) de testes anteriores.
 </td>
 <td>
 
-@8170538 @8200489 
+@8170538 @8200489
+</td>
+</tr>
+<tr>
+<td>14/01/2024</td>
+<td>4.0</td>
+<td>Retificação após feedback dos docentes.</td>
+<td>
+
+@8200489 @8170538 
 </td>
 </tr>
 </table>
