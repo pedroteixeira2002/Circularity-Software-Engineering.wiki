@@ -1129,11 +1129,11 @@
 
 `MaterialList materialList = new MaterialList();`
 
-`materialList.getRecoveredMaterial(null,name)`
+`materialList.getRecoveredMaterial(name,null)`
 </td>
 <td>
 
-`name cannot be null`
+`process cannot be null`
 </td>
 </tr>
 <tr>
@@ -1151,11 +1151,11 @@
 
 `MaterialList materialList = new MaterialList();`
 
-`materialList.getRecoveredMaterial(process,null)`
+`materialList.getRecoveredMaterial(null,process)`
 </td>
 <td>
 
-`process cannot be null`
+`name cannot be null`
 </td>
 </tr>
 </table>
