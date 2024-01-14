@@ -1,6 +1,7 @@
 # Diagrama de Componentes
 
 Diagrama de Componentes
+```
 @startuml
 
 component "Data Persistence" {
@@ -26,6 +27,7 @@ artifact CSVFile
 
 
 @enduml
+```
 
 # Diagrama de classes
 Diagrama de classes
