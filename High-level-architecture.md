@@ -32,7 +32,7 @@ artifact CSVFile
 # Diagrama de classes
 Diagrama de classes
 
-```
+```plantuml
 @startuml
 
 class Row{
