@@ -222,7 +222,7 @@ O cálculo não é apresentado.
 | Nº Inputs | `0` | `!= 0` |
 | Tipo input | `-` | `-` |
 | Restrições | `usefulness / averageUsefulness > 0`<br>`lifespan / averageLifespan > 0` | `usefulness/averageUsefulness <= 0`<br>`lifespan / averageLifespan <= 0` |
-| Resultado | Retorna o valor da divisão em double  | Lança uma exceção |
+| Resultado | Retorna o valor da divisão em double | Lança uma exceção |
 
 #### getLinearFlowIndex
 
@@ -386,7 +386,7 @@ O cálculo não é apresentado.
 | Nº Inputs | `1` | `!= 1` |
 | Tipo input | `double` | `double` |
 | Restrições | `value > 0` | `value <= 0` |
-| Resultado | Retorna o valor  | Apresentado erro |
+| Resultado | Retorna o valor | Apresentado erro |
 
 #### getWasteTotal
 
@@ -399,6 +399,26 @@ O cálculo não é apresentado.
 | Resultado | Retorna o valor do cálculo em double | `-` |
 
 # MaterialList
+
+#### getMaterialName
+
+| Critérios | Caso Válido | Caso Inválido |
+|-----------|-------------|---------------|
+| Pré-Condição | `Process tem que estar instanciado` | `Process não está instanciado/tem valores nulos.` |
+| Nº Inputs | `1` | `!= 1` |
+| Tipo input | `Process` | `!= Process` |
+| Restrições | `Process != null` | `Process == null` |
+| Resultado | Retorna o ArrayList contendo os nomes dos materiais do processo | Lança uma exceção |
+
+#### Tabela para obtenção da quantidade de virginMaterial, recoveredMaterial, recycledWaste, radioactiveWaste, recycledMaterial, mainEnergy, secondaryEnergy e wasteProduction,.
+
+|  | Caso Válido | Caso Inválido |
+|--|-------------|---------------|
+| Pré-Condição | Existe `Process` | Não existe `Process` |
+| Nº Inputs | `2` | `!= 2` |
+| Tipo input | `String, Process` | `(!= String, != Process)` |
+| Restrições | `Process != null` | `Process == null` |
+| Resultado | Retorna o valor da quantidade desse material | `0` (caso não encontre nenhum) |
 
 # ExportCsv
 
