@@ -2410,7 +2410,7 @@ Adicionar `Flows` ao processo
 
 Criar a Lista de materiais
 
-Usar o método `getMaterialName`
+Usar o método `getVirginMaterial`
 
 Procurar o `Flowname Material virgem (V)`
 
@@ -2437,7 +2437,7 @@ Procedimento
 <tr>
 <td>
 
-Obter a  `Quantity` dos materias virgem
+Obter a `Quantity` dos materias virgem
 </td>
 <td>2</td>
 <td>
@@ -2561,7 +2561,6 @@ dos Materiais Recuperados
 <details>
 <summary>T6504 getRecoveredMaterialProcessNullTest</summary>
 
-
 <table>
 <tr>
 <th>Test case ID</th>
@@ -2646,7 +2645,7 @@ Process cannot be null
 </details>
 
 <details>
-<summary>T6505 getVirginMaterialStringNullTest</summary>
+<summary>T6505 getRecoveredMaterialStringNullTest</summary>
 
 <table>
 <tr>
@@ -2695,7 +2694,7 @@ Adicionar `Flows` ao processo
 
 Criar a Lista de materiais
 
-Usar o método `getMaterialName`
+Usar o método `getRecoveredMaterial`
 
 Procurar o flowName`Materiais recuperados EoL (Rr)`
 
@@ -2709,7 +2708,7 @@ Procedimento
 
 4- `MaterialList materialList = new MaterialList(un)`
 
-5- `list.RecoveredMaterial(null,un)`
+5- `list.getRecoveredMaterial(null,un)`
 
 <table>
 <tr>
@@ -2722,7 +2721,7 @@ Procedimento
 <tr>
 <td>
 
-Obter a `Quantity` dos materias virgem
+Obter a `Quantity` dos RecoveredMaterial
 </td>
 <td>2</td>
 <td>
