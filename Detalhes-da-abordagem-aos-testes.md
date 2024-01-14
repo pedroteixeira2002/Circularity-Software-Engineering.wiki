@@ -118,7 +118,7 @@
 
 # ProductMCI
 
-#### productListMciTotal
+#### Iteração por cada produto de uma lista de produtos
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -128,7 +128,7 @@
 | Restrições | `List != null` | `List == null` |
 | Resultado | `void` | `void` |
 
-#### productMciTotal
+#### Criação da Lista de Materiais através de cada produto
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -138,7 +138,7 @@
 | Restrições | `Product != null` | `Product == null` |
 | Resultado | `void` | `void` |
 
-#### mciTotal
+#### Obtenção do índice de circularidade de uma lista de materiais 
 
 <table>
 <tr>
@@ -214,7 +214,7 @@ O cálculo não é apresentado.
 
 # Material
 
-#### getFx
+#### Obtenção do valor de Fx
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -224,7 +224,7 @@ O cálculo não é apresentado.
 | Restrições | `usefulness / averageUsefulness > 0`<br>`lifespan / averageLifespan > 0` | `usefulness/averageUsefulness <= 0`<br>`lifespan / averageLifespan <= 0` |
 | Resultado | Retorna o valor da divisão em double | Lança uma exceção |
 
-#### getLinearFlowIndex
+#### Obtenção do valor do índice de fluxo linear
 
 <table>
 <tr>
@@ -295,7 +295,7 @@ O cálculo não é apresentado.
 </tr>
 </table>
 
-#### circularityIndex
+#### Obtenção do índice de circularidade
 
 <table>
 <tr>
@@ -358,7 +358,7 @@ O cálculo não é apresentado.
 </tr>
 </table>
 
-#### getInputRecycled
+#### Obtenção do total de Input de valor reciciclado
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -368,7 +368,7 @@ O cálculo não é apresentado.
 | Restrições | `recycledMaterial + recoveredMaterial >= 0` | `recycledMaterial + recoveredMaterial < 0` |
 | Resultado | Retorna o valor do cálculo em double | Lança uma exceção |
 
-#### getMass
+#### Obtenção do valor da massa 
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -378,7 +378,7 @@ O cálculo não é apresentado.
 | Restrições | `virginMaterial + getInputRecycled() >= 0` | `virginMaterial + getInputRecycled() < 0` |
 | Resultado | Retorna o valor do cálculo em double | Lança uma exceção |
 
-#### setUsefulness/ setAverageUsefulness / setLifespan/ setAverageLifespan
+####  Obtenção de valores para a utilidade, tempo de vida e respetivas médias para esses valores
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -400,7 +400,7 @@ O cálculo não é apresentado.
 
 # MaterialList
 
-#### getMaterialName
+#### Obtenção dos nomes dos materiais 
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
@@ -410,7 +410,7 @@ O cálculo não é apresentado.
 | Restrições | `Process != null` | `Process == null` |
 | Resultado | Retorna o ArrayList contendo os nomes dos materiais do processo | Lança uma exceção |
 
-#### Tabela para obtenção da quantidade de virginMaterial, recoveredMaterial, recycledWaste, radioactiveWaste, recycledMaterial, mainEnergy, secondaryEnergy e wasteProduction,.
+#### Obtenção da quantidade de virginMaterial, recoveredMaterial, recycledWaste, radioactiveWaste, recycledMaterial, mainEnergy, secondaryEnergy e wasteProduction,.
 
 |  | Caso Válido | Caso Inválido |
 |--|-------------|---------------|
@@ -419,6 +419,8 @@ O cálculo não é apresentado.
 | Tipo input | `String, Process` | `(!= String, != Process)` |
 | Restrições | `Process != null` | `Process == null` |
 | Resultado | Retorna o valor da quantidade desse material | `0` (caso não encontre nenhum) |
+
+# Data Persistence
 
 #### Escrita para ficheiro
 
@@ -549,7 +551,7 @@ Retorna `true`
 </tr>
 </table>
 
-####  Obter nomes para os processos através da leitura de ficheiro
+#### Obter nomes para os processos através da leitura de ficheiro
 
 <table>
 <tr>
@@ -616,7 +618,7 @@ dos processos encontrados)
 </tr>
 </table>
 
-#### Obter lista de Flows de um determinado processo 
+#### Obter lista de Flows de um determinado processo
 
 <table>
 <tr>
@@ -741,7 +743,7 @@ dos processos encontrados)
 
 retorna `new AgreggatedProcess()`
 
-retorna `new UnitaryProcess()` 
+retorna `new UnitaryProcess()`
 </td>
 <td>
 
@@ -750,7 +752,7 @@ retorna `new UnitaryProcess()`
 </tr>
 </table>
 
-####  Criação de um processo a partir da leitura de ficheiro
+#### Criação de um processo a partir da leitura de ficheiro
 
 <table>
 <tr>
