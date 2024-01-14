@@ -1205,13 +1205,13 @@
 </td>
 <td>
 
-`MaterialList materialList = new MaterialList();`
+`MaterialList materialList = new MaterialList();` 
 
-`materialList.getRecycledWaste(null,name)`
+`materialList.getRecycledWaste(name, null)`
 </td>
 <td>
 
-`name cannot be null`
+`process cannot be null`
 </td>
 </tr>
 <tr>
@@ -1227,13 +1227,13 @@
 </td>
 <td>
 
-`MaterialList materialList = new MaterialList();`
+`MaterialList materialList = new MaterialList();` 
 
-`materialList.getRecycledWaste(process,null)`
+`materialList.getRecycledWaste(null,process)`
 </td>
 <td>
 
-`process cannot be null`
+`name cannot be null`
 </td>
 </tr>
 </table>
@@ -1285,11 +1285,11 @@
 
 `MaterialList materialList = new MaterialList();`
 
-`materialList.getRadioactiveWaste(null,name)`
+`materialList.getRadioactiveWaste(name,null)`
 </td>
 <td>
 
-`name cannot be null`
+`process cannot be null`
 </td>
 </tr>
 <tr>
@@ -1307,11 +1307,11 @@
 
 `MaterialList materialList = new MaterialList();`
 
-`materialList.getRadioactiveWaste(process,null)`
+`materialList.getRadioactiveWaste(null,process)`
 </td>
 <td>
 
-`process cannot be null`
+`name cannot be null`
 </td>
 </tr>
 </table>
@@ -1363,11 +1363,11 @@
 
 `MaterialList materialList = new MaterialList();`
 
-`materialList.getRecycledMaterial(null,name)`
+`materialList.getRecycledMaterial(name,null)`
 </td>
 <td>
 
-`name cannot be null`
+`process cannot be null`
 </td>
 </tr>
 <tr>
@@ -1385,11 +1385,11 @@
 
 `MaterialList materialList = new MaterialList();`
 
-`materialList.getRecycledMaterial(process,null)`
+`materialList.getRecycledMaterial(null,process)`
 </td>
 <td>
 
-`process cannot be null`
+`name cannot be null`
 </td>
 </tr>
 </table>
