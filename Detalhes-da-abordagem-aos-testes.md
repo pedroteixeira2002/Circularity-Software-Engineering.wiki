@@ -1,3 +1,13 @@
+Nesta página, irá ser detalhada a abordagem aos testes, ordenados por Classe e por funcionalidade do sistema.
+
+Nos casos de teste foram usadas as seguintes técnicas: **_Boundary Value Analysis_**, **_Equivalent Class Partitioning_**.
+
+A análise dos resultados foi efetuada através de 3 formas distintas:
+
+1. Visualmente através do IDE
+2. Gitlab Pipelines
+3. JaCoCo Test Reporting
+
 # UnitaryProcess
 
 #### Adição de um flow (in ou out) a um processo unitário
@@ -124,7 +134,7 @@
 
 | Critérios | Caso Válido | Caso Inválido |
 |-----------|-------------|---------------|
-| Pré-Condição | Existe `List<Product> e Product` | Não existe `List<Product> e/ou Product` |
+| Pré-Condição | Existe `List<Product>` e `Product` | Não existe `List<Product> e/ou Product` |
 | Nº Inputs | `1` | `!= 1` |
 | Tipo input | `List<Product>` | `!= List<Product>` |
 | Restrições | `List != null` | `List == null` |
