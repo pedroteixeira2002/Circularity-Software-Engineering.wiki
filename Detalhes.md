@@ -2647,7 +2647,6 @@ Process cannot be null
 <details>
 <summary>T6505 getRecoveredMaterialStringNullTest</summary>
 
-
 <table>
 <tr>
 <th>Test case ID</th>
@@ -2926,8 +2925,6 @@ Process cannot be null
 <td>Pass</td>
 </tr>
 </table>
-
-
 
 </details>
 
@@ -3208,6 +3205,1214 @@ Obter a `Quantity` do desperdicio radioactivo
 `IllegalArgumentException`
 
 Process cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6505 getRadioactiveWasteStringNullTest</summary>
+
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:05</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getRadioactiveWaste`
+
+Procurar o flowName`Waste radioactivo (Wr)`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3- `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getRadioactiveWaste(null,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obter a `Quantity` do desperdicio radioactivo
+</td>
+<td>2</td>
+<td>
+
+`null`
+
+`Process`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+String cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6506 getRecycledMaterialTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6503</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:15</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getRecycledMaterial`
+
+Procurar o `Flowname` `Materiais reciclados (R) (+ Burden Free) (-cr)`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3 - `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getRecycledMaterial(name,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obter a `Quantity` do material Reciclado
+</td>
+<td>2</td>
+<td>
+
+`Process`
+
+`Name`
+</td>
+<td>
+
+Devolve uma lista com a `Quantity`
+
+do material reciclado
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6504 getRecycledMaterialProcessNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:10</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `MaterialList`
+
+Usar o método `getRecycledMaterial`
+
+Procedimento
+
+1 - `MaterialList list = new MaterialList`
+
+2 - `list.getRecycledMaterial(name,null)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obter a `Quantity` do material reciclado 
+</td>
+<td>2</td>
+<td>
+
+`Name`
+
+`Null`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+Process cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6505 getRecycledMaterialStringNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:05</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getRecycledMaterial`
+
+Procurar o flowName `Materiais reciclados (R) (+ Burden Free) (-cr)`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3- `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getRecycledMaterial(null,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obter a `Quantity` do Material reciclado
+</td>
+<td>2</td>
+<td>
+
+`null`
+
+`Process`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+String cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6506 getMainEnergyTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6503</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:15</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getMainEnergy`
+
+Procurar o `Flowname` `Energia necessaria para producao das materias/produtos principais`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3 - `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getMainEnergy(name,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obtém a energia para a produção de materiais principais</td>
+<td>2</td>
+<td>
+
+`Process`
+
+`Name`
+</td>
+<td>Energia para a produção de materiais principais</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6504 getMainEnergyProcessNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:10</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `MaterialList`
+
+Usar o método `getMainEnergy`
+
+Procedimento
+
+1 - `MaterialList list = new MaterialList`
+
+2 - `list.getMainEnergy(name,null)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obtém a energia para a produção de materiais principais</td>
+<td>2</td>
+<td>
+
+`Name`
+
+`Null`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+Process cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6505 getMainEnergyStringNullTest</summary>
+
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:05</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getMainEnergy`
+
+Procurar o flowName `Energia necessaria para producao das materias/produtos principais`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3- `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getMainEnergy(null,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obtém a energia para a produção de materiais principais</td>
+<td>2</td>
+<td>
+
+`null`
+
+`Process`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+String cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6506 getSecondaryEnergyTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6503</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:15</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getSecondaryEnergy`
+
+Procurar o `Flowname` `Energia necessaria para producao das materias/produtos secundario`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3 - `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getSecondaryEnergy(name,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obtém a energia para a produção de materiais secundario</td>
+<td>2</td>
+<td>
+
+`Process`
+
+`Name`
+</td>
+<td>Energia para a produção de materiais principais</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6504 getSecondaryEnergyProcessNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:10</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `MaterialList`
+
+Usar o método `getSecondaryEnergy`
+
+Procedimento
+
+1 - `MaterialList list = new MaterialList`
+
+2 - `list.getSecondaryEnergy(name,null)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obtém a energia para a produção de materiais secundario</td>
+<td>2</td>
+<td>
+
+`Name`
+
+`Null`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+(Process cannot be null)
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6505 getSecondaryEnergyStringNullTest</summary>
+
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:05</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getSecondaryEnergy`
+
+Procurar o flowName `Energia necessaria para producao das materias/produtos secundario`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3- `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getSecondaryEnergy(null,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obtém a energia para a produção de materiais secundario</td>
+<td>2</td>
+<td>
+
+`null`
+
+`Process`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+String cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6506 getWasteProductionTest</summary>
+
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6503</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:15</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getWasteProduction`
+
+Procurar o `Flowname` `Waste na producao de materiais (Wf) - ws`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3 - `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getWasteProduction(name,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obtém a `Quantity` na produção de materiais
+</td>
+<td>2</td>
+<td>
+
+`Process`
+
+`Name`
+</td>
+<td>
+
+`quantity>=0`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6504 getWasteProductionProcessNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:10</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `MaterialList`
+
+Usar o método `getWasteProduction`
+
+Procedimento
+
+1 - `MaterialList list = new MaterialList`
+
+2 - `list.getWasteProduction(name,null)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obtém a [`Quantity`]() na produção de materiais
+</td>
+<td>2</td>
+<td>
+
+`Name`
+
+`Null`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+Process cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6505 getWasteProductionStringNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6504</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>14-01-2024</td>
+<td>23:05</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### Pré-Condições
+
+Instanciar `Process` e `Flow`
+
+Adicionar `Flows` ao processo
+
+Criar a Lista de materiais
+
+Usar o método `getWasteProduction`
+
+Procurar o flowName `Waste na producao de materiais (Wf) - ws`
+
+Procedimento
+
+1 - `un = new UnitaryProcess`
+
+2- `flow = new Flow`
+
+3- `un.addFlowInput(flow1)`
+
+4- `MaterialList materialList = new MaterialList(un)`
+
+5- `list.getWasteProduction(null,un)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Obtém a `Quantity` na produção de materiais
+</td>
+<td>2</td>
+<td>
+
+`null`
+
+`Process`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+String cannot be null
 </td>
 <td>Pass</td>
 </tr>
