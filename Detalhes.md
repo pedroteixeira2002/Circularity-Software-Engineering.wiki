@@ -1996,7 +1996,7 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Encontrar um `product` na `ProductList` | 1 | `Null` | `cannot be null` | Pass |
+| Encontrar um `product` na `ProductList` | 1 | `null` | `cannot be null` | Pass |
 
 </details>
 
@@ -2077,11 +2077,11 @@ Procedimento
 <td>1</td>
 <td>
 
-`Process`
+`Process process`
 </td>
 <td>
 
-`names`
+`result.size>0`
 
 (Devolve os nomes dos flows no process)
 </td>
@@ -2166,7 +2166,7 @@ Procedimento
 
 `IllegalArgumentException`
 
-Process cannot be null
+(Process cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -2258,15 +2258,13 @@ Obter a `Quantity` dos materiais virgem
 <td>2</td>
 <td>
 
-`Process`
+`Process process`
 
-`Name`
+`String name`
 </td>
 <td>
 
-Devolve uma lista com a `Quantity`
-
-dos Materiais virgem
+`Quantity>=0`
 </td>
 <td>Pass</td>
 </tr>
@@ -2344,15 +2342,15 @@ Obter a `Quantity` dos materiais virgem
 <td>2</td>
 <td>
 
-`Name`
+`String name`
 
-`Null`
+`null`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-Process cannot be null
+(Process cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -2369,7 +2367,7 @@ Process cannot be null
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6505</td>
 <td>
 
 ---
@@ -2444,13 +2442,13 @@ Obter a `Quantity` dos materias virgem
 
 `null`
 
-`Process`
+`Process process`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-String cannot be null
+(String cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -2467,7 +2465,7 @@ String cannot be null
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6503</td>
+<td>T6506</td>
 <td>
 
 ---
@@ -2510,7 +2508,7 @@ Adicionar `Flows` ao processo
 
 Criar a Lista de materiais
 
-Usar o método `getMaterialName`
+Usar o método `getRecoveredMaterial`
 
 Procurar o `Flowname` `Materiais recuperados EoL (Rr)`
 
@@ -2542,15 +2540,13 @@ Obter a `Quantity` dos materiais Recuperados
 <td>2</td>
 <td>
 
-`Process`
+`Process process`
 
-`Name`
+`String name`
 </td>
 <td>
 
-Devolve uma lista com a `Quantity`
-
-dos Materiais Recuperados
+`Quantity>=0`
 </td>
 <td>Pass</td>
 </tr>
@@ -2559,7 +2555,7 @@ dos Materiais Recuperados
 </details>
 
 <details>
-<summary>T6504 getRecoveredMaterialProcessNullTest</summary>
+<summary>T6507 getRecoveredMaterialProcessNullTest</summary>
 
 <table>
 <tr>
@@ -2567,7 +2563,7 @@ dos Materiais Recuperados
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6507</td>
 <td>
 
 ---
@@ -2628,15 +2624,15 @@ Obter a `Quantity` dos materiais Recuperados
 <td>2</td>
 <td>
 
-`Name`
+`String Name`
 
-`Null`
+`null`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-Process cannot be null
+(Process cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -2645,7 +2641,7 @@ Process cannot be null
 </details>
 
 <details>
-<summary>T6505 getRecoveredMaterialStringNullTest</summary>
+<summary>T6508 getRecoveredMaterialStringNullTest</summary>
 
 <table>
 <tr>
@@ -2653,7 +2649,7 @@ Process cannot be null
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6508</td>
 <td>
 
 ---
@@ -2728,13 +2724,13 @@ Obter a `Quantity` dos RecoveredMaterial
 
 `null`
 
-`Process`
+`Process process`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-String cannot be null
+(String cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -2743,7 +2739,7 @@ String cannot be null
 </details>
 
 <details>
-<summary>T6506 getRecycledWasteTest</summary>
+<summary>T6509 getRecycledWasteTest</summary>
 
 <table>
 <tr>
@@ -2751,7 +2747,7 @@ String cannot be null
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6503</td>
+<td>T6509</td>
 <td>
 
 ---
@@ -2826,15 +2822,13 @@ Obter a `Quantity` do desperdicio dos materiais Reciclados
 <td>2</td>
 <td>
 
-`Process`
+`Process process`
 
-`Name`
+`String name`
 </td>
 <td>
 
-Devolve uma lista com a `Quantity`
-
-do desperdicio dos materiais Reciclados
+ `Quantity>=0`
 </td>
 <td>Pass</td>
 </tr>
@@ -2843,7 +2837,7 @@ do desperdicio dos materiais Reciclados
 </details>
 
 <details>
-<summary>T6504 getRecycledWasteProcessNullTest</summary>
+<summary>T6510 getRecycledWasteProcessNullTest</summary>
 
 <table>
 <tr>
@@ -2851,7 +2845,7 @@ do desperdicio dos materiais Reciclados
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6510</td>
 <td>
 
 ---
@@ -2912,15 +2906,15 @@ Obter a `Quantity` do desperdicio dos materiais Reciclados
 <td>2</td>
 <td>
 
-`Name`
+`String name`
 
-`Null`
+`Process null`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-Process cannot be null
+(Process cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -2929,7 +2923,7 @@ Process cannot be null
 </details>
 
 <details>
-<summary>T6505 getRecycledWasteStringNullTest</summary>
+<summary>T6511 getRecycledWasteStringNullTest</summary>
 
 <table>
 <tr>
@@ -2937,7 +2931,7 @@ Process cannot be null
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6511</td>
 <td>
 
 ---
@@ -3010,15 +3004,15 @@ Obter a `Quantity` do desperdicio dos materiais Reciclados
 <td>2</td>
 <td>
 
-`null`
+`String null`
 
-`Process`
+`Process process`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-String cannot be null
+(String cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -3027,7 +3021,7 @@ String cannot be null
 </details>
 
 <details>
-<summary>T6506 getRadioactiveWasteTest</summary>
+<summary>T6512 getRadioactiveWasteTest</summary>
 
 <table>
 <tr>
@@ -3035,7 +3029,7 @@ String cannot be null
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6503</td>
+<td>T6512</td>
 <td>
 
 ---
@@ -3110,9 +3104,9 @@ Obter a `Quantity` do desperdicio radioactivo
 <td>2</td>
 <td>
 
-`Process`
+`Process process`
 
-`Name`
+`String name`
 </td>
 <td>
 
@@ -3127,7 +3121,7 @@ do desperdicio radioactivo
 </details>
 
 <details>
-<summary>T6504 getRadioactiveWasteProcessNullTest</summary>
+<summary>T6513 getRadioactiveWasteProcessNullTest</summary>
 
 <table>
 <tr>
@@ -3135,7 +3129,7 @@ do desperdicio radioactivo
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6513</td>
 <td>
 
 ---
@@ -3196,15 +3190,15 @@ Obter a `Quantity` do desperdicio radioactivo
 <td>2</td>
 <td>
 
-`Name`
+`String name`
 
-`Null`
+`Process null`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-Process cannot be null
+(Process cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -3213,8 +3207,7 @@ Process cannot be null
 </details>
 
 <details>
-<summary>T6505 getRadioactiveWasteStringNullTest</summary>
-
+<summary>T6514 getRadioactiveWasteStringNullTest</summary>
 
 <table>
 <tr>
@@ -3222,7 +3215,7 @@ Process cannot be null
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6514</td>
 <td>
 
 ---
@@ -3295,9 +3288,9 @@ Obter a `Quantity` do desperdicio radioactivo
 <td>2</td>
 <td>
 
-`null`
+`String null`
 
-`Process`
+`Process process`
 </td>
 <td>
 
@@ -3312,7 +3305,7 @@ String cannot be null
 </details>
 
 <details>
-<summary>T6506 getRecycledMaterialTest</summary>
+<summary>T6515 getRecycledMaterialTest</summary>
 
 <table>
 <tr>
@@ -3320,7 +3313,7 @@ String cannot be null
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6503</td>
+<td>T6515</td>
 <td>
 
 ---
@@ -3395,9 +3388,9 @@ Obter a `Quantity` do material Reciclado
 <td>2</td>
 <td>
 
-`Process`
+`Process process`
 
-`Name`
+`String name`
 </td>
 <td>
 
@@ -3412,7 +3405,7 @@ do material reciclado
 </details>
 
 <details>
-<summary>T6504 getRecycledMaterialProcessNullTest</summary>
+<summary>T6516 getRecycledMaterialProcessNullTest</summary>
 
 <table>
 <tr>
@@ -3420,7 +3413,7 @@ do material reciclado
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6516</td>
 <td>
 
 ---
@@ -3476,12 +3469,12 @@ Procedimento
 <tr>
 <td>
 
-Obter a `Quantity` do material reciclado 
+Obter a `Quantity` do material reciclado
 </td>
 <td>2</td>
 <td>
 
-`Name`
+`String name`
 
 `Null`
 </td>
@@ -3489,7 +3482,7 @@ Obter a `Quantity` do material reciclado
 
 `IllegalArgumentException`
 
-Process cannot be null
+(Process cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -3498,7 +3491,7 @@ Process cannot be null
 </details>
 
 <details>
-<summary>T6505 getRecycledMaterialStringNullTest</summary>
+<summary>T6517 getRecycledMaterialStringNullTest</summary>
 
 <table>
 <tr>
@@ -3506,7 +3499,7 @@ Process cannot be null
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6517</td>
 <td>
 
 ---
@@ -3581,13 +3574,13 @@ Obter a `Quantity` do Material reciclado
 
 `null`
 
-`Process`
+`Process process`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-String cannot be null
+(String cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -3676,11 +3669,14 @@ Procedimento
 <td>2</td>
 <td>
 
-`Process`
+`Process process`
 
-`Name`
+`String name`
 </td>
-<td>Energia para a produção de materiais principais</td>
+<td>
+
+`quantity>=0`
+</td>
 <td>Pass</td>
 </tr>
 </table>
@@ -3754,15 +3750,15 @@ Procedimento
 <td>2</td>
 <td>
 
-`Name`
+`String name`
 
-`Null`
+`null`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-Process cannot be null
+(Process cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -3772,7 +3768,6 @@ Process cannot be null
 
 <details>
 <summary>T6505 getMainEnergyStringNullTest</summary>
-
 
 <table>
 <tr>
@@ -3852,13 +3847,13 @@ Procedimento
 
 `null`
 
-`Process`
+`Process process`
 </td>
 <td>
 
 `IllegalArgumentException`
 
-String cannot be null
+(String cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -3951,7 +3946,10 @@ Procedimento
 
 `Name`
 </td>
-<td>Energia para a produção de materiais principais</td>
+<td>
+
+`quantity>=0`
+</td>
 <td>Pass</td>
 </tr>
 </table>
@@ -4044,7 +4042,6 @@ Procedimento
 <details>
 <summary>T6505 getSecondaryEnergyStringNullTest</summary>
 
-
 <table>
 <tr>
 <th>Test case ID</th>
@@ -4129,7 +4126,7 @@ Procedimento
 
 `IllegalArgumentException`
 
-String cannot be null
+(String cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -4139,7 +4136,6 @@ String cannot be null
 
 <details>
 <summary>T6506 getWasteProductionTest</summary>
-
 
 <table>
 <tr>
@@ -4222,9 +4218,9 @@ Obtém a `Quantity` na produção de materiais
 <td>2</td>
 <td>
 
-`Process`
+`Process process`
 
-`Name`
+`String name`
 </td>
 <td>
 
@@ -4306,7 +4302,7 @@ Obtém a [`Quantity`]() na produção de materiais
 <td>2</td>
 <td>
 
-`Name`
+`String name`
 
 `Null`
 </td>
@@ -4314,7 +4310,7 @@ Obtém a [`Quantity`]() na produção de materiais
 
 `IllegalArgumentException`
 
-Process cannot be null
+(Process cannot be null)
 </td>
 <td>Pass</td>
 </tr>
@@ -4406,7 +4402,7 @@ Obtém a `Quantity` na produção de materiais
 
 `null`
 
-`Process`
+`Process process`
 </td>
 <td>
 
