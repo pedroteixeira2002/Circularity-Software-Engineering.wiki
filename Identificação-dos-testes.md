@@ -43,7 +43,7 @@
 </td>
 <td>
 
-`cannot be null`
+`NullPointerException`
 </td>
 </tr>
 </table>
@@ -91,7 +91,7 @@
 </td>
 <td>
 
-`cannot be null`
+`NullPointerException`
 </td>
 </tr>
 </table>
@@ -124,6 +124,8 @@
 <td>
 
 `0`
+
+FlowIn  found
 </td>
 </tr>
 <tr>
@@ -142,6 +144,8 @@
 <td>
 
 `-1`
+
+FlowIn not found
 </td>
 </tr>
 <tr>
@@ -159,7 +163,7 @@
 </td>
 <td>
 
-`cannot be null`
+`NosuchElementException`
 </td>
 </tr>
 </table>
@@ -192,6 +196,8 @@
 <td>
 
 `0`
+
+FlowIn not found
 </td>
 </tr>
 <tr>
@@ -210,6 +216,8 @@
 <td>
 
 `-1`
+
+FlowIn not found
 </td>
 </tr>
 <tr>
@@ -227,7 +235,7 @@
 </td>
 <td>
 
-`cannot be null`
+`NosuchElementException`
 </td>
 </tr>
 </table>
@@ -277,7 +285,7 @@
 </td>
 <td>
 
-`cannot be null`
+`NoSuchElementException`
 </td>
 </tr>
 </table>
@@ -327,7 +335,7 @@
 </td>
 <td>
 
-`cannot be null`
+`NoSuchElementException`
 </td>
 </tr>
 </table>
@@ -377,7 +385,7 @@
 </td>
 <td>
 
-`cannot be null`
+`NullPointerException`
 </td>
 </tr>
 </table>
@@ -427,7 +435,9 @@
 </td>
 <td>
 
-`id doesn't exist`
+`-1`
+
+id doesn't exist
 </td>
 </tr>
 </table>
@@ -480,6 +490,8 @@
 <td>
 
 `-1`
+
+id doesn't exist
 </td>
 </tr>
 </table>
@@ -531,7 +543,7 @@
 </td>
 <td>
 
-`cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -583,7 +595,9 @@
 </td>
 <td>
 
-`productName doesn't exist`
+`-1`
+
+productName doesn't exist
 </td>
 </tr>
 <tr>
@@ -601,7 +615,7 @@
 </td>
 <td>
 
-`cannot be null`
+`NoSuchElementException`
 </td>
 </tr>
 </table>
@@ -654,6 +668,8 @@
 <td>
 
 `-1`
+
+name doesn't exist
 </td>
 </tr>
 <tr>
@@ -671,7 +687,7 @@
 </td>
 <td>
 
-`cannot be null`
+`NoSuchElementException`
 </td>
 </tr>
 </table>
@@ -721,7 +737,7 @@
 </td>
 <td>
 
-`lista não pode ser null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -739,7 +755,9 @@
 </td>
 <td>
 
-`Valor não pode ser superior a 1`
+`ArithmeticException`
+
+Valor não pode ser superior a 1
 </td>
 </tr>
 <tr>
@@ -757,7 +775,9 @@
 </td>
 <td>
 
-`Valor não pode ser inferior a 0`
+`ArithmeticException`
+
+Valor não pode ser inferior a 0
 </td>
 </tr>
 </table>
@@ -807,7 +827,7 @@
 </td>
 <td>
 
-`Produto não pode ser null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -857,7 +877,7 @@
 </td>
 <td>
 
-`list não pode ser null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -907,7 +927,7 @@
 </td>
 <td>
 
-`cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -963,7 +983,7 @@
 </td>
 <td>
 
-`process cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -985,7 +1005,7 @@
 </td>
 <td>
 
-`name cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -1041,7 +1061,7 @@
 </td>
 <td>
 
-`process cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -1063,7 +1083,7 @@
 </td>
 <td>
 
-`name cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -1119,7 +1139,7 @@
 </td>
 <td>
 
-`process cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -1141,7 +1161,7 @@
 </td>
 <td>
 
-`name cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -1197,7 +1217,7 @@
 </td>
 <td>
 
-`process cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -1219,7 +1239,7 @@
 </td>
 <td>
 
-`name cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -1275,7 +1295,7 @@
 </td>
 <td>
 
-`process cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -1297,7 +1317,7 @@
 </td>
 <td>
 
-`name cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -1329,7 +1349,7 @@
 </td>
 <td>
 
-[`material.getEnergyMain =>0`]()
+`material.getEnergyMain =>0`
 </td>
 </tr>
 <tr>
@@ -1349,7 +1369,7 @@
 </td>
 <td>
 
-`Process cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -1367,7 +1387,7 @@
 </td>
 <td>
 
-`String cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -1419,7 +1439,7 @@
 </td>
 <td>
 
-`Process cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -1437,7 +1457,7 @@
 </td>
 <td>
 
-`String cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -1489,7 +1509,7 @@
 </td>
 <td>
 
-`Process cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -1507,7 +1527,7 @@
 </td>
 <td>
 
-`String cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -1561,7 +1581,7 @@
 </td>
 <td>
 
-`zero cannot be divided`
+`ArithmeticException`
 </td>
 </tr>
 </table>
@@ -1625,7 +1645,7 @@
 </td>
 <td>
 
-`cannot be less then zero`
+`ArithmeticException`
 </td>
 </tr>
 </table>
@@ -1677,7 +1697,7 @@
 </td>
 <td>
 
-`cannot be zero or less`
+`ArithmeticException`
 </td>
 </tr>
 </table>
@@ -1729,7 +1749,7 @@
 </td>
 <td>
 
-`cannot be zero or less`
+`ArithmeticException`
 </td>
 </tr>
 </table>
@@ -1781,7 +1801,7 @@
 </td>
 <td>
 
-`zero or less cannot be divided`
+`ArithmeticException`
 </td>
 </tr>
 </table>
@@ -1865,7 +1885,7 @@
 </td>
 <td>
 
-`cannot be less or equal then zero`
+`ArithmeticException`
 </td>
 </tr>
 </table>
@@ -1917,7 +1937,7 @@
 </td>
 <td>
 
-`cannot be less or equal then zero`
+`ArithmeticException`
 </td>
 </tr>
 </table>
@@ -1977,7 +1997,7 @@
 </td>
 <td>
 
-`process cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 <tr>
@@ -2069,7 +2089,7 @@
 </td>
 <td>
 
-`cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -2115,7 +2135,7 @@
 </td>
 <td>
 
-`cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -2165,7 +2185,7 @@
 </td>
 <td>
 
-`cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -2261,7 +2281,7 @@
 </td>
 <td>
 
-`cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -2321,7 +2341,7 @@
 </td>
 <td>
 
-`cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -2381,7 +2401,7 @@
 </td>
 <td>
 
-`cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
@@ -2441,7 +2461,7 @@
 </td>
 <td>
 
-`cannot be null`
+`IllegalArgumentException`
 </td>
 </tr>
 </table>
