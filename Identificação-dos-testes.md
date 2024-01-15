@@ -2423,9 +2423,7 @@ Valor não pode ser inferior a 0
 <td>ECP</td>
 <td>
 
-`Product product`
-
-`String filepath`
+---
 </td>
 <td>
 
@@ -2439,7 +2437,9 @@ Valor não pode ser inferior a 0
 </td>
 <td>
 
-`product !=null`
+`Ficheiro Csv criado`
+
+`export.writeCsv()==true;`
 </td>
 </tr>
 <tr>
@@ -2447,7 +2447,7 @@ Valor não pode ser inferior a 0
 <td>ECP</td>
 <td>
 
-`null`
+---
 </td>
 <td>
 
@@ -2461,7 +2461,7 @@ Valor não pode ser inferior a 0
 </td>
 <td>
 
-`IllegalArgumentException`
+`export.writeCsv()==false;`
 </td>
 </tr>
 </table>
