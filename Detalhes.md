@@ -5748,7 +5748,8 @@ Procedimento
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/67 ProductMCI
 
 <details>
-<summary>T6901 getLessOrEqualZeroWasteTotal</summary>
+<summary>T6701 mciTotalTest</summary>
+
 
 <table>
 <tr>
@@ -5756,7 +5757,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6901</td>
+<td>T6701</td>
 <td>
 
 ---
@@ -5775,7 +5776,7 @@ Procedimento
 </tr>
 <tr>
 <td>15-01-2024</td>
-<td>00:34</td>
+<td>05:03</td>
 <td>
 
 @8170538
@@ -5793,15 +5794,17 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `ProductMci`
+Instanciar `Material`
 
-Usar o método `getWasteTotal()`
+Adicionar materiais a lista
+
+Usar o método `mciTotal`
 
 Procedimento
 
 1-`m1 = new Material()`
 
-2-`m1.getWasteTotal()`
+2-`materials.list.add`
 
 <table>
 <tr>
@@ -5812,109 +5815,281 @@ Procedimento
 <th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>Obter o valor de wasteTotalValue</td>
-<td>0</td>
+<td>Obter o valor do mci de todos os materiais da lista</td>
+<td>1</td>
 <td>
+
+`Material material`
 
 ---
 </td>
 <td>
 
-`wasteTotalValue <= 0`
+`0<mciTotal<1`
 </td>
 <td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6702 mciTotalNegativeTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6702</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:13</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Material`
+
+Adicionar materiais a lista
+
+Usar o método `mciTotal`
+
+Procedimento
+
+1-`m1 = new Material()`
+
+2-`materials.list.add`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor do mci de todos os materiais da lista</td>
+<td>1</td>
+<td>
+
+`Material material`
+
+---
+</td>
+<td>
+
+`ArithmeticException`
+</td>
+<td>fail</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6703 mciTotalGreaterTest</summary>
+
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6703</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:16</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Material`
+
+Adicionar materiais a lista
+
+Usar o método `mciTotal`
+
+Procedimento
+
+1-`m1 = new Material()`
+
+2-`materials.list.add`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor do mci de todos os materiais da lista</td>
+<td>1</td>
+<td>
+
+`Material material`
+
+---
+</td>
+<td>
+
+`ArithmeticException`
+</td>
+<td>fail</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6704 mciTotalNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6904</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:18</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Material`
+
+Adicionar materiais a lista
+
+Usar o método `mciTotal`
+
+Procedimento
+
+1-`m1 = new Material()`
+
+2-`materials.list.add(null)`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor do mci de todos os materiais da lista</td>
+<td>1</td>
+<td>
+
+`Material material`
+
+---
+</td>
+<td>
+
+`IllegalArgumentException`
+</td>
+<td>fail</td>
 </tr>
 </table>
 
 </details>
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/69 CreateMaterials
-
-<details>
-<summary>T6901 createMaterialTest</summary>
-
-<table>
-<tr>
-<th>Test case ID</th>
-<th>Dependências</th>
-</tr>
-<tr>
-<td>T6901</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<th>Data de Execução</th>
-<th>Hora</th>
-<th>Tester</th>
-<th>Resultado</th>
-<th>Resumo falha</th>
-</tr>
-<tr>
-<td>15-01-2024</td>
-<td>00:34</td>
-<td>
-
-@8170538
-</td>
-<td>Pass</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-#### 
-
-#### Pré-Condições
-
-Instanciar `CreateMaterials`
-
-Usar o método `createMaterial()`
-
-Procedimento
-
-1-`m1 = new CreateMaterials()`
-
-2-`m1.createMaterial()`
-
-<table>
-<tr>
-<th>Funcionalidade</th>
-<th>Inputs</th>
-<th>Valores</th>
-<th>Resultados esperados</th>
-<th>Pass/fail/untested</th>
-</tr>
-<tr>
-<td>Cria material</td>
-<td>
-
-String name
-
-Process process
-</td>
-<td>
-
----
-</td>
-<td>
-
-`material != null`
-</td>
-<td>Pass</td>
-</tr>
-</table>
-
-</details>
 
 <details>
 <summary>T6902 createMaterialNullTest</summary>
