@@ -1,35 +1,37 @@
 # Diagrama de Componentes
 
 Diagrama de Componentes
+
 ```plantuml
 @startuml
 
 component "Data Persistence" {
 
-[CSVParser] -right0)- [DataImport] : CSV Info
+[CSVParser] --left0)-- [DataImport] : CSV Info
 
 port " " as P1
 port " " as P2
-[DataImport] --0)- P1 : FileData
-[DataExport] -right(0- P2 : ProductData
+port " " as P3
+[DataImport] -left0)- P1 : FileData
+[DataExport] -up(0- P2 : ProductData
+[DataExport] -left(0- P3 : ProductData
 }
 
 P1 -up0)- [ProductSystem] : FileData
 P2 -up(0- [CircularityIndexCalculator]  : ProductData
-[ProductSystem]  -right0)- [CircularityIndexCalculator] : CircularityInfo
+P3 -up(0- [ProductSystem] : ProductData
 
-artifact CSVFile 
+artifact CSVFileImport 
+artifact CSVFileExport 
 
-[CSVParser] ..> CSVFile : "uses"
-[DataExport] --> CSVFile : "creates"
-
-[ProductSystem] -up-( UserInput
-
+[CSVParser] ..> CSVFileImport : "uses"
+[DataExport] --> CSVFileExport : "creates"
 
 @enduml
 ```
 
 # Diagrama de classes
+
 Diagrama de classes
 
 ```plantuml
