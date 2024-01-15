@@ -466,24 +466,6 @@
 `id doesn't exist`
 </td>
 </tr>
-<tr>
-<td>T4105</td>
-<td>BVA</td>
-<td>
-
-`null`
-</td>
-<td>
-
-`AggregatedProcess ap = new AggregatedProcess`
-
-`ap.removeUnitaryProcess(null)`
-</td>
-<td>
-
-`cannot be null`
-</td>
-</tr>
 </table>
 
 #### FindUnitaryProcess
@@ -534,24 +516,6 @@
 <td>
 
 `-1`
-</td>
-</tr>
-<tr>
-<td>T4108</td>
-<td>BVA</td>
-<td>
-
-`null`
-</td>
-<td>
-
-`AggregatedProcess ap = new AggregatedProcess`
-
-`ap.findUnitaryProcess(null)`
-</td>
-<td>
-
-`cannot be null`
 </td>
 </tr>
 </table>
@@ -1604,146 +1568,6 @@
 </tr>
 </table>
 
-#### createMaterial
-
-<table>
-<tr>
-<th>#Teste</th>
-<th>Tipo</th>
-<th>Input</th>
-<th>Condições de execução</th>
-<th>Resultado esperado</th>
-</tr>
-<tr>
-<td>T4837</td>
-<td>ECP</td>
-<td>
-
-`String name;`
-
-`Process process;`
-</td>
-<td>
-
-`MaterialList materialList = new MaterialList();`
-
-`materialList.createMaterial(name,process);`
-</td>
-<td>
-
-`Material`
-</td>
-</tr>
-<tr>
-<td>T4838</td>
-<td>BVA</td>
-<td>
-
-`String name;`
-
-`Null;`
-</td>
-<td>
-
-`MaterialList materialList=newMaterialList();`
-
-`materialList.createMaterial(name,null);`
-</td>
-<td>
-
-`Process cannot be null`
-</td>
-</tr>
-<tr>
-<td>T4839</td>
-<td>BVA</td>
-<td>
-
-`Null;`
-
-`Process process;`
-</td>
-<td>
-
-`MaterialList materialList=newMaterialList();materialList.createMaterial(null,process);`
-</td>
-<td>
-
-`String cannot be null`
-</td>
-</tr>
-</table>
-
-#### createAllMaterials
-
-<table>
-<tr>
-<th>#Teste</th>
-<th>Tipo</th>
-<th>Input</th>
-<th>Condições de execução</th>
-<th>Resultado esperado</th>
-</tr>
-<tr>
-<td>T4840</td>
-<td>ECP</td>
-<td>
-
-`String name;`
-
-`Process process;`
-</td>
-<td>
-
-`MaterialList materialList = new MaterialList();`
-
-`materialList.createAllMaterial(name,process);`
-</td>
-<td>
-
-`materialList.getMaterials.size > 0`
-</td>
-</tr>
-<tr>
-<td>T4841</td>
-<td>BVA</td>
-<td>
-
-`String name;`
-
-`Null;`
-</td>
-<td>
-
-`MaterialList materialList=newMaterialList();`
-
-`materialList.createAllMaterial(name,null);`
-</td>
-<td>
-
-`Process cannot be null`
-</td>
-</tr>
-<tr>
-<td>T4842</td>
-<td>BVA</td>
-<td>
-
-`Null;`
-
-`Process process;`
-</td>
-<td>
-
-`MaterialList materialList=newMaterialList();materialList.createAllMaterial(null,process);`
-</td>
-<td>
-
-`String cannot be null`
-</td>
-</tr>
-</table>
-
 ## #48 Material
 
 #### getFx
@@ -2195,17 +2019,43 @@
 <td>BVA</td>
 <td>
 
+`String name`
+
 `null`
 </td>
 <td>
 
 `CreateMaterials k = new CreateMaterials(null);`
 
-`k.createMaterial(null,null);`
+`String name = "Teste";`
+
+`k.createMaterial(name,null);`
 </td>
 <td>
 
-`cannot be null`
+`process cannot be null`
+</td>
+</tr>
+<tr>
+<td>T4859</td>
+<td>BVA</td>
+<td>
+
+`null`
+
+`Process p`
+</td>
+<td>
+
+`Process p = new Process();`
+
+`CreateMaterials k = new CreateMaterials(p);`
+
+`k.createMaterial(null,p);`
+</td>
+<td>
+
+`name cannot be null`
 </td>
 </tr>
 </table>
@@ -2225,7 +2075,7 @@
 <td>ECP</td>
 <td>
 
-`Process p`
+`UnitaryProcess p`
 </td>
 <td>
 
@@ -2242,6 +2092,26 @@
 </tr>
 <tr>
 <td>T4860</td>
+<td>ECP</td>
+<td>
+
+`AggregatedProcess p`
+</td>
+<td>
+
+`AggregatedProcess p = new AggregatedProcess();`
+
+`CreateMaterials k = new CreateMaterials(p);`
+
+`k.createaAllMaterial(p);`
+</td>
+<td>
+
+`material != null`
+</td>
+</tr>
+<tr>
+<td>T4861</td>
 <td>BVA</td>
 <td>
 
