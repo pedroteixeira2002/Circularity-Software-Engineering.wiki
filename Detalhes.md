@@ -4683,13 +4683,10 @@ Procedimento
 </tr>
 </table>
 
-
-
 </details>
 
 <details>
 <summary>T6603 getValidLinearFlowIndexTest</summary>
-
 
 <table>
 <tr>
@@ -4777,7 +4774,6 @@ Procedimento
 <details>
 <summary>T6604 getNegativeLinearFlowIndexTest !!!!</summary>
 
-
 <table>
 <tr>
 <th>Test case ID</th>
@@ -4862,7 +4858,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6604 getValidCircularityIndexTest</summary>
+<summary>T6605 getValidCircularityIndexTest</summary>
 
 <table>
 <tr>
@@ -4870,7 +4866,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6604</td>
+<td>T6605</td>
 <td>
 
 ---
@@ -4943,7 +4939,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6604 getNegativeOrZeroCircularityIndexTest</summary>
+<summary>T6606 getNegativeOrZeroCircularityIndexTest</summary>
 
 <table>
 <tr>
@@ -4951,7 +4947,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6604</td>
+<td>T6606</td>
 <td>
 
 ---
@@ -5024,7 +5020,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6604 getNegativeOrZeroCircularityIndexTest</summary>
+<summary>T6607 getNegativeOrZeroCircularityIndexTest</summary>
 
 <table>
 <tr>
@@ -5032,7 +5028,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6604</td>
+<td>T6607</td>
 <td>
 
 ---
@@ -5110,4 +5106,4 @@ Procedimento
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/70 ImportCsv
 
-#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/72 ExportCsv
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/72 ExportCsv 
