@@ -6513,7 +6513,7 @@ Procedimento
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/70 ImportCsv
 
 <details>
-<summary>T6905 createAllMaterialNullTest</summary>
+<summary>T7001 importRowsFromCSVTest</summary>
 
 <table>
 <tr>
@@ -6521,7 +6521,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6905</td>
+<td>T7001</td>
 <td>
 
 ---
@@ -6540,7 +6540,7 @@ Procedimento
 </tr>
 <tr>
 <td>15-01-2024</td>
-<td>00:34</td>
+<td>05:12</td>
 <td>
 
 @8170538
@@ -6558,15 +6558,15 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `CreateMaterials`
+Instanciar `ImportCsv`
 
-Usar o método `createAllMaterial()`
+Usar o método `importFlowsFromCSV()`
 
 Procedimento
 
-1-`m1 = new CreateMaterials()`
+1-`m1 = new ImportCsv()`
 
-2-`m1.createAllMaterial()`
+2-`m1.importFlowsFromCSV()`
 
 <table>
 <tr>
@@ -6577,7 +6577,88 @@ Procedimento
 <th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>Cria todos os materiais</td>
+<td>Importa Rows</td>
+<td>String filepath</td>
+<td>
+
+---
+</td>
+<td>
+
+`List<Row>`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T7002 importRowsFromCSVNull</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7002</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:12</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `ImportCsv`
+
+Usar o método `importFlowsFromCSV()`
+
+Procedimento
+
+1-`m1 = new ImportCsv()`
+
+2-`m1.importFlowsFromCSV()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Importa Rows</td>
 <td>null</td>
 <td>
 
@@ -6592,6 +6673,667 @@ Procedimento
 </table>
 
 </details>
+
+<details>
+<summary>T7003 getProcessesNamesTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7003</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:12</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `ImportCsv`
+
+Usar o método `getProcesssNames()`
+
+Procedimento
+
+1-`m1 = new ImportCsv()`
+
+2-`m1.getProcessNames()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obtem a lista de linhas num Csv</td>
+<td>
+
+\-
+</td>
+<td>
+
+---
+</td>
+<td>
+
+`List<Strings> != null`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T7004 getProcessNamesNull</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7004</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:12</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `ImportCsv`
+
+Usar o método `getProcessNames()`
+
+Procedimento
+
+1-`m1 = new ImportCsv()`
+
+2-`m1.getProcessNames()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obtem a lista de linhas num CSV</td>
+<td>
+
+\-
+</td>
+<td>
+
+---
+</td>
+<td>
+
+`IllegalArgumentException`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T7005 createProcessTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7005</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:12</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `ImportCsv`
+
+Usar o método `createProcess()`
+
+Procedimento
+
+1-`m1 = new ImportCsv()`
+
+2-`m1.createProcess()`
+
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Cria um processo</td>
+<td>
+
+List\<String\> list
+</td>
+<td>
+
+---
+</td>
+<td>
+
+`Product`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+</details>
+
+<details>
+<summary>T7006 createProcessNull</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7006</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:12</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `ImportCsv`
+
+Usar o método `createProcess()`
+
+Procedimento
+
+1-`m1 = new ImportCsv()`
+
+2-`m1.createProcess()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Cria um processo</td>
+<td>
+
+\-
+</td>
+<td>
+
+---
+</td>
+<td>
+
+`IllegalArgumentException`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T7007 createUnitaryProcessTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7007</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:12</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `ImportCsv`
+
+Usar o método `createUnitaryProcess()`
+
+Procedimento
+
+1-`m1 = new ImportCsv()`
+
+2-`m1.createUnitaryProcess()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Testa se um unitaryProcess é criado </td>
+<td>Product product</td>
+<td>
+
+---
+</td>
+<td>
+
+`product.getProcess != null`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T7008 createUnitaryProcessNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7004</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:12</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `ImportCsv`
+
+Usar o método `createUnitaryProcess()`
+
+Procedimento
+
+1-`m1 = new ImportCsv()`
+
+2-`m1.createUnitaryProcess()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obtem a lista de linhas num CSV</td>
+<td>null</td>
+<td>
+
+---
+</td>
+<td>
+
+`IllegalArgumentException`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T7009 createAggregatedProcessTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7009</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:12</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `ImportCsv`
+
+Usar o método `createAggregatedProcess()`
+
+Procedimento
+
+1-`m1 = new ImportCsv()`
+
+2-`m1.createAggregatedProcess()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Testa se um aggregatedProcess é criado</td>
+<td>Product product</td>
+<td>
+
+---
+</td>
+<td>product.getProcess != null</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T7010 createdAggregatedProcessNullTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7010</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>05:12</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `ImportCsv`
+
+Usar o método `createAggregatedProcess()`
+
+Procedimento
+
+1-`m1 = new ImportCsv()`
+
+2-`m1.createAggregatedProcess()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Testa se um aggregated Process é criado</td>
+<td>
+
+\-
+</td>
+<td>
+
+---
+</td>
+<td>
+
+`IllegalArgumentException`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/72 ExportCsv
 
