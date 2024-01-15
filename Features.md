@@ -14,6 +14,7 @@
 <td>Adição de um flow (in ou out) a um processo unitário</td>
 <td>
 
+Criação de Flows `RF-1.1`
 </td>
 </tr>
 <tr>
