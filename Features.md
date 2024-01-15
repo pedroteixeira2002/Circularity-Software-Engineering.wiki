@@ -94,7 +94,7 @@ Criação de Flows
 <tr>
 <td>
 
-`productsystem.ProductLis.findProduct()`
+`productsystem.ProductList.findProduct()`
 </td>
 <td>Encontrar um produto na lista</td>
 <td>
@@ -104,6 +104,7 @@ Criação de Flows
 <tr>
 <td>
 
+`circularityIndexCalculator.CreateMaterials.createAllMaterials()`
 </td>
 <td>Obtenção do nome dos materiais de um processo</td>
 <td>
@@ -113,7 +114,7 @@ Criação de Flows
 <tr>
 <td>
 
-`productsystem.CreateMaterial.createMaterial()`
+`circularityIndexCalculator.CreateMaterial.getMaterial()`
 </td>
 <td>Criação de materiais através de um processo</td>
 <td>
@@ -123,6 +124,7 @@ Criação de Flows
 <tr>
 <td>
 
+`circularityIndexCalculator.ProductMCI.productListMciTotal()`
 </td>
 <td>Iteração por cada produto de uma lista de produtos</td>
 <td>
@@ -132,6 +134,7 @@ Criação de Flows
 <tr>
 <td>
 
+`circularityIndexCalculator.ProductMCI.productMciTotal()`
 </td>
 <td>Criação da Lista de Materiais através de cada produto</td>
 <td>
@@ -141,6 +144,7 @@ Criação de Flows
 <tr>
 <td>
 
+`circularityIndexCalculator.ProductMCI.mciTotal()`
 </td>
 <td>Obtenção do índice de circularidade de uma lista de materiais</td>
 <td>
@@ -190,6 +194,13 @@ Criação de Flows
 <tr>
 <td>
 
+`circularityIndexCalculator.Material.getUsefulness()`
+
+`circularityIndexCalculator.Material.getAverageUsefulness()`
+
+`circularityIndexCalculator.Material.getLifespan()`
+
+`circularityIndexCalculator.Material.getAverageUsefulness()`
 </td>
 <td>Obtenção de valores para a utilidade, tempo de vida e respetivas médias para esses valores</td>
 <td>
@@ -199,6 +210,7 @@ Criação de Flows
 <tr>
 <td>
 
+`circularityIndexCalculator.Material.getWasteTotal()`
 </td>
 <td>Obtenção do valor do desperdício total</td>
 <td>
@@ -242,7 +254,7 @@ Criação de Flows
 <tr>
 <td>
 
-`datapersistence.ExportCsv.writeToCsv()`
+`dataPersistence.ExportCsv.writeToCsv()`
 </td>
 <td>Escrita para ficheiro</td>
 <td>
@@ -252,7 +264,7 @@ Criação de Flows
 <tr>
 <td>
 
-`datapersistence.ImportCsv.importFlowsFromCSV()`
+`dataPersistence.ImportCsv.importFlowsFromCSV()`
 </td>
 <td>Leitura de colunas de um ficheiro .csv</td>
 <td>
@@ -262,7 +274,7 @@ Criação de Flows
 <tr>
 <td>
 
-`datapersistence.ImportCsv.getProcessNames()`
+`dataPersistence.ImportCsv.getProcessNames()`
 </td>
 <td>Obter nomes para os processos através da leitura de ficheiro</td>
 <td>
@@ -272,6 +284,7 @@ Criação de Flows
 <tr>
 <td>
 
+`dataPersistence.ImportCsv.createProcess()`
 </td>
 <td>Obter lista de Flows de um determinado processo</td>
 <td>
@@ -281,9 +294,9 @@ Criação de Flows
 <tr>
 <td>
 
-`datapersistence.ImportCsv.createUnitaryProcess()`
+`dataPersistence.ImportCsv.createUnitaryProcess()`
 
-`datapersistence.ImportCsv.createAggregatedProcess()`
+`dataPersistence.ImportCsv.createAggregatedProcess()`
 </td>
 <td>Criação de um processo do tipo agregado ou unitário</td>
 <td>
@@ -293,7 +306,7 @@ Criação de Flows
 <tr>
 <td>
 
-`datapersistence.ImportCsv.createProcess()`
+`dataPersistence.ImportCsv.createProcess()`
 </td>
 <td>Criação de um processo a partir da leitura de ficheiro</td>
 <td>
