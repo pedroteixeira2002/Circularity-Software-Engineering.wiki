@@ -12,6 +12,12 @@ Para a realização e manutenção deste projeto será utilizado **_Semantic Ver
 
 **Patch:** Representa correções de bugs ou melhorias internas que não afetam o bom funcionamento do projeto.
 
+### Issues weight
+
+Normalmente, seguimos a escala de Fibonacci, que inclui os valores 1, 2, 3, 5, 8, 13, 21, para atribuir pesos às issues. Iniciamos com o valor 1 e concluímos com o valor 8. Nesse contexto, a issue com peso 1 representa a menor carga de trabalho, enquanto a issue com peso 8 representa a maior carga de trabalho.Cada número na escala reflete um aumento exponencial na complexidade e por consequente o trabalho associado a cada issue.
+
+Essa prática ajuda a gerir melhor o tempo e os recursos necessarios.
+
 ### **Identificação de Issues**
 
 As issues, no momento da sua criação, é recomendado a associação de uma ou mais **labels** para que seja possível mitigar uma possível desorganização à medida que o projeto avança.
