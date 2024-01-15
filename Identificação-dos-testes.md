@@ -707,26 +707,6 @@
 </td>
 </tr>
 <tr>
-<td>T4802</td>
-<td>BVA</td>
-<td>
-
-`List<MaterialList> list`
-</td>
-<td>
-
-`ProductMci p = new ProductMci();`
-
-`list.size = 0;`
-
-`p.mciTotal(list);`
-</td>
-<td>
-
-`lista não pode estar vazia`
-</td>
-</tr>
-<tr>
 <td>T4803</td>
 <td>BVA</td>
 <td>
