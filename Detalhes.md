@@ -27,8 +27,8 @@ yy-\>ordenar de forma incremental
 <th>Resumo falha</th>
 </tr>
 <tr>
-<td>99-99-9999</td>
-<td>12:00</td>
+<td>dd-mm-aaaa</td>
+<td>hh:mm</td>
 <td>@9999999</td>
 <td>Pass</td>
 <td>
@@ -40,17 +40,15 @@ yy-\>ordenar de forma incremental
 
 Pré-Condições
 
-123
-
 Procedimento
 
 1 ...
 
 2...
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Resultados obtidos |
+| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| A | 1 | a | a |  |
+| A | NºInputs | Tipo de inputs |  |  |
 
 ---
 
@@ -2828,7 +2826,7 @@ Obter a `Quantity` do desperdicio dos materiais Reciclados
 </td>
 <td>
 
- `Quantity>=0`
+`Quantity>=0`
 </td>
 <td>Pass</td>
 </tr>
@@ -3234,7 +3232,7 @@ Obter a `Quantity` do desperdicio radioactivo
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:05</td>
+<td>23:15</td>
 <td>
 
 @8170554
@@ -3589,7 +3587,7 @@ Obter a `Quantity` do Material reciclado
 </details>
 
 <details>
-<summary>T6506 getMainEnergyTest</summary>
+<summary>T6518 getMainEnergyTest</summary>
 
 <table>
 <tr>
@@ -3597,7 +3595,7 @@ Obter a `Quantity` do Material reciclado
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6503</td>
+<td>T6518</td>
 <td>
 
 ---
@@ -3616,7 +3614,7 @@ Obter a `Quantity` do Material reciclado
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:15</td>
+<td>23:19</td>
 <td>
 
 @8170554
@@ -3684,7 +3682,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6504 getMainEnergyProcessNullTest</summary>
+<summary>T6519 getMainEnergyProcessNullTest</summary>
 
 <table>
 <tr>
@@ -3692,7 +3690,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6519</td>
 <td>
 
 ---
@@ -3711,7 +3709,7 @@ Procedimento
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:10</td>
+<td>23:22</td>
 <td>
 
 @8170554
@@ -3767,7 +3765,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6505 getMainEnergyStringNullTest</summary>
+<summary>T6520 getMainEnergyStringNullTest</summary>
 
 <table>
 <tr>
@@ -3775,7 +3773,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6520</td>
 <td>
 
 ---
@@ -3794,7 +3792,7 @@ Procedimento
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:05</td>
+<td>23:27</td>
 <td>
 
 @8170554
@@ -3862,7 +3860,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6506 getSecondaryEnergyTest</summary>
+<summary>T6521 getSecondaryEnergyTest</summary>
 
 <table>
 <tr>
@@ -3870,7 +3868,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6503</td>
+<td>T6521</td>
 <td>
 
 ---
@@ -3889,7 +3887,7 @@ Procedimento
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:15</td>
+<td>23:29</td>
 <td>
 
 @8170554
@@ -3957,7 +3955,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6504 getSecondaryEnergyProcessNullTest</summary>
+<summary>T6522 getSecondaryEnergyProcessNullTest</summary>
 
 <table>
 <tr>
@@ -3965,7 +3963,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6522</td>
 <td>
 
 ---
@@ -3984,7 +3982,7 @@ Procedimento
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:10</td>
+<td>23:30</td>
 <td>
 
 @8170554
@@ -4040,7 +4038,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6505 getSecondaryEnergyStringNullTest</summary>
+<summary>T6523 getSecondaryEnergyStringNullTest</summary>
 
 <table>
 <tr>
@@ -4048,7 +4046,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6523</td>
 <td>
 
 ---
@@ -4067,7 +4065,7 @@ Procedimento
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:05</td>
+<td>23:35</td>
 <td>
 
 @8170554
@@ -4135,7 +4133,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6506 getWasteProductionTest</summary>
+<summary>T6524 getWasteProductionTest</summary>
 
 <table>
 <tr>
@@ -4162,7 +4160,7 @@ Procedimento
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:15</td>
+<td>23:38</td>
 <td>
 
 @8170554
@@ -4233,7 +4231,7 @@ Obtém a `Quantity` na produção de materiais
 </details>
 
 <details>
-<summary>T6504 getWasteProductionProcessNullTest</summary>
+<summary>T6525 getWasteProductionProcessNullTest</summary>
 
 <table>
 <tr>
@@ -4241,7 +4239,7 @@ Obtém a `Quantity` na produção de materiais
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6525</td>
 <td>
 
 ---
@@ -4260,7 +4258,7 @@ Obtém a `Quantity` na produção de materiais
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:10</td>
+<td>23:40</td>
 <td>
 
 @8170554
@@ -4319,7 +4317,7 @@ Obtém a [`Quantity`]() na produção de materiais
 </details>
 
 <details>
-<summary>T6505 getWasteProductionStringNullTest</summary>
+<summary>T6526 getWasteProductionStringNullTest</summary>
 
 <table>
 <tr>
@@ -4327,7 +4325,7 @@ Obtém a [`Quantity`]() na produção de materiais
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6504</td>
+<td>T6526</td>
 <td>
 
 ---
@@ -4346,7 +4344,7 @@ Obtém a [`Quantity`]() na produção de materiais
 </tr>
 <tr>
 <td>14-01-2024</td>
-<td>23:05</td>
+<td>23:45</td>
 <td>
 
 @8170554
