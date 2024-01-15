@@ -4772,7 +4772,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6604 getNegativeLinearFlowIndexTest !!!!</summary>
+<summary>T6604 getNegativeLinearFlowIndexTest</summary>
 
 <table>
 <tr>
@@ -4802,7 +4802,7 @@ Procedimento
 <td>00:14</td>
 <td>
 
-@8170554
+@8170538
 </td>
 <td>Pass</td>
 <td>
@@ -4817,18 +4817,15 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `virginMaterial , recoveredMaterial, wasteProduction,wasteOnRecycling`
+Instanciar `Material`
+
+Usar o método `getLinearFlowIndex`
 
 Procedimento
 
-1-`Material m1`
+1-`m1 = new Material()`
 
-2 -`m1.setVirginMaterial(virginMaterial)`\
-3-`m1.setRecoveredMaterial(recoveredMaterial)`\
-4-`m1.setWasteProduction(wasteProduction)`\
-5-`m1.setWasteOnRecycling(wasteOnRecycling)`
-
-6-`m1.getLinearFlowIndex()`
+2 -`m1.getLinearFlowIndex()`
 
 <table>
 <tr>
@@ -4839,7 +4836,7 @@ Procedimento
 <th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>Obter o valor de Fx</td>
+<td>Obter o valor de LFI</td>
 <td>0</td>
 <td>
 
@@ -4888,7 +4885,7 @@ Procedimento
 <td>00:34</td>
 <td>
 
-@8170554
+@8170538
 </td>
 <td>Pass</td>
 <td>
@@ -4905,13 +4902,13 @@ Procedimento
 
 Instanciar `Material`
 
-Usar o método `getValidCircularityIndexTest` 
+Usar o método `circularityIndex()`
 
 Procedimento
 
-1-`m1 = new Material`
+1-`m1 = new Material()`
 
-2-`m1.getFx`
+2-`m1.circularityIndex()`
 
 <table>
 <tr>
@@ -4930,7 +4927,7 @@ Procedimento
 </td>
 <td>
 
-`circularityIndexValue > 0`
+`circularityIndex > 0`
 </td>
 <td>Pass</td>
 </tr>
@@ -4969,7 +4966,7 @@ Procedimento
 <td>00:34</td>
 <td>
 
-@8170554
+@8170538
 </td>
 <td>Pass</td>
 <td>
@@ -4984,15 +4981,15 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `getLinearFlowIndex,getFx`
+Instanciar `Material`
 
-Usar o método `circularityIndex()` para calcular
+Usar o método `circularityIndex()`
 
 Procedimento
 
-1-`m1.getLinearFlowIndex`
+1-`m1 = new Material()`
 
-2-`m1.getFx`
+2-`m1.circularityIndex()`
 
 <table>
 <tr>
@@ -5011,7 +5008,7 @@ Procedimento
 </td>
 <td>
 
-`circularityIndexValue > 0`
+`circularityIndex <= 0`
 </td>
 <td>Pass</td>
 </tr>
@@ -5050,7 +5047,7 @@ Procedimento
 <td>00:34</td>
 <td>
 
-@8170554
+@8170538
 </td>
 <td>Pass</td>
 <td>
@@ -5065,15 +5062,15 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `getLinearFlowIndex,getFx`
+Instanciar `Material`
 
-Usar o método `circularityIndex()` para calcular
+Usar o método `getUsefulness()`
 
 Procedimento
 
-1-`m1.getLinearFlowIndex`
+1-`m1 = new Material()`
 
-2-`m1.getFx`
+2-`m1.getUsefulness()`
 
 <table>
 <tr>
@@ -5084,7 +5081,7 @@ Procedimento
 <th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>Obter o valor de CircularityIndexValue</td>
+<td>Obter o valor de usefulnessValue</td>
 <td>0</td>
 <td>
 
@@ -5092,7 +5089,7 @@ Procedimento
 </td>
 <td>
 
-`circularityIndexValue > 0`
+`getUsefulnessValue > 0`
 </td>
 <td>Pass</td>
 </tr>
@@ -5101,7 +5098,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6607 getNegativeOrEqualZeroUsefulnessTest</summary>
+<summary>T6608 getNegativeOrEqualZeroUsefulnessTest</summary>
 
 <table>
 <tr>
@@ -5109,7 +5106,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6607</td>
+<td>T6608</td>
 <td>
 
 ---
@@ -5131,7 +5128,7 @@ Procedimento
 <td>00:34</td>
 <td>
 
-@8170554
+@8170538
 </td>
 <td>Pass</td>
 <td>
@@ -5146,15 +5143,15 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `getLinearFlowIndex,getFx`
+Instanciar `Material`
 
-Usar o método `circularityIndex()` para calcular
+Usar o método `getUsefulness`
 
 Procedimento
 
-1-`m1.getLinearFlowIndex`
+1-`m1 = new Material()`
 
-2-`m1.getFx`
+2-`m1.getusefulness`
 
 <table>
 <tr>
@@ -5165,7 +5162,7 @@ Procedimento
 <th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>Obter o valor de CircularityIndexValue</td>
+<td>Obter o valor de usefulnessValue</td>
 <td>0</td>
 <td>
 
@@ -5173,7 +5170,7 @@ Procedimento
 </td>
 <td>
 
-`circularityIndexValue > 0`
+`usefulnessValue <= 0`
 </td>
 <td>Pass</td>
 </tr>
@@ -5182,7 +5179,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6607 getValidLifeSpan</summary>
+<summary>T6609 getValidLifeSpan</summary>
 
 <table>
 <tr>
@@ -5190,7 +5187,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6607</td>
+<td>T6609</td>
 <td>
 
 ---
@@ -5212,7 +5209,7 @@ Procedimento
 <td>00:34</td>
 <td>
 
-@8170554
+@8170538
 </td>
 <td>Pass</td>
 <td>
@@ -5227,15 +5224,15 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `getLinearFlowIndex,getFx`
+Instanciar `Material`
 
-Usar o método `circularityIndex()` para calcular
+Usar o método `lifespan()`
 
 Procedimento
 
-1-`m1.getLinearFlowIndex`
+1-`m1 = new Material`
 
-2-`m1.getFx`
+2-`m1.getLifespan`
 
 <table>
 <tr>
@@ -5246,7 +5243,7 @@ Procedimento
 <th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>Obter o valor de CircularityIndexValue</td>
+<td>Obter o valor de lifeSpanValue</td>
 <td>0</td>
 <td>
 
@@ -5254,7 +5251,7 @@ Procedimento
 </td>
 <td>
 
-`circularityIndexValue > 0`
+`lifeSpanValue > 0`
 </td>
 <td>Pass</td>
 </tr>
@@ -5263,7 +5260,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6607 getLessOrEqualZeroLifespan</summary>
+<summary>T6610 getLessOrEqualZeroLifespan</summary>
 
 <table>
 <tr>
@@ -5271,7 +5268,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6607</td>
+<td>T6610</td>
 <td>
 
 ---
@@ -5293,7 +5290,7 @@ Procedimento
 <td>00:34</td>
 <td>
 
-@8170554
+@8170538
 </td>
 <td>Pass</td>
 <td>
@@ -5308,15 +5305,15 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `getLinearFlowIndex,getFx`
+Instanciar `Material`
 
-Usar o método `circularityIndex()` para calcular
+Usar o método `getLifespan()`
 
 Procedimento
 
-1-`m1.getLinearFlowIndex`
+1-`m1 = new Material`
 
-2-`m1.getFx`
+2-`m1.getLifespan()`
 
 <table>
 <tr>
@@ -5327,7 +5324,7 @@ Procedimento
 <th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>Obter o valor de CircularityIndexValue</td>
+<td>Obter o valor de lifeSpanValue</td>
 <td>0</td>
 <td>
 
@@ -5335,7 +5332,7 @@ Procedimento
 </td>
 <td>
 
-`circularityIndexValue > 0`
+`lifeSpanValue <= 0`
 </td>
 <td>Pass</td>
 </tr>
@@ -5344,7 +5341,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6607 getValidInputRecycled</summary>
+<summary>T6611 getValidInputRecycled</summary>
 
 <table>
 <tr>
@@ -5352,7 +5349,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6607</td>
+<td>T6611</td>
 <td>
 
 ---
@@ -5374,7 +5371,7 @@ Procedimento
 <td>00:34</td>
 <td>
 
-@8170554
+@8170538
 </td>
 <td>Pass</td>
 <td>
@@ -5389,15 +5386,15 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `getLinearFlowIndex,getFx`
+Instanciar `Material`
 
-Usar o método `circularityIndex()` para calcular
+Usar o método `getInputRecycled()`
 
 Procedimento
 
-1-`m1.getLinearFlowIndex`
+1-`m1 = new Material()`
 
-2-`m1.getFx`
+2-`m1.getInputRecycled()`
 
 <table>
 <tr>
@@ -5408,7 +5405,7 @@ Procedimento
 <th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>Obter o valor de CircularityIndexValue</td>
+<td>Obter o valor de inputRecycledValue</td>
 <td>0</td>
 <td>
 
@@ -5416,7 +5413,7 @@ Procedimento
 </td>
 <td>
 
-`circularityIndexValue > 0`
+`inputRecycled < 0 | inputRecycled > 0`
 </td>
 <td>Pass</td>
 </tr>
@@ -5425,7 +5422,7 @@ Procedimento
 </details>
 
 <details>
-<summary>T6607 getValidMass</summary>
+<summary>T6612 getValidMass</summary>
 
 <table>
 <tr>
@@ -5433,7 +5430,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T6607</td>
+<td>T6612</td>
 <td>
 
 ---
@@ -5455,7 +5452,7 @@ Procedimento
 <td>00:34</td>
 <td>
 
-@8170554
+@8170538
 </td>
 <td>Pass</td>
 <td>
@@ -5470,15 +5467,15 @@ Procedimento
 
 #### Pré-Condições
 
-Instanciar `getLinearFlowIndex,getFx`
+Instanciar `Material`
 
-Usar o método `circularityIndex()` para calcular
+Usar o método `getMass()`
 
 Procedimento
 
-1-`m1.getLinearFlowIndex`
+1-`m1 = new Material()`
 
-2-`m1.getFx`
+2-`m1.getMass()`
 
 <table>
 <tr>
@@ -5489,7 +5486,7 @@ Procedimento
 <th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>Obter o valor de CircularityIndexValue</td>
+<td>Obter o valor de massValue</td>
 <td>0</td>
 <td>
 
@@ -5497,7 +5494,250 @@ Procedimento
 </td>
 <td>
 
-`circularityIndexValue > 0`
+`massValue > 0`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6613 getLessOrEqualZeroMass</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6613</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:34</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Material`
+
+Usar o método `getMass()`
+
+Procedimento
+
+1-`m1 = new Material()`
+
+2-`m1.getMass()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de massValue</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`massValue <= 0`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6614 getValidWasteTotal</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6614</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:34</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Material`
+
+Usar o método `getWasteTotal()`
+
+Procedimento
+
+1-`m1 = new Material()`
+
+2-`m1.getWasteTotal()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de wasteTotalValue</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`wasteTotalValue > 0`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6615 getLessOrEqualZeroWasteTotal</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6615</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:34</td>
+<td>
+
+@8170538
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Material`
+
+Usar o método `getWasteTotal()`
+
+Procedimento
+
+1-`m1 = new Material()`
+
+2-`m1.getWasteTotal()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de wasteTotalValue</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`wasteTotalValue <= 0`
 </td>
 <td>Pass</td>
 </tr>
