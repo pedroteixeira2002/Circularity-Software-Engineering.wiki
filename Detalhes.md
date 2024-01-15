@@ -844,8 +844,6 @@ Procedimento
 |----------------|--------|---------|----------------------|--------------------|
 | Remover o flowInput do processo | 1 | `String flowName` | `un.getCount==0` | Pass |
 
-
-
 </details>
 
 <details>
@@ -967,8 +965,6 @@ Procedimento
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
 | Remover o flowOutput do processo | 1 | `String flowName` | `un.getCount==0` | Pass |
-
-
 
 </details>
 
@@ -4517,9 +4513,600 @@ String cannot be null
 
 </details>
 
-#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/66 Class Material
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/66 Material
+
+<details>
+<summary>T6601 getValidFxTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6601</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:24</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Material lifespan , usefulness, averageLifespan,AverageUsefulness`
+
+Procedimento
+
+1-`Material m1`
+
+2 -`m1.setLifespan(lifespan)`\
+3-`m1.setUsefulness(usefulness)`\
+4-`m1.setAverageLifespan(averageLifespan)`\
+5-`m1.setAverageUsefulness(AverageUsefulness)`
+
+6-`m1.getFx()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de Fx</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`fx>=0`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6602 getDenominatorZeroFxTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6602</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:14</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `Material lifespan , usefulness, averageLifespan,AverageUsefulness`
+
+Procedimento
+
+1-`Material m1`
+
+2 -`m1.setLifespan(0)`\
+3-`m1.setUsefulness(0)`\
+4-`m1.setAverageLifespan(1)`\
+5-`m1.setAverageUsefulness(1)`
+
+6-`m1.getFx()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de Fx</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`ArithmeticException`
+
+(O produto de lifespan e de usefulness nao pode ser 0)
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+
+
+</details>
+
+<details>
+<summary>T6603 getValidLinearFlowIndexTest</summary>
+
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6603</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:28</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `virginMaterial , recoveredMaterial, wasteProduction,wasteOnRecycling`
+
+Procedimento
+
+1-`Material m1`
+
+2 -`m1.setVirginMaterial(virginMaterial)`\
+3-`m1.setRecoveredMaterial(recoveredMaterial)`\
+4-`m1.setWasteProduction(wasteProduction)`\
+5-`m1.setWasteOnRecycling(wasteOnRecycling)`
+
+6-`m1.getLinearFlowIndex()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de LFI</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`0<=LFI<=1`
+
+(Retorna o valor de LFI entre 0 e 1)
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6604 getNegativeLinearFlowIndexTest !!!!</summary>
+
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6604</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:14</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `virginMaterial , recoveredMaterial, wasteProduction,wasteOnRecycling`
+
+Procedimento
+
+1-`Material m1`
+
+2 -`m1.setVirginMaterial(virginMaterial)`\
+3-`m1.setRecoveredMaterial(recoveredMaterial)`\
+4-`m1.setWasteProduction(wasteProduction)`\
+5-`m1.setWasteOnRecycling(wasteOnRecycling)`
+
+6-`m1.getLinearFlowIndex()`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de Fx</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`ArithmeticException`
+
+(O produto de lifespan e de usefulness nao pode ser 0)
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6604 getValidCircularityIndexTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6604</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:34</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `getLinearFlowIndex,getFx`
+
+Usar o método `circularityIndex()` para calcular
+
+Procedimento
+
+1-`m1.getLinearFlowIndex`
+
+2-`m1.getFx`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de CircularityIndexValue</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`circularityIndexValue > 0`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6604 getNegativeOrZeroCircularityIndexTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6604</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:34</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `getLinearFlowIndex,getFx`
+
+Usar o método `circularityIndex()` para calcular
+
+Procedimento
+
+1-`m1.getLinearFlowIndex`
+
+2-`m1.getFx`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de CircularityIndexValue</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`circularityIndexValue > 0`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T6604 getNegativeOrZeroCircularityIndexTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T6604</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>00:34</td>
+<td>
+
+@8170554
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+Instanciar `getLinearFlowIndex,getFx`
+
+Usar o método `circularityIndex()` para calcular
+
+Procedimento
+
+1-`m1.getLinearFlowIndex`
+
+2-`m1.getFx`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Obter o valor de CircularityIndexValue</td>
+<td>0</td>
+<td>
+
+---
+</td>
+<td>
+
+`circularityIndexValue > 0`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/67 ProductMCI
+
+#### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/69 CreateMaterials
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/70 ImportCsv
 
