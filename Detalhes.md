@@ -55,7 +55,7 @@ Procedimento
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/40 Unitary Process
 
 <details>
-<summary>T4001</summary>
+<summary>T4001 addOutputTest</summary>
 
 <table>
 <tr>
@@ -108,12 +108,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Adicionar um `flow` ao `Process` | 1 | `flow1` | `un.getCount==1` | Pass |
+| Adicionar um `flow` ao `Process` | 1 | `Flow flow1` | `un.getCount==1` | Pass |
 
 </details>
 
 <details>
-<summary>T4002</summary>
+<summary>T4002 addNullOutputTest</summary>
 
 <table>
 <tr>
@@ -166,14 +166,38 @@ Procedimento
 
 2- `un.addFlowOutput(Null)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Adicionar um `Null` ao `Process` | 1 | `Null` | `cannot be null` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Adicionar um `Null` ao `Process`
+</td>
+<td>1</td>
+<td>
+
+`Null`
+</td>
+<td>
+
+`NullPointerException`
+
+(Flow cannot be null)
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4003</summary>
+<summary>T4003 addInputTest</summary>
 
 <table>
 <tr>
@@ -226,12 +250,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Adicionar um `flow` ao `Process` | 1 | `flow1` | `un.getCount==1` | Pass |
+| Adicionar um `flow` ao `Process` | 1 | `Flow flow1` | `un.getCount==1` | Pass |
 
 </details>
 
 <details>
-<summary>T4004</summary>
+<summary>T4004 addNullInputTest</summary>
 
 <table>
 <tr>
@@ -282,14 +306,38 @@ Procedimento
 
 2- `un.addFlowInput(Null)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Adicionar um `Null` ao `Process` | 1 | `Null` | `cannot be Null` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Adicionar um `Null` ao `Process`
+</td>
+<td>1</td>
+<td>
+
+`Null`
+</td>
+<td>
+
+`NullPointerException`
+
+Flow cannot be null
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4005</summary>
+<summary>T4005 findInFlowTest</summary>
 
 <table>
 <tr>
@@ -344,14 +392,35 @@ Procedimento
 
 3- `findInFlow(flowName)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontra a posição do FlowInput | 1 | `flowName` | `0` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Encontra a posição do FlowInput</td>
+<td>1</td>
+<td>
+
+`String flowName`
+</td>
+<td>
+
+`0`
+
+(Encontrou a posiçao do flow)
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4006</summary>
+<summary>T4006 findNotExistingInputTest</summary>
 
 <table>
 <tr>
@@ -404,14 +473,35 @@ Procedimento
 
 2- `findInFlow(flowName)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontra a posição do FlowInput | 1 | `flowName` | `-1` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Encontra a posição do FlowInput</td>
+<td>1</td>
+<td>
+
+`String flowName`
+</td>
+<td>
+
+`-1`
+
+(Flow não foi encontrado)
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4007</summary>
+<summary>T4007 findNullFlowInTeste</summary>
 
 <table>
 <tr>
@@ -466,12 +556,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Encontra a posição do FlowInput | 1 | `Null` | `cannot be null` | Pass |
+| Encontra a posição do FlowInput | 1 | `Null` | `NullPointerException` | Pass |
 
 </details>
 
 <details>
-<summary>T4008</summary>
+<summary>T4008 findOutFlowTest</summary>
 
 <table>
 <tr>
@@ -526,14 +616,35 @@ Procedimento
 
 3- `findOutFlow(flowName)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontra a posição do FlowOutput | 1 | `flowName` | `0` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Encontra a posição do FlowOutput</td>
+<td>1</td>
+<td>
+
+`String flowName`
+</td>
+<td>
+
+`0`
+
+(Encontrou a posição do flow Output)
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4009</summary>
+<summary>T4009 NotFoundOutFlowTest</summary>
 
 <table>
 <tr>
@@ -586,14 +697,35 @@ Procedimento
 
 2- `findOutFlow(flowName)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontra a posição do FlowOutput | 1 | `flowName` | `-1` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Encontra a posição do FlowOutput</td>
+<td>1</td>
+<td>
+
+`Flowname flowName`
+</td>
+<td>
+
+`-1`
+
+(FlowOutput nao encontrado)
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4010</summary>
+<summary>T4010 findNullFlowOutTeste</summary>
 
 <table>
 <tr>
@@ -648,12 +780,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Encontra a posição do FlowOutput | 1 | `Null` | `cannot be null` | Pass |
+| Encontra a posição do FlowOutput | 1 | `Null` | `NullPointerException` | Pass |
 
 </details>
 
 <details>
-<summary>T4011</summary>
+<summary>T4011 removeInputTest</summary>
 
 <table>
 <tr>
@@ -710,12 +842,14 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Remover o flowInput do processo | 1 | `flowName` | `un.getCount==0` | Pass |
+| Remover o flowInput do processo | 1 | `String flowName` | `un.getCount==0` | Pass |
+
+
 
 </details>
 
 <details>
-<summary>T4012</summary>
+<summary>T4012 removeNullInputTest</summary>
 
 <table>
 <tr>
@@ -724,66 +858,6 @@ Procedimento
 </tr>
 <tr>
 <td>T4012</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<th>Data de Execução</th>
-<th>Hora</th>
-<th>Tester</th>
-<th>Resultado</th>
-<th>Resumo falha</th>
-</tr>
-<tr>
-<td>27-12-2023</td>
-<td>21:50</td>
-<td>
-
-@8170554
-</td>
-<td>Pass</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-#### Pré-Condições
-
-Instanciar `UnitaryProcess`
-
-Usar o metodo `removeFlowInput` para remover um flow inexistente
-
-Procedimento
-
-1 - `UnitaryProcess un = new UnitaryProcess`
-
-2-`un.removeFlowInput(flowName)`
-
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Remover o flowInput do processo | 1 | `flowName` | `flowName doesn't exist` | Pass |
-
-</details>
-
-<details>
-<summary>T4013</summary>
-
-<table>
-<tr>
-<th>Test case ID</th>
-<th>Dependências</th>
-</tr>
-<tr>
-<td>T4013</td>
 <td>
 
 ---
@@ -830,12 +904,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Remover o flowInput do processo | 1 | `Null` | `Cannot be null` | Pass |
+| Remover o flowInput do processo | 1 | `Null` | `NoSuchElementException` | Pass |
 
 </details>
 
 <details>
-<summary>T4014</summary>
+<summary>T4013 removeOutputTest</summary>
 
 <table>
 <tr>
@@ -843,7 +917,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T4014</td>
+<td>T4013</td>
 <td>
 
 ---
@@ -892,12 +966,14 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Remover o flowOutput do processo | 1 | `flowName` | `un.getCount==0` | Pass |
+| Remover o flowOutput do processo | 1 | `String flowName` | `un.getCount==0` | Pass |
+
+
 
 </details>
 
 <details>
-<summary>T4015</summary>
+<summary>T4014 removeNullOutputTest</summary>
 
 <table>
 <tr>
@@ -905,67 +981,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T4015</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<th>Data de Execução</th>
-<th>Hora</th>
-<th>Tester</th>
-<th>Resultado</th>
-<th>Resumo falha</th>
-</tr>
-<tr>
-<td>27-12-2023</td>
-<td>21:53</td>
-<td>
-
-@8170554
-</td>
-<td>Pass</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-#### Pré-Condições
-
-Instanciar `UnitaryProcess`
-
-Usar o metodo `removeFlowOutput` para remover um flow inexistente
-
-Procedimento
-
-1 - `UnitaryProcess un = new UnitaryProcess`
-
-2-`un.removeFlowOutput(flowName)`
-
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Remover o flowOutput do processo | 1 | `flowName` | `flowName doesn't exist` | Pass |
-
-</details>
-
-<details>
-<summary>T4016</summary>
-
-<table>
-<tr>
-<th>Test case ID</th>
-<th>Dependências</th>
-</tr>
-<tr>
-<td>T4016</td>
+<td>T4014</td>
 <td>
 
 ---
@@ -1012,14 +1028,14 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Remover o flowOutput do processo | 1 | `Null` | `Cannot be null` | Pass |
+| Remover o flowOutput do processo | 1 | `Null` | `NoSuchElementException` | Pass |
 
 </details>
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/41 AggregatedProcess
 
 <details>
-<summary>T4101</summary>
+<summary>T4101 addProcessTest</summary>
 
 <table>
 <tr>
@@ -1072,12 +1088,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Adicionar um `UnitaryProcess`ao `AggregatedProcess` | 1 | `un` | `ap.getNProcesses` | Pass |
+| Adicionar um `UnitaryProcess`ao `AggregatedProcess` | 1 | `Process un` | `ap.getNProcesses` | Pass |
 
 </details>
 
 <details>
-<summary>T4102</summary>
+<summary>T4102 addNullProcessTest</summary>
 
 <table>
 <tr>
@@ -1132,12 +1148,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Adicionar um `Null` ao `Process` | 1 | `Null` | `cannot be null` | Pass |
+| Adicionar um `Null` ao `Process` | 1 | `Null` | `NullPointerException` | Pass |
 
 </details>
 
 <details>
-<summary>T4103</summary>
+<summary>T4103 removeProcessTest</summary>
 
 <table>
 <tr>
@@ -1196,12 +1212,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Remover um Unitary do AggregatedProcess | 1 | `id` | `ap.getNProcesses==0` | Pass |
+| Remover um Unitary do AggregatedProcess | 1 | `int id` | `ap.getNProcesses==0` | Pass |
 
 </details>
 
 <details>
-<summary>T4104</summary>
+<summary>T4104 removeNotExistingProcessTest</summary>
 
 <table>
 <tr>
@@ -1254,14 +1270,35 @@ Procedimento
 
 2-`ap.removeUnitaryProcess(id)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Remover um Unitary do AggregatedProcess | 1 | `id` | `id doesn´t exist` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Remover um Unitary do AggregatedProcess</td>
+<td>1</td>
+<td>
+
+`int id`
+</td>
+<td>
+
+`0`
+
+id doesn´t exist
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4105</summary>
+<summary>T4105 findUnitaryProcessTest</summary>
 
 <table>
 <tr>
@@ -1270,66 +1307,6 @@ Procedimento
 </tr>
 <tr>
 <td>T4105</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<th>Data de Execução</th>
-<th>Hora</th>
-<th>Tester</th>
-<th>Resultado</th>
-<th>Resumo falha</th>
-</tr>
-<tr>
-<td>27-12-2023</td>
-<td>22:25</td>
-<td>
-
-@8190465
-</td>
-<td>Pass</td>
-<td>
-
----
-</td>
-</tr>
-</table>
-
-
-#### Pré-Condições
-
-Instanciar `AggregatedProcess`
-
-Usar o método `removeUnitaryProcess` para remover`null`
-
-Procedimento
-
-1 - `AggregatedProcess ap = new AggregatedProcess`
-
-2-`ap.removeUnitaryProcess(null)`
-
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Remover um Unitary do AggregatedProcess | 1 | `null` | `cannot be null` | Pass |
-
-</details>
-
-<details>
-<summary>T4106</summary>
-
-<table>
-<tr>
-<th>Test case ID</th>
-<th>Dependências</th>
-</tr>
-<tr>
-<td>T4106</td>
 <td>
 
 ---
@@ -1376,14 +1353,35 @@ Procedimento
 
 3- `ap.findUnitaryProcess(id)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontrar a posição de um Unitary do AggregatedProcess | 1 | `id` | `0` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Encontrar a posição de um Unitary do AggregatedProcess</td>
+<td>1</td>
+<td>
+
+`int id`
+</td>
+<td>
+
+`0`
+
+(a posição do unitary process foi encontrada)
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4107</summary>
+<summary>T4106 NotFoundUnitaryProcessTest</summary>
 
 <table>
 <tr>
@@ -1391,7 +1389,7 @@ Procedimento
 <th>Dependências</th>
 </tr>
 <tr>
-<td>T4107</td>
+<td>T4106</td>
 <td>
 
 ---
@@ -1436,76 +1434,37 @@ Procedimento
 
 2-`ap.findUnitaryProcess(id)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontrar a posição de um Unitary do AggregatedProcess | 1 | `id` | `id doesn´t exist` | Pass |
-
-</details>
-
-<details>
-<summary>T4108</summary>
-
 <table>
 <tr>
-<th>Test case ID</th>
-<th>Dependências</th>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
 </tr>
 <tr>
-<td>T4108</td>
+<td>Encontrar a posição de um Unitary do AggregatedProcess</td>
+<td>1</td>
 <td>
 
----
+`int id`
 </td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<th>Data de Execução</th>
-<th>Hora</th>
-<th>Tester</th>
-<th>Resultado</th>
-<th>Resumo falha</th>
-</tr>
-<tr>
-<td>27-12-2023</td>
-<td>22:34</td>
 <td>
 
-@8190465
+`-1`
+
+unitary process não encontrado
 </td>
 <td>Pass</td>
-<td>
-
----
-</td>
 </tr>
 </table>
-
-
-#### Pré-Condições
-
-Instanciar `AggregatedProcess`
-
-Usar o método `findUnitaryProcess` para encontrar `null`
-
-Procedimento
-
-1 - `AggregatedProcess ap = new AggregatedProcess`
-
-2-`ap.findUnitaryProcess(null)`
-
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontrar a posição de um Unitary do AggregatedProcess | 1 | `null` | `cannot be null` | Pass |
 
 </details>
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/43 ListProduct
 
 <details>
-<summary>T4301</summary>
+<summary>T4301 addProductTest</summary>
 
 <table>
 <tr>
@@ -1562,12 +1521,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Adicionar um `product` ao `ProductList` | 1 | `prod` | `list.getCount==1` | Pass |
+| Adicionar um `product` ao `ProductList` | 1 | `Product prod` | `list.getCount==1` | Pass |
 
 </details>
 
 <details>
-<summary>T4302</summary>
+<summary>T4302 addNullProductTest</summary>
 
 <table>
 <tr>
@@ -1620,14 +1579,38 @@ Procedimento
 
 2 - `list.addProduct(null)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Adicionar um `Null` ao `ProductList` | 1 | `Null` | `cannot be null` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Adicionar um `Null` ao `ProductList`
+</td>
+<td>1</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`IllegalArgumentException`
+
+(Product cannot be null)
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4303</summary>
+<summary>T4303 removeProcessTest</summary>
 
 <table>
 <tr>
@@ -1686,12 +1669,12 @@ Procedimento
 
 | Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
 |----------------|--------|---------|----------------------|--------------------|
-| Remover um `product` da `ProductList` | 1 | `productname` | `list.getCount==0` | Pass |
+| Remover um `product` da `ProductList` | 1 | `String productname` | `list.getCount==0` | Pass |
 
 </details>
 
 <details>
-<summary>T4304</summary>
+<summary>T4304 removeNotExistingProductTest</summary>
 
 <table>
 <tr>
@@ -1748,14 +1731,38 @@ Procedimento
 
 4 - `list.removeProduct(productName)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Remover um `product` da `ProductList` | 1 | `productName` | `productName doesn't exist` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Remover um `product` da `ProductList`
+</td>
+<td>1</td>
+<td>
+
+`String productName`
+</td>
+<td>
+
+`-1`
+
+Productname nao existe
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4305</summary>
+<summary>T4305 removeNullProductTest</summary>
 
 <table>
 <tr>
@@ -1808,14 +1815,38 @@ Procedimento
 
 2 - `list.removeProduct(null)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Remover um `product` da `ProductList` | 1 | `null` | `cannot be null` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Remover um `product` da `ProductList`
+</td>
+<td>1</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`NoSuchElementException`
+
+(Product cannot be null)
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4306</summary>
+<summary>T4306 findProductTest</summary>
 
 <table>
 <tr>
@@ -1872,14 +1903,38 @@ Procedimento
 
 4 - `list.findProduct(productName)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontrar um `product` na `ProductList` | 1 | `productName` | `0` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Encontrar um `product` na `ProductList`
+</td>
+<td>1</td>
+<td>
+
+`String productName`
+</td>
+<td>
+
+`0`
+
+Product foi encontrado na lista
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4307</summary>
+<summary>T4307 NotFoundProductTest</summary>
 
 <table>
 <tr>
@@ -1932,14 +1987,38 @@ Procedimento
 
 2 - `list.findProduct(productName)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontrar um `product` na `ProductList` | 1 | `productName` | `-1` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Encontrar um `product` na `ProductList`
+</td>
+<td>1</td>
+<td>
+
+`String productName`
+</td>
+<td>
+
+`-1`
+
+Produto não encontrado
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary>T4308</summary>
+<summary>T4308 findNullProductTest</summary>
 
 <table>
 <tr>
@@ -1992,9 +2071,33 @@ Procedimento
 
 2 - `list.findProduct(null)`
 
-| Funcionalidade | Inputs | Valores | Resultados esperados | Pass/fail/untested |
-|----------------|--------|---------|----------------------|--------------------|
-| Encontrar um `product` na `ProductList` | 1 | `null` | `cannot be null` | Pass |
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>
+
+Encontrar um `product` na `ProductList`
+</td>
+<td>1</td>
+<td>
+
+`null`
+</td>
+<td>
+
+`NoSuchElementException`
+
+(Product cannot be null)
+</td>
+<td>Pass</td>
+</tr>
+</table>
 
 </details>
 
