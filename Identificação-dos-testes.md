@@ -265,24 +265,6 @@
 </td>
 </tr>
 <tr>
-<td>T4012</td>
-<td>BVA</td>
-<td>
-
-`String flowName`
-</td>
-<td>
-
-`UnitaryProcess un =new UnitaryProcess()`
-
-`un.removeFlowInput(flowName)`
-</td>
-<td>
-
-`flowName doesn't exist`
-</td>
-</tr>
-<tr>
 <td>T4013</td>
 <td>BVA</td>
 <td>
@@ -330,24 +312,6 @@
 <td>
 
 `un.getCount==0`
-</td>
-</tr>
-<tr>
-<td>T4015</td>
-<td>BVA</td>
-<td>
-
-`String flowName`
-</td>
-<td>
-
-`UnitaryProcess un =new UnitaryProcess()`
-
-`un.removeFlowOutput(flowName)`
-</td>
-<td>
-
-`flowName doesn't exist`
 </td>
 </tr>
 <tr>
