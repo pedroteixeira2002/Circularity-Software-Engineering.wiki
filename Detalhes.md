@@ -5750,7 +5750,6 @@ Procedimento
 <details>
 <summary>T6701 mciTotalTest</summary>
 
-
 <table>
 <tr>
 <th>Test case ID</th>
@@ -5920,7 +5919,6 @@ Procedimento
 
 <details>
 <summary>T6703 mciTotalGreaterTest</summary>
-
 
 <table>
 <tr>
@@ -6596,3 +6594,184 @@ Procedimento
 </details>
 
 #### https://gitlab.estg.ipp.pt/esii2324_grupo11/esii2324_grupo11/-/issues/72 ExportCsv
+
+<details>
+<summary>T7201 writeToCsvTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7201</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>01:03</td>
+<td>
+
+@8190465
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+`Instanciar ImportCsv e Product`
+
+`Instanciar ExportCsv e usar o método writeToCsv`
+
+Procedimento
+
+1-`importCsv=new ImportCsv("src/main/resources/CSV/csv.csv");`
+
+2-`filePath = "src/main/resources/CSV/result.csv";`
+
+3-`product=importCsv.sendProduct();`
+
+4-`exportCsv=new ExportCsv(filePath,product);`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Exporta os dados para Csv</td>
+<td>
+
+---
+</td>
+<td>
+
+---
+</td>
+<td>
+
+`Ficheiro result criado`
+
+`exportCsv.writeToCsv ==true`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>T7202 writeToCsvFalseTest</summary>
+
+<table>
+<tr>
+<th>Test case ID</th>
+<th>Dependências</th>
+</tr>
+<tr>
+<td>T7202</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<th>Data de Execução</th>
+<th>Hora</th>
+<th>Tester</th>
+<th>Resultado</th>
+<th>Resumo falha</th>
+</tr>
+<tr>
+<td>15-01-2024</td>
+<td>01:10</td>
+<td>
+
+@8190465
+</td>
+<td>Pass</td>
+<td>
+
+---
+</td>
+</tr>
+</table>
+
+
+#### 
+
+#### Pré-Condições
+
+`Instanciar ImportCsv e Product`
+
+`Instanciar ExportCsv e usar o método writeToCsv`
+
+Procedimento
+
+1-`importCsv=new ImportCsv("src/main/resources/CSV/csv.csv");`
+
+2-`filePath = "src/main/resources/CSV/result.csv";`
+
+3-`product=importCsv.sendProduct();`
+
+4-`exportCsv=new ExportCsv(filePath,product);`
+
+<table>
+<tr>
+<th>Funcionalidade</th>
+<th>Inputs</th>
+<th>Valores</th>
+<th>Resultados esperados</th>
+<th>Pass/fail/untested</th>
+</tr>
+<tr>
+<td>Exporta os dados para Csv</td>
+<td>
+
+---
+</td>
+<td>
+
+---
+</td>
+<td>
+
+`Ficheiro result não criado`
+
+`exportCsv.writeToCsv ==false`
+</td>
+<td>Pass</td>
+</tr>
+</table>
+
+</details>
+
