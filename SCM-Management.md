@@ -1,15 +1,5 @@
 # 
 
-# Non-SCM members
-
-**Dev Team**
-
-Qualquer equipa que quiser realizar alterações no código ou documentação, devem submeter um ticket para o **CCB.** Deve seguir depois as indicações fornecidas pelo **CCB** para submeter o formulário do pedido de alteração pela **CM Team.**
-
-## **Customers**
-
-Quaisquer clientes que quiserem realizar alterações no código ou documentação, devem submeter um ticket para o **CCB.** Deve seguir depois as indicações fornecidas pelo **CCB** para submeter o formulário do pedido de alteração pela **CM Team.**
-
 # **SCM Roles e Responsabilidades**
 
 **CM Team**
@@ -62,4 +52,16 @@ CCB Members é qualquer pessoa na CCB Role(temporáriamente ou permanentemente).
 @8170554 - Ricardo da Silva Cunha<br>
 @8190465 - Paulo Jorge Silvestre da Silva<br>
 @8200489 - João Pedro Ferreira Teixeira<br>
+
+
+
+# Non-SCM members
+
+**Dev Team**
+
+Qualquer equipa que quiser realizar alterações no código ou documentação, devem submeter um ticket para o **CCB.** Deve seguir depois as indicações fornecidas pelo **CCB** para submeter o formulário do pedido de alteração pela **CM Team.**
+
+## **Customers**
+
+Quaisquer clientes que quiserem realizar alterações no código ou documentação, devem submeter um ticket para o **CCB.** Deve seguir depois as indicações fornecidas pelo **CCB** para submeter o formulário do pedido de alteração pela **CM Team.**
 
